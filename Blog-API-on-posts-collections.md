@@ -32,7 +32,7 @@ If you use the fabulous [Sublime Text 2/3 editor][ST] along with the [Markdown P
 A request to 
   `blog.php?page=1&lang=vi`
 
-must returns the extraction of the first 10 blog posts
+must returns the extraction of the first 10 blog posts in chronological order
 
 ```
 {
