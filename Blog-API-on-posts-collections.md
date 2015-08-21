@@ -56,4 +56,11 @@ must returns the extraction of the first 10 blog posts
 	]
 }
 ```
- 
+###Language fallback
+
+If the language request is not found, it must fallback to vi
+
+A request to 
+  `blog.php?page=1&lang=fr`
+
+if there is no fr.md, we must to use vi.md
