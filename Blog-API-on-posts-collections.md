@@ -27,40 +27,87 @@ This is a sample markdown file to help you write Markdown quickly :)
 If you use the fabulous [Sublime Text 2/3 editor][ST] along with the [Markdown Preview plugin][MarkdownPreview], open your ST2 Palette with `CMD+⇧+P` then 
 ```
 
-#Server Side
+#Language fallback Rule
+
+On both frontend and backend, if the language request is not found, it must fallback to `vi`
+
+
+#Server Side API
+
+##Post collection 
 
 A request to 
   `blog.php?page=1&lang=vi`
 
-must returns the extraction of the first 10 blog posts in chronological order
+must returns the extraction of the first 10 blog posts in the chronological order
 
 ```
 {
 	"page": 1,
-	"count": "10",
+	"count": "20",
 	"lang":"vi",
 	"posts": [
 		{
 			"publish": "2015-08-19", 
 			"name": "Tap hoc Markdown",
 			"title": "Tập học viết Markdown",
+			"author": "Hiệp"
 			"excerpt": "First 200 characters of the blog post"
 		},
 		{
 			"publish": "2015-08-18", 
 			"name": "Lorem ipsum dolor sit ",
 			"title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
+			"author": "Tich Ky"
 			"excerpt": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
 		}
 		...
 	]
 }
 ```
-###Language fallback
 
-If the language request is not found, it must fallback to vi
+Example:
 
 A request to 
   `blog.php?page=1&lang=fr`
 
-if there is no fr.md, we must to use vi.md
+should read fr.md (if exists) otherwise it read `vi.md`
+
+
+##Recent post
+
+A request to 
+
+  `recentpost.php&lang=fr`
+
+must return the title (and publish date) of the 20 last recent posts in the chronological order 
+
+ ```
+{
+	"lang":"fr",
+	posts:
+	[
+		{
+			"publish": "2015-08-19", 
+			"name": "Tap hoc Markdown",
+			"title": "Tập học viết Markdown",
+		},
+		{
+			"publish": "2015-08-18", 
+			"name": "Lorem ipsum dolor sit",
+			"title": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit."
+		}
+		...
+	]
+}
+```
+
+##Search
+
+A request to 
+
+  `searh.php&s=Choisy%20le%20roi&page=1&lang=fr`
+
+Must to return 20 first extraction of the post which contains `Choisy le roi`
+
+
