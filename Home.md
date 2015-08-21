@@ -2,7 +2,7 @@
 
 The website tends to be a Single Page application
 
-*Front-end
+* Front-end
  * Base on [jquery](http://jquery.com/) / [bootstrap](http://getbootstrap.com/), try to keep the default bootstrap style as much as possible
  * [riotjs](http://riotjs.com/) for templating (ref. `app/*.rtg`)
  * [i18next](http://i18next.com/) for internationalization
