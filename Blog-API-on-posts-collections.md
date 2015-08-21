@@ -9,12 +9,12 @@ We need to render the collection of the blog post: ie: http://hopcaquehuong.org/
 * the `/content` folder holds the content and configuration of every pages
 * the `/blog` folder holds all blog posts
 * each post is a folder which holds the post content in markdown format and all images in the post
- * The folder name is the `postId` = `publishedDate` + space + `postName` 
-  * `publishedDate` format is yyyy-MM-dd (i.e. `2015-08-19`)
-  * `postName` (i.e `Tap hoc Mardown`) is optional (can be empty). It is not post title.
- * The post folder **MUST** contain the file `vi.md` which is the post content in vietnamese. all other files/images is optional. 
+  * The folder name is the `postId` = `publishedDate` + space + `postName` 
+    * `publishedDate` format is yyyy-MM-dd (i.e. `2015-08-19`)
+    * `postName` (i.e `Tap hoc Mardown`) is optional (can be empty). It is not post title.
+  * The post folder **MUST** contain the file `vi.md` which is the post content in vietnamese. all other files/images is optional. 
   * `en.md` is the content in english, `fr.md` is the content in french..
- * In each `*.md` files we will find the `Author` and the post `Title` to display. Example:
+  * In each `*.md` files we will find the `Author` and the post `Title` to display. Example:
 ```
 <!---
 Title: Tập học viết Markdown
