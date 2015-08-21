@@ -1,1 +1,13 @@
-Welcome to the hcqh wiki!
+The website tends to be a Single Page application
+
+* Front-end
+ * Base on [jquery](http://jquery.com/) / [bootstrap](http://getbootstrap.com/), try to keep the default bootstrap style as much as possible
+ * [riotjs](http://riotjs.com/) for templating (ref. `app/*.rtg`)
+ * [i18next](http://i18next.com/) for internationalization
+ * [commonmarkjs](https://github.com/jgm/commonmark.js) to render Markdown data
+ * No module loader yet (because the website is still simple)
+ * Use of CDN whenever possible
+
+* Back-end - provide API to access to database
+ * PHP 
+ * the database is files-based in the `/content` folder, and will be manipulated by Cô Chú 
