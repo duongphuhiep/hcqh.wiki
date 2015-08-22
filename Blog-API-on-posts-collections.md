@@ -8,13 +8,13 @@ We need to render the collection of the blog post: ie: http://hopcaquehuong.org/
 
 * the `/content` folder holds the content and configuration of every pages
 * the `/blog` folder holds all blog posts
-* each post is a folder which holds the post content in markdown format and all images in the post
+* each post is a folder which holds the post content in markdown format and all images of the post
   * The folder name is the `postId` = `publishedDate` + space + `postName` 
     * `publishedDate` format is yyyy-MM-dd (i.e. `2015-08-19`)
     * `postName` (i.e `Tap hoc Mardown`) is optional (can be empty). It is not post title.
-  * The post folder **MUST** contain the file `vi.md` which is the post content in vietnamese. all other files/images is optional. 
+  * The post folder **MUST** contain the file `vi.md` which is the post content in Vietnamese. all other files/images are optional. 
   * `en.md` is the content in english, `fr.md` is the content in french..
-  * In each `*.md` files we will find the `Author` and the post `Title` to display. Example:
+  * Each `*.md` files contains a header with the `Author` and the post `Title` to display. Example:
 ```
 <!---
 Title: Tập học viết Markdown
@@ -29,7 +29,7 @@ If you use the fabulous [Sublime Text 2/3 editor][ST] along with the [Markdown P
 
 #Language fallback Rule
 
-On both frontend and backend, if the language request is not found, it must fallback to `vi`
+On both frontend and backend, if the language request is not found, it must to fallback to `vi`
 
 
 #Server Side API
@@ -37,9 +37,9 @@ On both frontend and backend, if the language request is not found, it must fall
 ##Post collection 
 
 A request to 
-  `blog.php?page=1&lang=vi`
+  `backend/**blog.php**?page=1&lang=vi`
 
-must returns the extraction of the first 10 blog posts in the chronological order
+returns the extraction of the first 10 blog posts in the chronological order
 
 ```
 {
@@ -69,18 +69,17 @@ must returns the extraction of the first 10 blog posts in the chronological orde
 Example:
 
 A request to 
-  `blog.php?page=1&lang=fr`
+  `backend/**blog.php**?page=1&lang=fr`
 
-should read fr.md (if exists) otherwise it read `vi.md`
-
+should read the first 10 files `fr.md` (if exists) otherwise it should read `vi.md`
 
 ##Recent post
 
 A request to 
 
-  `recentpost.php&lang=fr`
+  `backend/**recentpost.php**&lang=fr`
 
-must return the title (and publish date) of the 20 last recent posts in the chronological order 
+returns the title (and publish date) of the 20 last recent posts in the chronological order 
 
  ```
 {
@@ -106,8 +105,7 @@ must return the title (and publish date) of the 20 last recent posts in the chro
 
 A request to 
 
-  `searh.php&s=Choisy%20le%20roi&page=1&lang=fr`
+  `backend/**search.php**&s=Choisy%20le%20roi&page=1&lang=fr`
 
-Must to return 20 first extraction of the post which contains `Choisy le roi`
-
+returns the 20 first extraction of the post which contains `Choisy le roi` in french
 
