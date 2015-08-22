@@ -37,7 +37,7 @@ On both frontend and backend, if the language request is not found, it must to f
 ##Post collection 
 
 A request to 
-  `backend/**blog.php**?page=1&lang=vi`
+  `backend/blog.php?page=1&lang=vi`
 
 returns the extraction of the first 10 blog posts in the chronological order
 
@@ -69,7 +69,7 @@ returns the extraction of the first 10 blog posts in the chronological order
 Example:
 
 A request to 
-  `backend/**blog.php**?page=1&lang=fr`
+  `backend/blog.php?page=1&lang=fr`
 
 should read the first 10 files `fr.md` (if exists) otherwise it should read `vi.md`
 
@@ -77,7 +77,7 @@ should read the first 10 files `fr.md` (if exists) otherwise it should read `vi.
 
 A request to 
 
-  `backend/**recentpost.php**&lang=fr`
+  `backend/recentpost.php&lang=fr`
 
 returns the title (and publish date) of the 20 last recent posts in the chronological order 
 
@@ -105,7 +105,7 @@ returns the title (and publish date) of the 20 last recent posts in the chronolo
 
 A request to 
 
-  `backend/**search.php**&s=Choisy%20le%20roi&page=1&lang=fr`
+  `backend/search.php&s=Choisy%20le%20roi&page=1&lang=fr`
 
 returns the 20 first extraction of the post which contains `Choisy le roi` in french
 
