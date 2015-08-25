@@ -5,7 +5,7 @@ The website tends to be a Single Page application
  * [riotjs](http://riotjs.com/) for templating (ref. `app/*.rtg`)
  * [i18next](http://i18next.com/) for internationalization
  * [commonmarkjs](https://github.com/jgm/commonmark.js) to render Markdown data
- * No module loader yet (because the website is still simple)
+ * Use [browserify](http://browserify.org/) for modularization and bundling
  * Use of CDN whenever possible
 
 * Back-end - provide API to access to database
