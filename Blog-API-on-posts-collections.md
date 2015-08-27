@@ -37,32 +37,37 @@ On both frontend and backend, if the language request is not found, it must to f
 ##Post collection 
 
 A request to 
-  `backend/blog.php?page=1&lang=vi`
+  `backend/blog.php?page=1&lang=fr`
 
 returns the extraction of the first 10 blog posts in the chronological order
 
 ```
 {
-	"page": 1,
-	"count": "20",
-	"lang":"vi",
-	"posts": [
-		{
-			"publish": "2015-08-19", 
-			"name": "Tap hoc Markdown",
-			"title": "Tập học viết Markdown",
-			"author": "Hiệp"
-			"excerpt": "First 200 characters of the blog post"
-		},
-		{
-			"publish": "2015-08-18", 
-			"name": "Lorem ipsum dolor sit ",
-			"title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
-			"author": "Tich Ky"
-			"excerpt": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
-		}
-		...
-	]
+  "page": 1,
+  "totalpages": 7,
+  "totalposts": 125
+  "count": "20",
+  "lang":"fr", /*lang from the request*/
+  "posts": 
+  [
+    {
+      "publish": "2015-08-19", 
+      "name": "Tap hoc Markdown",
+      "title": "Tập học viết Markdown",
+      "author": "Hiệp"
+      "lang":"fr",
+      "excerpt": "First 200 characters of the blog post"
+    },
+    {
+      "publish": "2015-08-18", 
+      "name": "Lorem ipsum dolor sit ",
+      "title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
+      "author": "Tich Ky"
+      "lang":"vi",        /* fallback to "vi" because "fr.md" not found */
+      "excerpt": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus."
+    }
+    ...
+  ]
 }
 ```
 
@@ -83,21 +88,27 @@ returns the title (and publish date) of the 20 last recent posts in the chronolo
 
  ```
 {
-	"lang":"fr",
-	posts:
-	[
-		{
-			"publish": "2015-08-19", 
-			"name": "Tap hoc Markdown",
-			"title": "Tập học viết Markdown",
-		},
-		{
-			"publish": "2015-08-18", 
-			"name": "Lorem ipsum dolor sit",
-			"title": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit."
-		}
-		...
-	]
+  "page": 1,
+  "totalpages": 7,
+  "totalposts": 125
+  "count": "20",
+  "lang":"fr",      /*lang from the request*/
+  "posts":
+  [
+    {
+      "publish": "2015-08-19", 
+      "name": "Tap hoc Markdown",
+      "title": "Tập học viết Markdown",
+      "lang":"vi"    /* fallback to "vi" because "fr.md" not found */
+    },
+    {
+      "publish": "2015-08-18", 
+      "name": "Lorem ipsum dolor sit",
+      "title": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit."
+      "lang":"fr"
+    }
+    ...
+  ]
 }
 ```
 
@@ -107,5 +118,4 @@ A request to
 
   `backend/search.php&s=Choisy%20le%20roi&page=1&lang=fr`
 
-returns the 20 first extraction of the post which contains `Choisy le roi` in french
-
+returns the 20 first extraction of the post which contains `Choisy le roi` in french (same format as `blog.php`)
