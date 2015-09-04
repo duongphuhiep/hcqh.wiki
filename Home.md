@@ -7,7 +7,7 @@ The website tends to be a Single Page application
  * [commonmarkjs](https://github.com/jgm/commonmark.js) to render Markdown data
  * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
  * Use [browserify](http://browserify.org/) for modularization and bundling
- * Use of CDN whenever possible
+ * Use of CDN whenever possible (debatable)
 
 * Back-end - provide API to access to database
  * PHP 
