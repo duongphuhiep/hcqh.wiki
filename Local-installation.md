@@ -3,8 +3,8 @@ Require: [nodejs](https://nodejs.org/)
 ```
 npm install
 bower install
-gulp            #build dist/* 
-gulp watch      ##open browser, listen for files change, rebuilt and auto-refresh the browser 
+gulp            #build dist/* and open browser which auto-refresh for each changes in the dist/* 
+gulp watch      ##listen for files change to rebuilt the dist/* 
 ```
 
 * Website contents is configured in the `content` folder by Cô Chú
