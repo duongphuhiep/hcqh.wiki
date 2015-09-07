@@ -91,11 +91,18 @@ returns the extraction of the first 10 blog posts in the chronological order
 
 Example:
 
-A request to 
+A request to  
   `backend/blog.php?page=1&lang=fr`
-
-should read the first 10 files `fr.md` (if exists) otherwise it should read `vi.md`
-for each file, it must to compute the "excerpt" text by stripping the markdown format (convert markdown format to text plain) then return the excerpt text along-side with other metadata
+The back-end API will
+* `ls /content/blog` all the folders whose name is a valid `postId`, and ignore other meaningless folder.
+* parse the `fr.md` in the first 10 folders or fallback to `vi.md` (if the `fr.md` is not found in the post folder)
+  * post folders which do not contains `vi.md` are considered meaningless
+* for each `*.md` (either `fr.md` or `vi.md`) file 
+  * it must to compute the "excerpt" text by reading the first 200 characters and stripping the markdown format (convert markdown format to text plain) 
+  * parse the header: 
+    * compute the actual `lang` meta data. if the `lang` meta data is not present in the header, so it is the file name (without the `md` extension of course)
+    * parse other `key: value` meta data
+* construct and return the json
 
 ## Recent post (No need for now)
 
