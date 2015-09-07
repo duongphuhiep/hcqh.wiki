@@ -8,7 +8,7 @@ We need to render the collection of the blog post: ie: http://hopcaquehuong.org/
 
 `vi.md` example
 ```
-<!---
+<!--
 title: Tập học viết Markdown
 author: Hiep
 lang: jp
@@ -32,7 +32,7 @@ lang: jp
   * Each `*.md` files contains a header which is a collection of meta-data `key:value`. The header in the above example is:
 
     ```
-    <!---
+    <!--
     title: Tập học viết Markdown
     author: Hiep
     lang: jp
