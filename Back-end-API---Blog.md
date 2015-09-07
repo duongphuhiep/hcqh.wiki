@@ -1,0 +1,145 @@
+#Use case
+
+We need to render the collection of the blog post: ie: http://hopcaquehuong.org/v3/#blog
+
+#Database
+
+![image](https://cloud.githubusercontent.com/assets/1638594/9411005/beef38da-4823-11e5-9671-16ddd1815599.png)
+
+`vi.md` example
+```
+<!---
+title: Tập học viết Markdown
+author: Hiep
+lang: jp
+-->
+
+# Giới thiệu
+Định dạng Markdown được nhiều Nhà văn, Nhà báo sử dụng khi viết bài, viết sách, và viết các báo cáo.. Thay vì sử dụng các công cụ truyền thống như Microsoft Word. Chỉ với 1 hộp soạn thảo cơ bản không định dạng, họ có thể viết bài bất cứ lúc nào
+```
+## Explanation
+
+* the `/content` folder holds the content and configuration of every pages
+  * the `/content/home` folder holds the configuration of homepage, banner
+  * the `/content/locals` folder holds the general translation text (as a dictionary)
+  * the `/content/blog` folder holds all blog posts (we will focus on this one now) 
+* each post is a sub folder of `/content/blog`, the post folder which holds the post content in markdown format and all images of the post
+  * The post folder is named by the `postId` = `publishedDate` + space + `postName` 
+    * `publishedDate` format is yyyy-MM-dd (i.e. `2015-08-19`)
+    * `postName` (i.e `Tap hoc Mardown`) is optional (can be empty). **It is not the title of the post.**
+  * The post folder **MUST** contain the file `vi.md` which is the post content in Vietnamese. all other files/images are optional. 
+  * `en.md` is the content in english, `fr.md` is the content in french..
+  * Each `*.md` files contains a header which is a collection of meta-data `key:value`. The header in the above example is:
+
+    ```
+    <!---
+    title: Tập học viết Markdown
+    author: Hiep
+    language: jp
+    -->
+    ```
+
+  * The meta data `title` and `author` are required, all other meta-data are optional
+  * The meta data `lang` is optional. The `vi.md` might not contain a vietnamese content, but a japanese content. In this case, the writer will add the meta data `lang: jp` to the header. 
+    * if the meta data `lang` is not present in the header of `vi.md`, so the language of the post is `vi`
+    * if the meta data `lang` is not present in the header of `fr.md`, so the language of the post is `fr`
+    * if the meta data `lang` is not present in the header of `en.md`, so the language of the post is `en`
+
+#Language fallback Rule
+
+On both frontend and backend, if the language request is not found, it must to fallback to `vi`
+
+#Server Side API
+
+##Post collection 
+
+A request to 
+  `backend/blog.php?page=1&lang=fr`
+
+returns the extraction of the first 10 blog posts in the chronological order
+
+```
+{
+  "page": 1,
+  "totalpages": 7,
+  "totalposts": 125
+  "lang":"fr", /*lang from the request*/
+  "posts": 
+  [
+    {
+      "publish": "2015-08-19", 
+      "name": "Tap hoc Markdown",
+      "title": "Tập học viết Markdown",
+      "author": "Hiệp"
+      "lang":"fr",   /*lang of the post*/
+      ...            /* other metadata found in the header of "fr.md" */
+      "excerpt": "First 200 characters of the blog post stripped markdown format"
+    },
+    {
+      "publish": "2015-08-18", 
+      "name": "Lorem ipsum dolor sit ",
+      "title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
+      "author": "Tich Ky"
+      "lang":"vi",   /* fallback to "vi" because "fr.md" not found */
+      ...            /* other metadata found in the header of "vi.md" */
+      "excerpt": "Lorem ipsum dolor sit amet, consectetuer"
+    }
+    ...
+  ]
+}
+```
+
+Example:
+
+A request to 
+  `backend/blog.php?page=1&lang=fr`
+
+should read the first 10 files `fr.md` (if exists) otherwise it should read `vi.md`
+for each file, it must to compute the "excerpt" text by stripping the markdown format (convert markdown format to text plain) then return the excerpt text along-side with other metadata
+
+## Recent post (No need for now)
+
+A request to 
+
+  `backend/recentpost.php&lang=fr`
+
+returns the title (and publish date) of the 20 last recent posts in the chronological order 
+
+ ```
+{
+  "page": 1,
+  "totalpages": 7,
+  "totalposts": 125
+  "lang":"fr", /*lang from the request*/
+  "posts": 
+  [
+    {
+      "publish": "2015-08-19", 
+      "name": "Tap hoc Markdown",
+      "title": "Tập học viết Markdown",
+      "author": "Hiệp"
+      "lang":"fr",   /*lang of the post*/
+      ...            /* other metadata found in the header of "fr.md" */
+      "excerpt": "First 200 characters of the blog post"
+    },
+    {
+      "publish": "2015-08-18", 
+      "name": "Lorem ipsum dolor sit ",
+      "title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
+      "author": "Tich Ky"
+      "lang":"vi",   /* fallback to "vi" because "fr.md" not found */
+      ...            /* other metadata found in the header of "vi.md" */
+      "excerpt": "Lorem ipsum dolor sit amet, consectetuer"
+    }
+    ...
+  ]
+}
+```
+
+## Search (No need for now)
+
+A request to 
+
+  `backend/search.php&s=Choisy%20le%20roi&page=1&lang=fr`
+
+returns the 20 first extraction of the post which contains `Choisy le roi` in french (same format as `blog.php`)
