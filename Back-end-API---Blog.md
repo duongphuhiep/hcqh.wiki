@@ -35,7 +35,7 @@ lang: jp
     <!---
     title: Tập học viết Markdown
     author: Hiep
-    language: jp
+    lang: jp
     -->
     ```
 
