@@ -19,17 +19,23 @@ lang: jp
 ```
 ## Explanation
 
-* the `/content` folder holds the content and configuration of every pages
-  * the `/content/home` folder holds the configuration of homepage, banner
-  * the `/content/locals` folder holds the general translation text (as a dictionary)
-  * the `/content/blog` folder holds all blog posts (we will focus on this one now) 
-* each post is a sub folder of `/content/blog`, the post folder which holds the post content in markdown format and all images of the post
-  * The post folder is named by the `postId` = `publishedDate` + space + `postName` 
-    * `publishedDate` format is yyyy-MM-dd (i.e. `2015-08-19`)
-    * `postName` (i.e `Tap hoc Mardown`) is optional (can be empty). **It is not the title of the post.**
-  * The post folder **MUST** contain the file `vi.md` which is the post content in Vietnamese. all other files/images are optional. 
-  * `en.md` is the content in english, `fr.md` is the content in french..
-  * Each `*.md` files contains a header which is a collection of meta-data `key:value`. The header in the above example is:
+The `/content` folder contains the contents and configurations of every pages
+* the `/content/home` folder contains the configuration of the homepage, the banner...
+* the `/content/locals` folder contains the general translation text (as a dictionary)
+* the `/content/blog` folder contains all the blog posts, each post is a folder (post folder).
+
+### Post folder
+
+A post folder contains the post content in markdown format and all images of the post. It is a sub folder of `/content/blog`, 
+* The post folder name is the `postId` = `publishedDate` + space + `postName` 
+  * `publishedDate` format is yyyy-MM-dd (i.e. `2015-08-19`)
+  * `postName` (i.e `Tap hoc Mardown`) is optional (can be empty). **It inot the title of the post.**
+* The post folder **MUST** to contain the file `vi.md` which is the post content in Vietnamese. all other files/images are optional. 
+* `en.md` is the content in english, `fr.md` is the content in french..
+
+### Post header
+
+Each `*.md` file contains a header which is a collection of meta-data `key:value`. Example:
 
     ```
     <!--
@@ -39,11 +45,11 @@ lang: jp
     -->
     ```
 
-  * The meta data `title` and `author` are required, all other meta-data are optional
-  * The meta data `lang` is optional. The `vi.md` might not contain a vietnamese content, but a japanese content. In this case, the writer will add the meta data `lang: jp` to the header. 
-    * if the meta data `lang` is not present in the header of `vi.md`, so the language of the post is `vi`
-    * if the meta data `lang` is not present in the header of `fr.md`, so the language of the post is `fr`
-    * if the meta data `lang` is not present in the header of `en.md`, so the language of the post is `en`
+* The meta data `title` and `author` are required, all other meta-data are optional.
+* The meta data `lang` is optional. The `vi.md` might not contain a vietnamese content, but a japanese content. In this case, the writer will add the meta data `lang: jp` to the header. 
+  * if the meta data `lang` is not present in the header of `vi.md`, then the actual language of the post is `vi`
+  * if the meta data `lang` is not present in the header of `fr.md`, then the actual language of the post is `fr`
+  * if the meta data `lang` is not present in the header of `en.md`, then the actual language of the post is `en`
 
 #Language fallback Rule
 
@@ -71,7 +77,7 @@ returns the extraction of the first 10 blog posts in the chronological order
       "name": "Tap hoc Markdown",
       "title": "Tập học viết Markdown",
       "author": "Hiệp"
-      "lang":"fr",   /*lang of the post*/
+      "lang":"fr",   /* actual language of the post*/
       ...            /* other metadata found in the header of "fr.md" */
       "excerpt": "First 200 characters of the blog post stripped markdown format"
     },
@@ -88,6 +94,8 @@ returns the extraction of the first 10 blog posts in the chronological order
   ]
 }
 ```
+
+And so on with `?page=2`, `?page=3`..
 
 Example:
 
