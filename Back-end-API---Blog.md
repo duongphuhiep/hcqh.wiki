@@ -36,15 +36,13 @@ A post folder contains the post content in markdown format and all images of the
 ### Post header
 
 Each `*.md` file contains a header which is a collection of meta-data `key:value`. Example:
-
-    ```
-    <!--
-    title: Tập học viết Markdown
-    author: Hiep
-    lang: jp
-    -->
-    ```
-
+```
+<!--
+title: Tập học viết Markdown
+author: Hiep
+lang: jp
+-->
+```
 * The meta data `title` and `author` are required, all other meta-data are optional.
 * The meta data `lang` is optional. The `vi.md` might not contain a vietnamese content, but a japanese content. In this case, the writer will add the meta data `lang: jp` to the header. 
   * if the meta data `lang` is not present in the header of `vi.md`, then the actual language of the post is `vi`
