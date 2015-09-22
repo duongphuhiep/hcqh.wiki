@@ -10,7 +10,12 @@ The website tends to be a Single Page application
  * [commonmarkjs](https://github.com/jgm/commonmark.js) to render Markdown data
  * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
  * [lodash.debounce](https://lodash.com/docs#debounce)
- 
+
+* Front-end administration application
+ * [Polymer](https://www.polymer-project.org/1.0/) based application 
+ * Use [browserify](http://browserify.org/) for modularization and bundling
+ * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
+
 * Back-end - provide API to access to database
  * PHP 
  * the database is files-based in the `/content` folder, and will be manipulated by Cô Chú 
