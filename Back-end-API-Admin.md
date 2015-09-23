@@ -6,55 +6,78 @@ Administration application uses this Admin API to manage the server database.
 
 ## List the blog posts
 
-Request
+### Request
 * `admin.php`
 * `POST`
 * `{'action': 'ls', 'path': 'content/blog'}`
 
-Response 
-* application/json
+### Expectation
+Server returns the list of `postId` (return the `ls content/blog` on server)
+
+### Response 
+* `application/json`
 * `[ "2015-05-16 Nunquam locus", "2015-05-15 Nunquam locus medicina"... ]`
 
 ## List the post items of a blog post
 
-Request
+### Request
 * `admin.php`
 * `POST`
 * `{'action': 'ls', 'path': 'content/blog/2015-05-15 Nunquam locus medicina'}`
 
-Response 
+### Expectation
+Server returns the list of all post item in the post folder (return the `ls content/blog/2015-05-15 Nunquam locus medicina` on server)
+
+### Response 
 * application/json
 * `[ "vi.md", "fr.md", "image1.png", "image2.jpg"... ]`
 
 ## Rename a post or an item
 
-Request
+### Request
 * `admin.php`
 * `POST`
 * `{'action': 'ren',  
     'path': 'content/blog/2015-05-15 Nunquam locus medicina',  
     'newname': '2015-05-15 Nunquam medicina'  
-    'admintoken': '148654374898766572' }`
+    'admintoken': '148654374898766572' 
+}`
 
-Response 
+### Expectation
+* Server check the `admintoken` validity
+* if the `admintoken` is ok
+  * rename the file/folder of `path` with `newname`
+  * return `ls` of the parent folder, so the client will refresh itself to see the element with the new name.
+* if the `admintoken` is not valid
+  * return `401 Unauthorize operation`
+
+### Response 
 * `application/json, 200`
-* `{ result: OK}`
+* `[ "2015-05-16 Nunquam locus", "2015-05-15 Nunquam medicina"... ]`
 or 
 * `application/json, 401`
 * `{ result: Unauthorize operation}`
 
 ## Remove a post or an item
 
-Request
+### Request
 * `admin.php`
 * `POST`
 * `{'action': 'rm',  
     'path': 'content/blog/2015-05-15 Nunquam locus medicina',  
     'admintoken': '148654374898766572' }`
 
-Response 
+### Expectation
+* Server check the `admintoken` validity
+* if the `admintoken` is ok
+  * remove the file/folder of `path`
+  * return `ls` of the parent folder, so the client will refresh itself to see the element is removed.
+* if the `admintoken` is not valid
+  * return `401 Unauthorize operation`
+
+### Response 
 * `application/json, 200`
-* `{ result: OK}`
+* `[ "2015-05-16 Nunquam locus", ... ]`
 or 
 * application/json, 401
 * `{ result: Unauthorize operation }`
