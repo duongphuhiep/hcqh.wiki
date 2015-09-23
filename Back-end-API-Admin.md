@@ -9,7 +9,7 @@ Administration application uses this Admin API to manage the server database.
 Request
 * `admin.php`
 * `POST`
-* `{'action': 'ls', 'folder': 'content/blog'}`
+* `{'action': 'ls', 'path': 'content/blog'}`
 
 Response 
 * application/json
@@ -20,7 +20,7 @@ Response
 Request
 * `admin.php`
 * `POST`
-* `{'action': 'ls', 'folder': 'content/blog/2015-05-15 Nunquam locus medicina'}`
+* `{'action': 'ls', 'path': 'content/blog/2015-05-15 Nunquam locus medicina'}`
 
 Response 
 * application/json
@@ -32,7 +32,7 @@ Request
 * `admin.php`
 * `POST`
 * `{'action': 'ren',  
-    'item': 'content/blog/2015-05-15 Nunquam locus medicina',  
+    'path': 'content/blog/2015-05-15 Nunquam locus medicina',  
     'newname': '2015-05-15 Nunquam medicina'  
     'admintoken': '148654374898766572' }`
 
@@ -49,7 +49,7 @@ Request
 * `admin.php`
 * `POST`
 * `{'action': 'rm',  
-    'item': 'content/blog/2015-05-15 Nunquam locus medicina',  
+    'path': 'content/blog/2015-05-15 Nunquam locus medicina',  
     'admintoken': '148654374898766572' }`
 
 Response 
@@ -74,4 +74,3 @@ or
 # Admin API Specs
 
 deduire from the above client needs
-
