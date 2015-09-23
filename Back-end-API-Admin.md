@@ -1,6 +1,6 @@
 # Use case
 
-Administration application uses this Admin API to manage the server database.
+Administration application uses this Admin API to manage the server [Database].
 
 # Client needs
 
@@ -97,3 +97,5 @@ or
 # Admin API Specs
 
 deduire from the above client needs
+
+[Database]: https://github.com/duongphuhiep/hcqh/wiki/Database
