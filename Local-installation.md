@@ -18,3 +18,39 @@ gulp watch      ##listen for files change to rebuilt the dist/*
 * then minify it `/dist/main.min.js`
   * you can manually compile `/dist/main*.js` with `gulp bundle`
 * then `live-server` will see changes in `/dist` and ask to browser to refresh the local web page `localhost:8080`
+
+# Backend PHP
+Install [Uwamp](http://www.uwamp.com/en/)
+
+## Create hard link on Windows
+
+I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard link 
+
+    mklink /J D:\server\UwAmp\www\hcqh D:\dev-js\hcqh
+    
+* `/J` for folder
+* `/H` for folder
+
+## Solve Apache `localhost` cannot connect to GoogleApis
+
+`locahost` cannot connect to `https`, so the command
+
+    $ch = curl_init("https://www.googleapis.com/oauth2/v3/tokeninfo");
+
+won't work on apache `localhost`, though it works on Godaddy
+
+So to make it work on the `localhost`:
+
+### Method 1: 
+
+    $ch = curl_init("https://www.googleapis.com/oauth2/v3/tokeninfo");
+    curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+    curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);
+
+Not good because we have to change the production code
+
+### Method 2: edit `php.ini`
+
+    curl.cainfo = D:\server\UwAmp\cacert.pem
+
+`cacert.pem` is downloaded [from here](https://codeload.github.com/VersatilityWerks/5719158/zip/master)  (thanks [stackoverflow](http://stackoverflow.com/a/32006387/347051))
