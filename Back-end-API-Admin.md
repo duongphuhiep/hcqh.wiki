@@ -39,16 +39,16 @@ Server returns the list of all post item in the post folder (return the `ls cont
 * `POST`
 * `{'action': 'ren',  
     'path': 'content/blog/2015-05-15 Nunquam locus medicina',  
-    'newname': '2015-05-15 Nunquam medicina'  
-    'admintoken': '148654374898766572' 
+    'newName': '2015-05-15 Nunquam medicina'  
+    'adminToken': '148654374898766572' 
 }`
 
 ### Expectation
-* Server check the `admintoken` validity
-* if the `admintoken` is ok
-  * rename the file/folder of `path` with `newname`
+* Server check the `adminToken` validity
+* if the `adminToken` is ok
+  * rename the file/folder of `path` with `newName`
   * return `ls` of the parent folder, so the client will refresh itself to see the element with the new name.
-* if the `admintoken` is not valid
+* if the `adminToken` is not valid
   * return `401 Unauthorize operation`
 
 ### Response 
@@ -65,14 +65,14 @@ or
 * `POST`
 * `{'action': 'rm',  
     'path': 'content/blog/2015-05-15 Nunquam locus medicina',  
-    'admintoken': '148654374898766572' }`
+    'adminToken': '148654374898766572' }`
 
 ### Expectation
-* Server check the `admintoken` validity
-* if the `admintoken` is ok
+* Server check the `adminToken` validity
+* if the `adminToken` is ok
   * remove the file/folder of `path`
   * return `ls` of the parent folder, so the client will refresh itself to see the element is removed.
-* if the `admintoken` is not valid
+* if the `adminToken` is not valid
   * return `401 Unauthorize operation`
 
 ### Response 
