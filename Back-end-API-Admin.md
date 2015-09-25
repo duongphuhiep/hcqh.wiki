@@ -38,7 +38,8 @@ Server returns the list of all post item in the post folder (return the `ls cont
 * `admin.php`
 * `POST`
 * `{'action': 'ren',  
-    'path': 'content/blog/2015-05-15 Nunquam locus medicina',  
+    'parentPath': 'content/blog/',  
+    'currentName': '2015-05-15 Nunquam locus medicina'
     'newName': '2015-05-15 Nunquam medicina'  
     'adminToken': '148654374898766572' 
 }`
@@ -46,8 +47,8 @@ Server returns the list of all post item in the post folder (return the `ls cont
 ### Expectation
 * Server check the `adminToken` validity
 * if the `adminToken` is ok
-  * rename the file/folder of `path` with `newName`
-  * return `ls` of the parent folder, so the client will refresh itself to see the element with the new name.
+  * rename the file/folder of `currentName` with `newName` in the `parentPath`
+  * return `ls` of the `parentPath`, so the client will refresh itself to see the element with the new name.
 * if the `adminToken` is not valid
   * return `401 Unauthorize operation`
 
