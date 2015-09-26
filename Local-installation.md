@@ -19,8 +19,9 @@ gulp watch      ##listen for files change to rebuilt the dist/*
   * you can manually compile `/dist/main*.js` with `gulp bundle`
 * then `live-server` will see changes in `/dist` and ask to browser to refresh the local web page `localhost:8080`
 
-# Backend PHP
-Install [Uwamp](http://www.uwamp.com/en/)
+# Backend PHP on local
+
+On Windows, install [Uwamp](http://www.uwamp.com/en/)
 
 ## Create hard link on Windows
 
@@ -54,3 +55,11 @@ Not good because we have to change the production code
     curl.cainfo = D:\server\UwAmp\cacert.pem
 
 `cacert.pem` is downloaded [from here](https://codeload.github.com/VersatilityWerks/5719158/zip/master)  (thanks [stackoverflow](http://stackoverflow.com/a/32006387/347051))
+
+## `scandir` returned deleted folder
+
+The backend API implement a `rm` function which delete a file/folder then return a list of the sibling files/folder.
+
+After deleting the folder `foo` with `rmdir("parent/foo")` the function `scandir(parent)` is called to return the list of the sibiling of the `foo` folder but we still see `foo` in this list. `foo` is deleted but `scandir` didn't returned the updated list.
+
+[It might be a Windows problem](http://stackoverflow.com/questions/13078251/php-function-scandir-shows-deleted-directory-when-deleted-directory-was-open-i)
