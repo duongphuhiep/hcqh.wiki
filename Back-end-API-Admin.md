@@ -65,7 +65,8 @@ or
 * `admin.php`
 * `POST`
 * `{'action': 'rm',  
-    'path': 'content/blog/2015-05-15 Nunquam locus medicina',  
+    'parentPath': 'content/blog/',  
+    'itemName': '2015-05-15 Nunquam locus medicina'
     'adminToken': '148654374898766572' }`
 
 ### Expectation
