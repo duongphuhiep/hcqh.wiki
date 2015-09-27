@@ -50,11 +50,12 @@ So to make it work on the `localhost`:
 
 Not good because we have to change the production code
 
-### Method 2: edit `php.ini`
+### Method 2: edit `php.ini` 
 
     curl.cainfo = D:\server\UwAmp\cacert.pem
 
-`cacert.pem` is downloaded [from here](https://codeload.github.com/VersatilityWerks/5719158/zip/master)  (thanks [stackoverflow](http://stackoverflow.com/a/32006387/347051))
+* `cacert.pem` is downloaded [from here](https://codeload.github.com/VersatilityWerks/5719158/zip/master)  (thanks [stackoverflow](http://stackoverflow.com/a/32006387/347051))
+* on my machine the `php.ini` is `D:\server\UwAmp\bin\php\php-5.x.x\php_uwamp.ini`
 
 ## `scandir` returned deleted folder
 
