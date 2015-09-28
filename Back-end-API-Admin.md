@@ -100,4 +100,14 @@ or
 
 deduire from the above client needs
 
+  * Use XHR with XHR Body for the following operation
+    * Listing (`ls`)
+    * Deleting (`rm`)
+    * Renaming (`rn`)
+    * Editing text file
+  * Use [XHR2 with FormData for uploading](http://www.html5rocks.com/en/tutorials/file/xhr2/) operation
+    * Upload request is a `POST` request, and must to have the following parameters 
+      * `adminToken` - so that the server use it to authentify user
+      * `serverFolder` - where the file will be upload in the server
+
 [Database]: https://github.com/duongphuhiep/hcqh/wiki/Database
