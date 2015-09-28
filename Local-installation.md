@@ -64,3 +64,16 @@ The backend API implement a `rm` function which delete a file/folder then return
 After deleting the folder `foo` with `rmdir("parent/foo")` the function `scandir(parent)` is called to return the list of the sibiling of the `foo` folder but we still see `foo` in this list. `foo` is deleted but `scandir` didn't returned the updated list.
 
 [It might be a Windows problem](http://stackoverflow.com/questions/13078251/php-function-scandir-shows-deleted-directory-when-deleted-directory-was-open-i)
+
+## Handling file upload
+
+Config the `php.ini`
+* session.upload_progress.enabled = On
+* upload_tmp_dir = D:\server\UwAmp\temp
+* upload_max_filesize = 8M
+* max_file_uploads = 20
+
+Dev
+* [Client uses XHR2](http://www.html5rocks.com/en/tutorials/file/xhr2/)
+* Server uses $_POST and $_FILES
+
