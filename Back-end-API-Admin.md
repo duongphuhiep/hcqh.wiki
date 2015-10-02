@@ -4,7 +4,7 @@ Administration application uses this Admin API to manage the server [Database].
 
 # Client needs
 
-## List the blog posts
+## 1) List the blog posts
 
 ### Request
 * `admin.php`
@@ -18,7 +18,7 @@ Server returns the list of `postId` (return the `ls content/blog` on server)
 * `application/json`
 * `[ "2015-05-16 Nunquam locus", "2015-05-15 Nunquam locus medicina"... ]`
 
-## List the post items of a blog post
+## 2) List the post items of a blog post
 
 ### Request
 * `admin.php`
@@ -32,7 +32,7 @@ Server returns the list of all post item in the post folder (return the `ls cont
 * application/json
 * `[ "vi.md", "fr.md", "image1.png", "image2.jpg"... ]`
 
-## Rename a post or an item
+## 3) Rename a post or an item
 
 ### Request
 * `admin.php`
@@ -59,7 +59,7 @@ or
 * `application/json, 401`
 * `{ result: Unauthorize operation}`
 
-## Remove a post or an item
+## 4) Remove a post or an item
 
 ### Request
 * `admin.php`
@@ -84,17 +84,41 @@ or
 * application/json, 401
 * `{ result: Unauthorize operation }`
 
-## list/remove/upload images to various folders
+## 5) List/remove/upload images to various folders
 
 * `content/blog/*/` (post folders )
 * `content/member/`
 * `content/home/banner`
 
-## edit some text files on server
+## 6) Edit some text files on server
 
 * `content/blog/*/*.md`
 * `content/member/config.txt`
 * `home/banner/config.txt`
+
+### Request
+* `admin.php`
+* `POST`
+* `{'action': 'save'
+    'filePath': 'content/blog/2015-05-15 Nunquam locus medicina/vi.md',  
+    'newContent': 'Đây là nội dung file text cần lưu',  
+    'adminToken': '148654374898766572' }`
+
+### Expectation
+* Server check the `adminToken` validity
+* if the `adminToken` is ok
+  * save the `newContent` in the `filePath`
+  * re-open `filePath` and reload the content inside, and return as text
+* if the `adminToken` is not valid
+  * return `401 Unauthorize operation`
+
+### Response 
+* `text/plain, 200`
+* `'Đây là nội dung file text cần lưu'`
+or 
+* application/json, 401
+* `{ result: Unauthorize operation }`
+
 
 # Admin API Specs
 
