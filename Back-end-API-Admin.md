@@ -92,15 +92,15 @@ or
 
 ## 6) Create text files on server
 
-Administrator can create files `content/blog/*/[en|fr].md`
+Administrator can copy `vi.md` to create files `content/blog/*/[en|fr].md` from 
 
 ### Request
 * `admin.php`
 * `POST`
-* `{'action': 'create'
+* `{'action': 'cp'
     'parentPath': 'content/blog/2015-05-15 Nunquam locus medicina',  
-    'fileName': 'fr.md'
-    'content': 'Some initial content',  
+    'srcFileName': 'vi.md'
+    'destFileName': 'fr.md',  
     'adminToken': '148654374898766572' }`
 
 ### Expectation
@@ -116,8 +116,9 @@ Administrator can create files `content/blog/*/[en|fr].md`
 * application/json
 * `[ "vi.md", "fr.md", "image1.png", "image2.jpg"... ]`
 or 
-* application/json, 401
-* `{ result: Unauthorize operation }`
+* application/text, 401
+or
+* application/text, 409
 
 ## 7) Edit some text files on server
 
