@@ -90,7 +90,36 @@ or
 * `content/member/`
 * `content/home/banner`
 
-## 6) Edit some text files on server
+## 6) Create text files on server
+
+Administrator can create files `content/blog/*/[en|fr].md`
+
+### Request
+* `admin.php`
+* `POST`
+* `{'action': 'create'
+    'parentPath': 'content/blog/2015-05-15 Nunquam locus medicina',  
+    'fileName': 'fr.md'
+    'content': 'Some initial content',  
+    'adminToken': '148654374898766572' }`
+
+### Expectation
+* Server check the `adminToken` validity
+* if the `adminToken` is ok
+  * create a new file with the initial `content` in the `parentPath`
+  * Send `409 Conflict` response if the file already exist
+  * return `ls parentPath`
+* if the `adminToken` is not valid
+  * return `401 Unauthorize operation`
+
+### Response 
+* application/json
+* `[ "vi.md", "fr.md", "image1.png", "image2.jpg"... ]`
+or 
+* application/json, 401
+* `{ result: Unauthorize operation }`
+
+## 7) Edit some text files on server
 
 * `content/blog/*/*.md`
 * `content/member/config.txt`
@@ -120,6 +149,7 @@ or
 * `{ result: Unauthorize operation }`
 
 
+
 # Admin API Specs
 
 deduire from the above client needs
@@ -128,7 +158,8 @@ deduire from the above client needs
     * Listing (`ls`)
     * Deleting (`rm`)
     * Renaming (`rn`)
-    * Editing text file
+    * Creating ('create')
+    * Editing text file ('save')
   * Use [XHR2 with FormData for uploading](http://www.html5rocks.com/en/tutorials/file/xhr2/) operation
     * Upload request is a `POST` request, and must to have the following parameters 
       * `adminToken` - so that the server use it to authentify user
