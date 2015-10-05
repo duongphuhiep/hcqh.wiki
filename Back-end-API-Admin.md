@@ -149,7 +149,36 @@ or
 * application/json, 401
 * `{ result: Unauthorize operation }`
 
+## 8) Create new Post
 
+### Request
+* `admin.php`
+* `POST`
+* `{'action': 'newpost'
+    'postName': 'Nunquam locus medicina',  
+    'adminToken': '148654374898766572' }`
+
+### Expectation
+* Server check the `adminToken` validity
+* if the `adminToken` is ok
+  * compute the `$postId` = `PublishDate` (now) + `postName` (eg: `2015-05-15 Nunquam locus medicina`)
+  * create new post folder with the `postId` in `content/blog/`
+  * create a default file `vi.md` with header (`content/blog/2015-05-15 Nunquam locus medicina/vi.md`)
+```
+   <!--
+   title: postName
+   author: Administrator Name
+   --> 
+```
+  * return `ls` of the new post folder
+* if the `adminToken` is not valid
+  * return `401 Unauthorize operation`
+
+### Response 
+* `application/json, 200`
+* `[vi.md]`
+or 
+* application/json, 401
 
 # Admin API Specs
 
