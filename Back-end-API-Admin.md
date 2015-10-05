@@ -170,15 +170,16 @@ or
    author: Administrator Name
    --> 
 ```
-  * return `ls` of the new post folder
+  * return list of all the postId and the new created `postId`
 * if the `adminToken` is not valid
   * return `401 Unauthorize operation`
 
 ### Response 
 * `application/json, 200`
-* `[vi.md]`
+* `{newPostId: '2015-05-15 Nunquam locus medicina', 
+    allPostIds:[2015-05-14 foo, 2015-05-15 Nunquam locus medicina,..]}`
 or 
-* application/json, 401
+* text/plain, 401
 
 # Admin API Specs
 
