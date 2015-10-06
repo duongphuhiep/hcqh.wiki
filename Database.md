@@ -36,8 +36,13 @@ author: Hiep
 lang: jp
 -->
 ```
-* The meta data `title` and `author` are required, all other meta-data are optional.
-* The meta data `lang` is optional. The `vi.md` might not contain a vietnamese content, but a japanese content. In this case, the writer will add the meta data `lang: jp` to the header. 
+The meta data `title` and `author` are required, all other meta-data are optional.
+
+## `lang` meta-data
+The `vi.md` might not contain a vietnamese content, but a japanese content. In this case, the writer will add the meta-data `lang: jp` to the header. 
   * if the meta data `lang` is not present in the header of `vi.md`, then the actual language of the post is `vi`
   * if the meta data `lang` is not present in the header of `fr.md`, then the actual language of the post is `fr`
   * if the meta data `lang` is not present in the header of `en.md`, then the actual language of the post is `en`
+
+## `status` meta-data
+The post is sometimes not completed and writer doesn't want it to be visible on the website. In this case, the writer will add the meta-data `status` with value `draft`, `hidden`, `need to be reviewed`.. or anything except `completed`. So a post should only be visible if its `status` is `completed` or is not set.
