@@ -52,16 +52,22 @@ Example:
 
 A request to  
   `backend/blog.php?page=1&lang=fr`
-The back-end API will
-* `ls /content/blog` (cf. [Database]) all the folders whose name is a valid `postId`, and ignore other meaningless folder.
-* parse the `fr.md` in the first 10 folders or fallback to `vi.md` (if the `fr.md` is not found in the post folder)
-  * post folders which do not contains `vi.md` are considered meaningless
-* for each `*.md` (either `fr.md` or `vi.md`) file 
-  * it must to compute the "excerpt" text by reading the first 200 characters and stripping the markdown format (convert markdown format to text plain) 
-  * parse the [header][meta-data]: 
-    * compute the actual `lang` [meta-data]. if the `lang` [meta-data] is not present in the header, so it is the file name (without the `md` extension of course)
-    * parse other `key: value` [meta-data]
+
+The service will
+* `ls /content/blog` (cf. [Database]) all the folders whose name is a [**valid** `postId`][postId], and ignore other **invalid** folders.
+* Parse the `fr.md` in the first 10 folders or fallback to `vi.md` (if the `fr.md` is not found in the post folder)
+  * post folders which do not contains `vi.md` are considered **invalid**
+* For each `*.md` (either `fr.md` or `vi.md`) file 
+  * Parse the [header][meta-data]: 
+    * check the [`status` meta-data]
+      * If it is not present in the header, so the post is valid. 
+      * If it is present but the value is NOT `completed` so this post is **invalid**.    
+    * compute the actual language of the post. If the [`lang` meta-data] is not present, so the actual language is the file name (without the `md` extension)
+    * parse other `key: value` [meta-data] all of meta-data should present in the result
+  * Compute the "excerpt" text by reading the first 200 characters and stripping the markdown format (convert markdown format to text plain) 
 * construct and return the json
+
+Note: This pseudo-algorithm only help to understand the requirement. The service must to "find out" and return 10 **valid** posts.
 
 ## Recent post (No need for now)
 
@@ -84,7 +90,7 @@ returns the title (and publish date) of the 20 last recent posts in the chronolo
       "name": "Tap hoc Markdown",
       "title": "Tập học viết Markdown",
       "author": "Hiệp"
-      "lang":"fr",   /*lang of the post*/
+      "lang":"fr",   /* actual language of the post */
       ...            /* other metadata found in the header of "fr.md" */
       "excerpt": "First 200 characters of the blog post"
     },
@@ -110,5 +116,8 @@ A request to
 
 returns the 20 first extraction of the post which contains `Choisy le roi` in french (same format as `blog.php`)
 
+[postId]: https://github.com/duongphuhiep/hcqh/wiki/Database#post-folder
+[`status` meta-data]: https://github.com/duongphuhiep/hcqh/wiki/Database#status-meta-data
+[`lang` meta-data]: https://github.com/duongphuhiep/hcqh/wiki/Database#lang-meta-data
 [meta-data]: https://github.com/duongphuhiep/hcqh/wiki/Database#post-header---meta-data
 [Database]: https://github.com/duongphuhiep/hcqh/wiki/Database
