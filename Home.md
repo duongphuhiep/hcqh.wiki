@@ -37,5 +37,9 @@ The 3 applications in this project are separated, and used different library sta
  * The [`content`](https://github.com/duongphuhiep/hcqh/tree/master/content) is the [database]
  * The [`admin`](https://github.com/duongphuhiep/hcqh/tree/master/admin) contains codes of the Admin application ([Polymer](https://www.polymer-project.org/1.0/) based application)
  * The [`backend`](https://github.com/duongphuhiep/hcqh/tree/master/backend) contains codes of the Backend service in PHP
+ * [`app`](https://github.com/duongphuhiep/hcqh/tree/master/app), [`lib`](https://github.com/duongphuhiep/hcqh/tree/master/lib), [`index.html`]((https://github.com/duongphuhiep/hcqh/tree/master/index.html) is codes of the Website application
+ * The [`backend_mock`](https://github.com/duongphuhiep/hcqh/tree/master/backend_mock) is used by both the Admin and the Website application, it used [sinonjs](http://sinonjs.org/docs/#server) to stub ajax request and fake the response. 
+     * The Website works without backend. 
+     * The Admin app works won't work because I did not fully mock the Admin API Service (it is possible)
  
 [database]: https://github.com/duongphuhiep/hcqh/wiki/Database
