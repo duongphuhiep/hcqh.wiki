@@ -34,8 +34,8 @@ I chose to implement as much complexity as possible on the Front-end (Website & 
 
 The 3 applications in this project are separated, and used different library stack, so it is better to separate them into 3 independent projects. However, the 3 applications are quite simple, I want to try how far it could get to manage them all together in one place. It's quite messy, but acceptable. I managed to [build, test, deploy](https://github.com/duongphuhiep/hcqh/wiki/Local-installation) these 3 application easily thanks to [Gulp](http://gulpjs.com/).. 
 
- * The [`content`](/content) is the [database]
- * The [`admin`](/admin) contains codes of the Admin application ([Polymer](https://www.polymer-project.org/1.0/) based application)
- * The [`backend`](/backend) contains codes of the Backend service in PHP
+ * The [`content`](https://github.com/duongphuhiep/hcqh/tree/master/content) is the [database]
+ * The [`https://github.com/duongphuhiep/hcqh/tree/master/admin) contains codes of the Admin application ([Polymer](https://www.polymer-project.org/1.0/) based application)
+ * The [`backend`](https://github.com/duongphuhiep/hcqh/tree/master/backend) contains codes of the Backend service in PHP
  
 [database]: https://github.com/duongphuhiep/hcqh/wiki/Database
