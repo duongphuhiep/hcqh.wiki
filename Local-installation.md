@@ -49,17 +49,17 @@ Build a website means to
 [gulpfile.js](https://github.com/duongphuhiep/hcqh/blob/master/gulpfile.js) is programmed with many task
 
 * `gulp gen` will compile all riot tag `app/*.tag` to the `_gen` folder, it also move all the applicatif javascript to this folder
-* `gulp bundle` uses [`browserify`](http://browserify.org/) to concatenate every javascript together to `_dist/main.js`. Now you can play with the website at `localhost:8080` if you are using [`live-server`] 
-* `gulp prod` will minify `_dist/main.js` to `_prod/main.js`. You need to run only one command `gulp prod`, it will do the `gulp gen` and `gulp bundle` for you
-* `gulp prod_content` will do a `gulp prod` in plus copy the sample `content` folder to the `_prod` folder so that you can test the website after minifying on the `_prod` folder
+* `gulp bundle` uses [`browserify`](http://browserify.org/) to concatenate every javascript together to `_dist/main.js`. After having this file, you can play with the website at `localhost:8080` if you are using [`live-server`] as the above example.
+* `gulp prod` will minify `_dist/main.js` to `_prod/_dist/main.js`. You need to run only one command `gulp prod`, it will do the `gulp gen` and `gulp bundle` for you.
+* `gulp prod_content` will do a `gulp prod` in plus copy the sample `content` folder to the `_prod` folder so that you can test the website after minifying on the `_prod` folder.
 
 Example
 ```
     gulp prod_content
     live-server         # create a http server, automatically open Chrome at localhost:8080
-    
-    Now, you must to navigate to localhost:8080/_prod so you can test the website with the minify package
-```
+```    
+`localhost:8080` is the website with the concatenate package `_dist/main.js` you have to navigate to `localhost:8080/_prod` to test the website using the minify packages.
+
  
 **Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy, Nothing out-side of the `_prod` folder should be in production
 
