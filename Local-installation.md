@@ -58,12 +58,12 @@ Example
     gulp prod_content
     live-server         # create a http server, automatically open Chrome at localhost:8080
 ```    
-`localhost:8080` is the website with the concatenate package `_dist/main.js` you have to navigate to `localhost:8080/_prod` to test the website using the minify packages.
+`localhost:8080` is the website with the concatenate package `_dist/main.js`. You will have to navigate to `localhost:8080/_prod` in order to test the website using the minify packages.
 
  
-**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy, Nothing out-side of the `_prod` folder should be in production
+**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be in production
 
-# Run website with [LAMP]/[UWAMP]
+# 4) Run website with [LAMP]/[UWAMP]
 
 I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard link hard link on Windows:
 
