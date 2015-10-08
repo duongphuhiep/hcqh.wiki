@@ -26,9 +26,9 @@
     npm install	    # it will generate the node_modules folder
     bower install   # it will generate the bower_components folder
 ```
-After each `git pull` 
-* if you see changes in [`package.json`](https://github.com/duongphuhiep/hcqh/blob/master/package.json) you should run `npm install` 
-* if you see changes in [`bower.json`](https://github.com/duongphuhiep/hcqh/blob/master/package.json) you should run `bower install`
+**Important**: After each `git pull` 
+* if you see changes in [`package.json`](https://github.com/duongphuhiep/hcqh/blob/master/package.json) you should run `npm install` again.
+* if you see changes in [`bower.json`](https://github.com/duongphuhiep/hcqh/blob/master/package.json) you should run `bower install` again.
 
 # 3) Build the Website
 
