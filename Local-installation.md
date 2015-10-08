@@ -1,36 +1,84 @@
-Require: [nodejs](https://nodejs.org/)
+# 1) Requirement
 
+* Developers must to install [nodejs](https://nodejs.org/). 
+* Install [`bower`] the 2 front-end applications used [`bower`] to manage dependencies packages.
 ```
-npm install
-bower install
-gulp            #build dist/* and open browser which auto-refresh for each changes in the dist/* 
-gulp watch      ##listen for files change to rebuilt the dist/* 
+    npm install -g bower
+```
+* Install [`gulp`] to run build and other task.
+```
+    npm install -g gulp
+```   
+* Install [`live-server`], it can quickly create a http server to test the website 
+```
+    npm install -g live-server
+```
+* Though [`live-server`] cannot run PHP script, you will have to install [LAMP] (Linux) or [UWAMP] (Windows) in order to test the website with the PHP backend.
+		
+# 2) Local package installation 
+
+* Goto the project folder
+```
+    cd hcqh
+```
+* Install all the depedencies packages
+```
+    npm install	    # it will generate the node_modules folder
+    bower install   # it will generate the bower_components folder
+```
+After each `git pull` 
+* if you see changes in [`package.json`](https://github.com/duongphuhiep/hcqh/blob/master/package.json) you should run `npm install` 
+* if you see changes in [`bower.json`](https://github.com/duongphuhiep/hcqh/blob/master/package.json) you should run `bower install`
+
+# 3) Build the Website
+
+In short:
+```
+    cd hcqh        # go to the project folder
+    gulp bundle    # build the website
+    live-server    # create a http server, automatically open Chrome at localhost:8080
 ```
 
-* Website contents is configured in the `content` folder by Cô Chú
-* The `backend` folder hosts the future PHP API service
+## Explaination
 
-## Gulp task
-`gulp watch` command will watch file changes during the developement, foreach changes:
-* it will compile riot tags in `/app` to `/gen`
-  * you can do it manually with `gulp bundle:tag`
-* then use `browserify` discovers from `app/main.js` and bundle all applicatif modules to `dist/main.js`
-* then minify it `/dist/main.min.js`
-  * you can manually compile `/dist/main*.js` with `gulp bundle`
-* then `live-server` will see changes in `/dist` and ask to browser to refresh the local web page `localhost:8080`
+Build a website means to
 
-# Backend PHP on local
+* concatenate asset (`*.js`, `*.html`, `*.css`) together to reduce network round-trip 
+* optimize (minfify) asset size  
 
-On Windows, install [Uwamp](http://www.uwamp.com/en/)
+[gulpfile.js](https://github.com/duongphuhiep/hcqh/blob/master/gulpfile.js) is programmed with many task
 
-## Create hard link on Windows
+* `gulp gen` will compile all riot tag `app/*.tag` to the `_gen` folder, it also move all the applicatif javascript to this folder
+* `gulp bundle` uses [`browserify`](http://browserify.org/) to concatenate every javascript together to `_dist/main.js`. Now you can play with the website at `localhost:8080` if you are using [`live-server`] 
+* `gulp prod` will minify `_dist/main.js` to `_prod/main.js`. You need to run only one command `gulp prod`, it will do the `gulp gen` and `gulp bundle` for you
+* `gulp prod_content` will do a `gulp prod` in plus copy the sample `content` folder to the `_prod` folder so that you can test the website after minifying on the `_prod` folder
 
-I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard link 
+Example
+```
+    gulp prod_content
+    live-server         # create a http server, automatically open Chrome at localhost:8080
+    
+    Now, you must to navigate to localhost:8080/_prod so you can test the website with the minify package
+```
+ 
+**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy, Nothing out-side of the `_prod` folder should be in production
+
+# Run website with [LAMP]/[UWAMP]
+
+I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard link hard link on Windows:
 
     mklink /J D:\server\UwAmp\www\hcqh D:\dev-js\hcqh
     
 * `/J` for folder
 * `/H` for folder
+
+On linux, you have to create a symbolic link.
+ 
+**Important**: the website root must to be `hcqh`, so inside your `www` folder, your hard/symbolic link must to be named as `hcqh`and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration on the code.
+
+# Admin application
+
+//TODO gulp task
 
 ## Solve Apache `localhost` cannot connect to GoogleApis
 
@@ -77,3 +125,10 @@ Dev
 * [Client uses XHR2](http://www.html5rocks.com/en/tutorials/file/xhr2/)
 * Server uses $_POST and $_FILES
 
+
+
+[`live-server`]: https://www.npmjs.com/package/live-server
+[`bower`]: http://bower.io/
+[`gulp`]: http://gulpjs.com/
+[LAMP]: http://lamphowto.com/ 
+[UWAMP]: http://www.uwamp.com/en/
