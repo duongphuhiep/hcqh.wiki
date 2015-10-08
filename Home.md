@@ -1,6 +1,15 @@
-The website tends to be a Single Page application
+The Hop ca Que-Huong website project comprehends 3 applications (2 front-end applications and 1 backend service):
+ 
+ * The "Website" (or Main application) is a Single Web page Application (SPA). 
+ * The "Admin" application is also a SPA, it helps to manage website content and configuration.
+ * The "Backend" application service provides Restful APIs to access and manipulate the [database]
 
-* Front-end
+# Framework and library
+  
+I chose to implement as much complexity as possible on the Front-end (Website & Admin) so that the "Backend" stays as stupid and minimal as possible. Normally, the 2 front-end applications should use the same stack framework / library. However I want to to experience different technique to develop SPA, so the "Website" and "Admin" are based on 2 different frameworks. 
+     
+**Website application's library stack**
+ 
  * Base on [jquery](http://jquery.com/) / [bootstrap](http://getbootstrap.com/), try to keep the default bootstrap style as much as possible so that we switch between many available bootstrap themes
  * Try to use [CDN](http://htmlcheats.com/cdn-2/6-reasons-use-cdn/) whenever possible, but to be consider latter 
     * It is debatable, I might choose some reliable CDN for the big scripts and switch other to local. It is easy to migrate anyway 
@@ -11,11 +20,22 @@ The website tends to be a Single Page application
  * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
  * [lodash.debounce](https://lodash.com/docs#debounce)
 
-* Front-end administration application
- * [Polymer](https://www.polymer-project.org/1.0/) based application 
- * Use [browserify](http://browserify.org/) for modularization and bundling
- * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
+**Admin application's library stack**
 
-* Back-end - provide API to access to database
- * PHP 
- * the database is files-based in the `/content` folder, and will be manipulated by Cô Chú 
+ * [Polymer](https://www.polymer-project.org/1.0/) based application 
+ * Use [Google Sign-In](https://developers.google.com/identity/) for authorization
+ * Use other polymer tools eg: [Polybuild](https://github.com/PolymerLabs/polybuild) to packaging
+
+**Back-end**
+ 
+ * PHP, no library 
+
+# Project Structure
+
+The 3 applications in this project are separated, and used different library stack, so it is better to separate them into 3 independent projects. However, the 3 applications are quite simple, I want to try how far it could get to manage them all together in one place. It's quite messy, but acceptable. I managed to [build, test, deploy](https://github.com/duongphuhiep/hcqh/wiki/Local-installation) these 3 application easily thanks to [Gulp](http://gulpjs.com/).. 
+
+ * The [`content`](/content) is the [database]
+ * The [`admin`](/admin) contains codes of the Admin application ([Polymer](https://www.polymer-project.org/1.0/) based application)
+ * The [`backend`](/backend) contains codes of the Backend service in PHP
+ 
+[database]: https://github.com/duongphuhiep/hcqh/wiki/Database
