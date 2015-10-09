@@ -1,7 +1,7 @@
 # 1) Requirement
 
 * Developers must to install [nodejs](https://nodejs.org/). 
-* Install [`bower`] the 2 front-end applications used [`bower`] to manage dependencies packages.
+* Install [`bower`] because the 2 front-end applications used [`bower`] to manage dependencies packages.
 ```
     npm install -g bower
 ```
@@ -13,7 +13,7 @@
 ```
     npm install -g live-server
 ```
-* Though [`live-server`] cannot run PHP script, you will have to install [LAMP] (Linux) or [UWAMP] (Windows) in order to test the website with the PHP backend.
+* Though [`live-server`] cannot run PHP script, you will have to install [LAMP] \(Linux\) or [UWAMP] \(Windows\) in order to test the website with the PHP backend.
 		
 # 2) Local package installation 
 
@@ -173,3 +173,4 @@ it will listen to changes in your sources files and make build for the **Admin**
 [`gulp`]: http://gulpjs.com/
 [LAMP]: http://lamphowto.com/ 
 [UWAMP]: http://www.uwamp.com/en/
+
