@@ -168,10 +168,21 @@ it will listen to changes in your sources files and make build for the **Admin**
   * `localhost:8080/hcqh/admin` to test the app directly from source files.
   * `localhost:8080/hcqh/_prod/admin` to test the app using the minify packages.
 
+# 7) Disable fake backend
+
+The **Website** application can work without a real PHP backend. The module backend_mock can capturing request to the PHP backend and fake the response. In order to disable the fake backend:
+
+* Comment [this line][FakeBackend]
+* Rebuild the Website: `gulp bundle`
+* Test it with [LAMP]/[UWAMP]: `http://localhost/hcqh` it will call the real PHP backend this time
+
+Note: The [above line][FakeBackend] will be removed while compiling to the `_prod` package, `gulp` will do it for you.
+
+
 
 [`live-server`]: https://www.npmjs.com/package/live-server
 [`bower`]: http://bower.io/
 [`gulp`]: http://gulpjs.com/
 [LAMP]: http://lamphowto.com/ 
 [UWAMP]: http://www.uwamp.com/en/
-
+[FakeBackend]: https://github.com/duongphuhiep/hcqh/blob/master/app/main.js#L8
