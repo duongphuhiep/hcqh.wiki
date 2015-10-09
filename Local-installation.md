@@ -46,7 +46,7 @@ Build a website means to
 * concatenate asset (`*.js`, `*.html`, `*.css`) together to reduce network round-trip 
 * optimize (minfify) asset size  
 
-[gulpfile.js](https://github.com/duongphuhiep/hcqh/blob/master/gulpfile.js) is programmed with many task
+[gulpfile.js](https://github.com/duongphuhiep/hcqh/blob/master/gulpfile.js) is programmed with many tasks
 
 * `gulp gen` will compile all riot tag `app/*.tag` to the `_gen` folder, it also move all the applicatif javascript to this folder
 * `gulp bundle` uses [`browserify`](http://browserify.org/) to concatenate every javascript together to `_dist/main.js`. After having this file, you can play with the website at `localhost:8080` if you are using [`live-server`] as the above example.
