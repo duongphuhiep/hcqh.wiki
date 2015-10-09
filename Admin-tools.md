@@ -16,5 +16,5 @@ The administration tools allows the Content publishers to manage content and con
 * Offline
   * Need a learning curve, Slow, Less risk
 * Online: Fast, Easy, Risk (No backup):
-  * hopcaquehuong.org/v3.1/admin
+  * http://hopcaquehuong.org/v3.1/admin/
 
