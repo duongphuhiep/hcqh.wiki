@@ -181,6 +181,32 @@ or
 or 
 * text/plain, 401
 
+## 9) Resize image
+
+### Request
+* `admin.php`
+* `POST`
+* `{'action': 'resize'
+    'parentFolder': '/hcqh/content/members/',  
+    'imageName': 'hiep.jpg',
+    'newWidth': 'width',
+    'newHeight': 'height',
+    'adminToken': '148654374898766572' }`
+
+### Expectation
+* Server check the `adminToken` validity
+* if the `adminToken` is ok
+  * resize the image /hcqh/content/members/hiep.jpg to /hcqh/content/members/hiep_resized.jpg
+  * return `ls` of the parent folder
+* if the `adminToken` is not valid
+  * return `401 Unauthorize operation`
+
+### Response 
+* `application/json, 200`
+* `['hiep.jpg', 'nga.png', 'dat.jpg']
+or 
+* text/plain, 401
+
 # Admin API Specs
 
 deduire from the above client needs
