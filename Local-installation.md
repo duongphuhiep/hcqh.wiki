@@ -165,8 +165,10 @@ During the developement of the **Admin**, lauch and keep it running
 ```
 it will listen to changes in your sources files and make build for the **Admin** application. Navigate to
                                                                                                
-  * `localhost:8080/hcqh/admin` to test the app directly from source files.
-  * `localhost:8080/hcqh/_prod/admin` to test the app using the minify packages.
+  * `http://localhost/hcqh/admin` to test the app directly from source files.
+  * `http://localhost/hcqh/_prod/admin` to test the app using the minify packages.
+
+(You should always use [LAMP]/[UWAMP] to play with the admin app)
 
 # 7) Disable fake backend
 
