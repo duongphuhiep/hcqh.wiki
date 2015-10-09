@@ -8,27 +8,38 @@ The Hop ca Que-Huong website project comprehends 3 applications (2 front-end app
   
 I chose to implement as much complexity as possible on the Front-end (Website & Admin) so that the "Backend" stays as stupid and minimal as possible. Normally, the 2 front-end applications should use the same stack framework / library. However I want to to experience different technique to develop SPA, so the "Website" and "Admin" are based on 2 different frameworks. 
      
-**Website application's library stack**
+## Website application's library stack
  
- * Base on [jquery](http://jquery.com/) / [bootstrap](http://getbootstrap.com/), try to keep the default bootstrap style as much as possible so that we switch between many available bootstrap themes
+ * Base on [jquery] / [bootstrap], try to keep the default bootstrap style as much as possible so that we switch between many available bootstrap themes
  * Try to use [CDN](http://htmlcheats.com/cdn-2/6-reasons-use-cdn/) whenever possible, but to be consider latter 
     * It is debatable, I might choose some reliable CDN for the big scripts and switch other to local. It is easy to migrate anyway 
  * Use [browserify](http://browserify.org/) for modularization and bundling
- * [riotjs](http://riotjs.com/) for templating (ref. [`app/*.tag`](app))
+ * [riotjs] for templating (ref. [`app/*.tag`](app))
  * [i18next](http://i18next.com/) for internationalization
  * [commonmarkjs](https://github.com/jgm/commonmark.js) to render Markdown data
  * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
  * [lodash.debounce](https://lodash.com/docs#debounce)
 
-**Admin application's library stack**
+**Remark**: The website should be small and fast, [riotjs] is very slim but [bootstrap] and [jquery] are both heavy. However I'm not interested in design art-work, a traditional [bootstrap] website is enough. CDN will help to load heavy weight script/css anyway.
 
- * [Polymer](https://www.polymer-project.org/1.0/) based application 
+## Admin application's library stack**
+
+ * [Polymer] based application 
  * Use [Google Sign-In](https://developers.google.com/identity/) for authorization
  * Use other polymer tools eg: [Polybuild](https://github.com/PolymerLabs/polybuild) to packaging
+ 
+**Remark**: This admin application is rich in user interaction, it should be functional and make user feel like using a desktop software, It need to work well only on Chrome. [Polymer] is heavy but got the job done. The graphic is horrific, but functional.  
+ 
 
-**Back-end**
+## Back-end
  
  * PHP, no library 
+
+**Remark**: We have no other choice, the production server (GoDaddy) is PHP. All the logic is implement on the frontend. The backend only do a minimum jobs which cannot be done by frontend. (save/upload file on server, list files in folder...). Se also 
+
+ * [The backend API service specs for Website](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API---Blog)
+ * [The backend API service specs for Admin](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API-Admin)
+  
 
 # Project Structure
 
@@ -43,3 +54,7 @@ The 3 applications in this project are separated, and used different library sta
      * The Admin app works won't work because I did not fully mock the Admin API Service (it is possible)
  
 [database]: https://github.com/duongphuhiep/hcqh/wiki/Database
+[riotjs]: http://riotjs.com/
+[jquery]: http://jquery.com/
+[bootstrap]: http://getbootstrap.com/
+[Polymer]: https://www.polymer-project.org/1.0/
