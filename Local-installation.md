@@ -92,7 +92,7 @@ In short:
 
 * `gulp gen:admin` will concatenate and minify everything to the `_gen/admin` folder, it will create 2 files: `_gen/admin/index.build.html` and `_gen/admin/index.build.js`, then
 it will rename `_gen/admin/index.build.html` to `_prod/admin/index.html`
-* `gulp prod:admin` will call `gulp gen:admin` then move the `_gen/admin/index.build.js` to  `_prod/admin/index.html` at the same time replace the rootFolder to adapt to the configuration of the actual GoDadday
+* `gulp prod:admin` will call `gulp gen:admin` then move the `_gen/admin/index.build.js` to  `_prod/admin/index.build.js` at the same time replace the rootFolder to adapt to the configuration of the actual GoDadday
 * `gulp prod:admin:local` is similar to `gulp prod:admin` but it adap the rootFolder to the configuration of the actual local website
 
 **Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be on production
