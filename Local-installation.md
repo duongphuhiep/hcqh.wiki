@@ -39,7 +39,7 @@ In short:
     live-server    # create a http server, automatically open Chrome at localhost:8080
 ```
 
-## Explaination
+## Explanation
 
 Build a website means to
 
@@ -88,7 +88,7 @@ In short:
  * if you want to test on local with [LAMP]/[UWAMP]. No need to build anything, just navigate to `localhost/hcqh/admin/`
 
 
-## Explaination
+## Explanation
 
 * `gulp gen:admin` will concatenate and minify everything to the `_gen/admin` folder, it will create 2 files: `_gen/admin/index.build.html` and `_gen/admin/index.build.js`, then
 it will rename `_gen/admin/index.build.html` to `_prod/admin/index.html`
