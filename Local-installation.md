@@ -61,11 +61,11 @@ Example
 `localhost:8080` is the website with the concatenate package `_dist/main.js`. You will have to navigate to `localhost:8080/_prod` in order to test the website using the minify packages.
 
  
-**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be in production
+**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be on production
 
 # 4) Run website with [LAMP]/[UWAMP]
 
-I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard linkon Windows:
+I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard link on Windows:
 
     mklink /J D:\server\UwAmp\www\hcqh D:\dev-js\hcqh
     
@@ -74,7 +74,7 @@ I don't want to move my project folder to the `www` folder of Uwamp. So I create
 
 On linux, you have to create a symbolic link.
  
-**Important**: the website root must to be `/hcqh`. So inside your `www` folder, your hard/symbolic link must to be named as `hcqh` and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration on the code.
+**Important**: the website root must to be `/hcqh`. So inside your `www` folder, your hard/symbolic link must to be named as `hcqh` and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration in the code.
 
 # 5) Build the Admin application
 In short:
@@ -95,7 +95,7 @@ it will rename `_gen/admin/index.build.html` to `_prod/admin/index.html`
 * `gulp prod:admin` will call `gulp gen:admin` then move the `_gen/admin/index.build.js` to  `_prod/admin/index.html` at the same time replace the rootFolder to adapt to the configuration of the actual GoDadday
 * `gulp prod:admin:local` is similar to `gulp prod:admin` but it adap the rootFolder to the configuration of the actual local website
 
-**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be in production
+**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be on production
 
 ## Solve Apache `localhost` cannot connect to GoogleApis
 
@@ -158,14 +158,15 @@ During the developement of the **Website**, lauch and keep it running
   * `localhost:8080/hcqh` to test the website with the concatenate package `_dist/main.js`.
   * `localhost:8080/hcqh/_prod` to test the website using the minify package `_prod/_dist/main.js`
 
+
 During the developement of the **Admin**, lauch and keep it running
 ```
-    gulp watch:admin
+    gulp watch:admin   #no need if you test the app directly from the source files
 ```
 it will listen to changes in your sources files and make build for the **Admin** application. Navigate to
                                                                                                
   * `localhost:8080/hcqh/admin` to test the app directly from source files.
-  * `localhost:8080/hcqh/_prod/admin` to test the website using the minify packages.
+  * `localhost:8080/hcqh/_prod/admin` to test the app using the minify packages.
 
 
 [`live-server`]: https://www.npmjs.com/package/live-server
