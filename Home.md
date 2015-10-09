@@ -22,7 +22,7 @@ I chose to implement as much complexity as possible on the Front-end (Website & 
 
 **Remark**: The website should be small and fast, [riotjs] is very slim but [bootstrap] and [jquery] are both heavy. However I'm not interested in design art-work, a traditional [bootstrap] website is enough. CDN will help to load heavy weight script/css anyway.
 
-## Admin application's library stack**
+## Admin application's library stack
 
  * [Polymer] based application 
  * Use [Google Sign-In](https://developers.google.com/identity/) for authorization
@@ -48,7 +48,7 @@ The 3 applications in this project are separated, and used different library sta
  * The [`content`](https://github.com/duongphuhiep/hcqh/tree/master/content) is the [database]
  * The [`admin`](https://github.com/duongphuhiep/hcqh/tree/master/admin) contains codes of the Admin application ([Polymer](https://www.polymer-project.org/1.0/) based application)
  * The [`backend`](https://github.com/duongphuhiep/hcqh/tree/master/backend) contains codes of the Backend service in PHP
- * [`app`](https://github.com/duongphuhiep/hcqh/tree/master/app), [`lib`](https://github.com/duongphuhiep/hcqh/tree/master/lib), [`index.html`]((https://github.com/duongphuhiep/hcqh/tree/master/index.html) is codes of the Website application
+ * [`app`](https://github.com/duongphuhiep/hcqh/tree/master/app), [`lib`](https://github.com/duongphuhiep/hcqh/tree/master/lib), [`index.html`](https://github.com/duongphuhiep/hcqh/tree/master/index.html) is codes of the Website application
  * The [`backend_mock`](https://github.com/duongphuhiep/hcqh/tree/master/backend_mock) is used by both the Admin and the Website application, it used [sinonjs](http://sinonjs.org/docs/#server) to stub ajax request and fake the response. 
      * The Website works without backend. 
      * The Admin app works won't work because I did not fully mock the Admin API Service (it is possible)
