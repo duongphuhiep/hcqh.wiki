@@ -65,7 +65,7 @@ Example
 
 # 4) Run website with [LAMP]/[UWAMP]
 
-I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard link hard link on Windows:
+I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard linkon Windows:
 
     mklink /J D:\server\UwAmp\www\hcqh D:\dev-js\hcqh
     
@@ -74,11 +74,28 @@ I don't want to move my project folder to the `www` folder of Uwamp. So I create
 
 On linux, you have to create a symbolic link.
  
-**Important**: the website root must to be `hcqh`, so inside your `www` folder, your hard/symbolic link must to be named as `hcqh`and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration on the code.
+**Important**: the website root must to be `/hcqh`. So inside your `www` folder, your hard/symbolic link must to be named as `hcqh` and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration on the code.
 
-# Admin application
+# 5) Build the Admin application
+In short:
 
-//TODO gulp task
+ * If you want to deploy on GoDaddy:
+```
+    gulp prod:admin    
+```
+    then upload the `_prod/admin` folder on GoDaddy
+
+ * if you want to test on local with [LAMP]/[UWAMP]. No need to build anything, just navigate to `localhost/hcqh/admin/`
+
+
+## Explaination
+
+* `gulp gen:admin` will concatenate and minify everything to the `_gen/admin` folder, it will create 2 files: `_gen/admin/index.build.html` and `_gen/admin/index.build.js`, then
+it will rename `_gen/admin/index.build.html` to `_prod/admin/index.html`
+* `gulp prod:admin` will call `gulp gen:admin` then move the `_gen/admin/index.build.js` to  `_prod/admin/index.html` at the same time replace the rootFolder to adapt to the configuration of the actual GoDadday
+* `gulp prod:admin:local` is similar to `gulp prod:admin` but it adap the rootFolder to the configuration of the actual local website
+
+**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be in production
 
 ## Solve Apache `localhost` cannot connect to GoogleApis
 
@@ -86,7 +103,7 @@ On linux, you have to create a symbolic link.
 
     $ch = curl_init("https://www.googleapis.com/oauth2/v3/tokeninfo");
 
-won't work on apache `localhost`, though it works on Godaddy
+won't work on apache `localhost`, though it works on Godaddy. 
 
 So to make it work on the `localhost`:
 
@@ -125,6 +142,30 @@ Dev
 * [Client uses XHR2](http://www.html5rocks.com/en/tutorials/file/xhr2/)
 * Server uses $_POST and $_FILES
 
+# 6) Watch
+
+During the developement of the **Website**, lauch and keep it running 
+```
+    gulp watch    # you can test only the concatenate package
+```
+ or
+```
+    gulp watch_prod    # if you want to test also the minify package
+```
+
+  It will listen to changes in your sources files and make build for you. Navigate to
+ 
+  * `localhost:8080/hcqh` to test the website with the concatenate package `_dist/main.js`.
+  * `localhost:8080/hcqh/_prod` to test the website using the minify package `_prod/_dist/main.js`
+
+During the developement of the **Admin**, lauch and keep it running
+```
+    gulp watch:admin
+```
+it will listen to changes in your sources files and make build for the **Admin** application. Navigate to
+                                                                                               
+  * `localhost:8080/hcqh/admin` to test the app directly from source files.
+  * `localhost:8080/hcqh/_prod/admin` to test the website using the minify packages.
 
 
 [`live-server`]: https://www.npmjs.com/package/live-server
