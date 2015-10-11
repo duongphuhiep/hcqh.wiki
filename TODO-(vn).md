@@ -7,7 +7,7 @@ Trang Web V3 sẽ chỉ được ra mắt sau khi hoàn thành xong những **y�
 3. Có ít nhất 10 bài viết trong "Blog"
 4. Các đoạn text Anh, Pháp, Việt trên **trang chủ** và **contact** phải đúng Chính tả và Ngữ pháp
 
-Vậy nhìn chung sẽ có 2 việc chính
+Vậy nhìn chung sẽ có 2 việc lớn
 
 1. Hoàn thiện trang web về nội dung
 2. Làm Migration từ trang web cũ đến trang Web mới (đồng thời làm formation cho Cô Chú và bất cứ non-informaticien intéressé)
