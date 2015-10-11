@@ -29,6 +29,8 @@ Những việc này đòi hỏi khá nhiều thời gian, nhưng không cần hi
   * Khi Chú có thể tự mình chuyển được 2 hoặc 3 bài viết từ trang Web cũ sang trang web mới nghĩa là Chú đã maitrisé được cách viết bài trên trang web mới.
 * Hướng dẫn Chú cách quản lý banner (Thêm Hình, sửa Text, điều khiển nút bấm..)
 * Hướng dẫn Chú cách quản lý mục Thành Viên (Thêm, bớt, ẩn, hiện ảnh thành viên..)  
+* Hướng dẫn cô chú theo dõi hoạt động trên trang web
+  * Tháng này có bao nhiêu người xem trang web? có người nào mới visiter trang web ko? trang web được truy cập từ thành những thành phố nào, bằng máy tính hay điện thoại etc.. rất nhiều tham số khác nhau.
 
 # Tiêu chuẩn hình ảnh khi đưa lên trên trang Web
 
