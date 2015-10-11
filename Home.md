@@ -26,7 +26,7 @@ The website should be small and fast, [riotjs] is very slim but [bootstrap] and 
 
  * [Polymer] based application 
  * Use [Google Sign-In](https://developers.google.com/identity/) for authorization
- * Use other polymer tools eg: [Polybuild](https://github.com/PolymerLabs/polybuild) to packaging
+ * Use other polymer tools eg: [Polybuild](https://github.com/PolymerLabs/polybuild) for packaging
  
 This admin application is rich in user interaction, it should be functional and make user feel like using a desktop software, It need to work well only on Chrome. [Polymer] is heavy but got the job done. The graphic is aweful, but functional.
 
