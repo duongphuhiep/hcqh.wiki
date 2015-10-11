@@ -43,17 +43,16 @@ Những việc này đòi hỏi khá nhiều thời gian, nhưng không cần hi
 - Kích cỡ: 200 x 300 
   * Thực ra tất cả ảnh thành viên chỉ cần phải cùng kích cỡ. Chiều ngang không được quá 400px, chiều dọc không được quá 300px.
 - Ảnh không được mờ nhòe, hay bị "răng cưa", phải rõ mặt
-- Đáp ứng [Tiêu chuẩn ảnh nói chung][Images]
+- Đáp ứng [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web][Images]
 
 # Tiêu chuẩn ảnh Banner
 
 - Kích cỡ: 1920 x 600 
   * Thực ra tất cả ảnh banner chỉ cần phải cùng Kích cỡ, còn muốn kích cỡ nào cũng được, miễn đừng bé quá.
 - Ảnh không được mờ nhòe, hay bị "răng cưa"
-- Đáp ứng [Tiêu chuẩn ảnh nói chung][Images]
+- Đáp ứng [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web][Images]
 
 
 [MemberImages]: #ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-th%C3%A0nh-vi%C3%AAn
 [BannerImages]: #ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
 [Images]: #ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
-
