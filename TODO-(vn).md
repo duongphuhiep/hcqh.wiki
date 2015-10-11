@@ -30,7 +30,7 @@ Những việc này đòi hỏi khá nhiều thời gian, nhưng không cần hi
 * Hướng dẫn Chú cách quản lý banner (Thêm Hình, sửa Text, điều khiển nút bấm..)
 * Hướng dẫn Chú cách quản lý mục Thành Viên (Thêm, bớt, ẩn, hiện ảnh thành viên..)  
 * Hướng dẫn cô chú theo dõi hoạt động trên trang web
-  * Tháng này có bao nhiêu người xem trang web? có người nào mới visiter trang web ko? trang web được truy cập từ thành những thành phố nào?, người ta thăm trang web bằng máy tính hay điện thoại? etc.. rất nhiều tham số khác nhau.
+  * Tháng này có bao nhiêu người xem trang web? có người nào mới visiter trang web ko? trang web được truy cập từ những thành phố nào?, người ta thăm trang web bằng máy tính hay điện thoại? etc.. rất nhiều tham số khác nhau.
 
 # Tiêu chuẩn hình ảnh khi đưa lên trên trang Web
 
