@@ -47,7 +47,7 @@ Những việc này đòi hỏi khá nhiều thời gian, nhưng không cần hi
 
 # Tiêu chuẩn ảnh Banner
 
-- Kích cỡ: 200 x 300 
+- Kích cỡ: 1920 x 600 
   * Thực ra tất cả ảnh banner chỉ cần phải cùng Kích cỡ, còn muốn kích cỡ nào cũng được, miễn đừng bé quá.
 - Ảnh không được mờ nhòe, hay bị "răng cưa"
 - Đáp ứng [Tiêu chuẩn ảnh nói chung][Images]
