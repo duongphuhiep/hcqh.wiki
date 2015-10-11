@@ -17,7 +17,7 @@
 
 **Notes** 
 * [`live-server`] can listen for changes from the sources code, and refresh the website itself, so we can make the code changes and see the changes on browser side by side (see also [Watch](#6-watch)).
-* [`live-server`] is used for quick testing the "Website" application, and not for the "admin" application.
+* [`live-server`] is used for quick testing the "Website" application, and not for the "admin" application (cf. [Home](https://github.com/duongphuhiep/hcqh/wiki)).
 * If the [fake-backend](#7-disable-fake-backend) is enabled, some PHP request will be handled by [sinon.js], so that the Website can be testable without PHP backend and it will runs ok on [`live-server`]. 
 * Using [`live-server`] the address to test the website is often `http://localhost:8080`
 * Using [LAMP]/[UWAMP] the address to test the website is often `http://localhost` and you will have to F5 each time you change/re-build the code (see also [Watch](#6-watch)).
