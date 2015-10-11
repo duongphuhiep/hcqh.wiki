@@ -5,7 +5,7 @@
 ```
     npm install -g bower
 ```
-* Install [`gulp`] to run build and other task.
+* Install [`gulp`] to execute build and other tasks later.
 ```
     npm install -g gulp
 ```   
