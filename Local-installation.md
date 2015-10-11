@@ -1,7 +1,7 @@
 # 1) Requirement
 
 * Developers must to install [nodejs](https://nodejs.org/). 
-* Install [`bower`] because the 2 front-end applications used [`bower`] to manage dependencies packages.
+* Install [`bower`] - the browser packages manager
 ```
     npm install -g bower
 ```
