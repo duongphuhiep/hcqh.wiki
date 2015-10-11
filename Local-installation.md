@@ -72,7 +72,7 @@ Example
 
 # 4) Run website with [LAMP]/[UWAMP]
 
-I don't want to move my project folder to the `www` folder of [UWAMP]. So I create a hard link on Windows:
+I don't want to move my project folder to the `www` folder of [UWAMP]. So I created a hard link on Windows:
 
     mklink /J D:\server\UwAmp\www\hcqh D:\dev-js\hcqh
     
