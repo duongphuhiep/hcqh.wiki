@@ -14,7 +14,14 @@
     npm install -g live-server
 ```
 * Though [`live-server`] cannot run PHP script, you will have to install [LAMP] \(Linux\) or [UWAMP] \(Windows\) in order to test the website with the PHP backend.
-		
+
+**Notes** 
+* [`live-server`] can listen for changes from the sources code, and refresh the website itself, so we can make the code changes and see the changes on browser side by side (see also [Watch](#6-watch)).
+* [`live-server`] is uses only to quickly test the "Website" application not the "admin" application
+* If the [fake-backend](#7-disable-fake-backend) is enabled, some PHP request will be handled by [sinon.js], so that the Website can be testable without PHP backend and it will runs ok on [`live-server`]. 
+* Using [`live-server`] the address to test the website is often `http://localhost:8080`
+* Using [LAMP]/[UWAMP] the address to test the website is often `http://localhost` and you will have to F5 each time you change/re-build the code (see also [Watch](#6-watch)).
+
 # 2) Local package installation 
 
 * Goto the project folder
@@ -155,9 +162,10 @@ During the developement of the **Website**, lauch and keep it running
 
   It will listen to changes in your sources files and make build for you. Navigate to
  
-  * `localhost:8080/hcqh` to test the website with the concatenate package `_dist/main.js`.
-  * `localhost:8080/hcqh/_prod` to test the website using the minify package `_prod/_dist/main.js`
+  * `localhost/hcqh` to test the website with the concatenate package `_dist/main.js`.
+  * `localhost/hcqh/_prod` to test the website using the minify package `_prod/_dist/main.js`
 
+(You can alsoe use [`live-server`] to play with the **Website** app)
 
 During the developement of the **Admin**, lauch and keep it running
 ```
@@ -168,7 +176,7 @@ it will listen to changes in your sources files and make build for the **Admin**
   * `http://localhost/hcqh/admin` to test the app directly from source files.
   * `http://localhost/hcqh/_prod/admin` to test the app using the minify packages.
 
-(You should always use [LAMP]/[UWAMP] to play with the admin app)
+(You always must to use [LAMP]/[UWAMP] to play with the admin app)
 
 # 7) Disable fake backend
 
@@ -188,3 +196,4 @@ Note: The [above line][FakeBackend] will be removed while compiling to the `_pro
 [LAMP]: http://lamphowto.com/ 
 [UWAMP]: http://www.uwamp.com/en/
 [FakeBackend]: https://github.com/duongphuhiep/hcqh/blob/master/app/main.js#L8
+[sinon.js]: http://sinonjs.org/docs/#server
