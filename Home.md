@@ -20,7 +20,7 @@ I chose to implement as much complexity as possible on the Front-end (Website & 
  * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
  * [lodash.debounce](https://lodash.com/docs#debounce)
 
-**Remark**: The website should be small and fast, [riotjs] is very slim but [bootstrap] and [jquery] are both heavy. However I'm not interested in design art-work, a traditional [bootstrap] website is enough. CDN will help to load heavy weight script/css anyway.
+The website should be small and fast, [riotjs] is very slim but [bootstrap] and [jquery] are both heavy. However I'm not interested in design art-work, a traditional [bootstrap] website is enough. CDN will help to load heavy weight script/css.
 
 ## Admin application's library stack
 
@@ -28,19 +28,19 @@ I chose to implement as much complexity as possible on the Front-end (Website & 
  * Use [Google Sign-In](https://developers.google.com/identity/) for authorization
  * Use other polymer tools eg: [Polybuild](https://github.com/PolymerLabs/polybuild) to packaging
  
-**Remark**: This admin application is rich in user interaction, it should be functional and make user feel like using a desktop software, It need to work well only on Chrome. [Polymer] is heavy but got the job done. The graphic is horrific, but functional.  
- 
+This admin application is rich in user interaction, it should be functional and make user feel like using a desktop software, It need to work well only on Chrome. [Polymer] is heavy but got the job done. The graphic is aweful, but functional.
 
 ## Back-end
  
  * PHP, no library 
 
-**Remark**: We have no other choice, the production server (GoDaddy) is PHP. All the logic is implement on the frontend. The backend only do a minimum jobs which cannot be done by frontend. (save/upload file on server, list files in folder...). Se also 
+We have no other choice, the production server (GoDaddy) is PHP. All the logic is implement on the frontend. The backend only do a minimum jobs which cannot be done by front-end. (save/upload file on server, list files in folder...). All the write-operation on the server-side can only be performed in the database (the `content` folder) by `authorized` users.
+
+Se also:
 
  * [The backend API service specs for Website](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API---Blog)
  * [The backend API service specs for Admin](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API-Admin)
   
-
 # Project Structure
 
 The 3 applications in this project are separated, and used different library stack, so it is better to separate them into 3 independent projects. However, the 3 applications are quite simple, I want to try how far it could get to manage them all together in one place. It's quite messy, but acceptable. I managed to [build, test, deploy](https://github.com/duongphuhiep/hcqh/wiki/Local-installation) these 3 application easily thanks to [Gulp](http://gulpjs.com/).. 
