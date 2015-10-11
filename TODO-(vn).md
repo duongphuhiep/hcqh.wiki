@@ -2,8 +2,8 @@
 
 Trang Web V3 sẽ chỉ được ra mắt sau khi hoàn thành xong những **yêu cầu tối thiểu** sau:
  
-1. Có ít nhất 2 ảnh [**đúng tiêu chuẩn**]() trên Banner trang chủ
-2. Có ít nhất 10 ảnh thành viên chủ chốt [**đúng tiêu chuẩn**](), trong mục "Thành Viên"
+1. Có ít nhất 2 ảnh [**đúng tiêu chuẩn**][MemberImages] trên Banner trang chủ
+2. Có ít nhất 10 ảnh thành viên chủ chốt [**đúng tiêu chuẩn**][BannerImages], trong mục "Thành Viên"
 3. Có ít nhất 10 bài viết trong "Blog"
 4. Các đoạn text Anh, Pháp, Việt trên **trang chủ** và **contact** phải đúng Chính tả và Ngữ pháp
 
@@ -18,9 +18,9 @@ Những việc này đòi hỏi khá nhiều thời gian, nhưng không cần hi
 
 1. Các đoạn text "loremsiump" vô nghĩa trên trang chủ phải được thay bằng text thật sự + Sửa lỗi chính tả các bản dịch Anh Pháp Việt (Hiệp viết rất ẩu chỉ để làm mẫu). Làm thông qua [ứng dụng quản trị ở đây](http://hopcaquehuong.org/v3.1/admin/#!/folder//v3.1/content/locales)
 
-2. Làm 10 ảnh thành viên chủ chốt [**đúng tiêu chuẩn**]() đưa lên trang web V3 [nhờ trang quản trị ở đây](http://hopcaquehuong.org/v3.1/admin/#!/folder//v3.1/content/members)
+2. Làm 10 ảnh thành viên chủ chốt [**đúng tiêu chuẩn**][MemberImages] đưa lên trang web V3 [nhờ trang quản trị ở đây](http://hopcaquehuong.org/v3.1/admin/#!/folder//v3.1/content/members)
 
-1. Làm 2 ảnh banner [**đúng tiêu chuẩn**]() đưa lên trang web V3 [nhờ trang quản trị ở đây](http://hopcaquehuong.org/v3.1/admin/#!/folder//v3.1/content/home/banner)
+1. Làm 2 ảnh banner [**đúng tiêu chuẩn**][BannerImages] đưa lên trang web V3 [nhờ trang quản trị ở đây](http://hopcaquehuong.org/v3.1/admin/#!/folder//v3.1/content/home/banner)
 
 # 2. Làm Migration từ trang web cũ đến trang Web mới + formation cho Cô Chú
 
@@ -38,13 +38,20 @@ Những việc này đòi hỏi khá nhiều thời gian, nhưng không cần hi
 
 # Tiêu chuẩn ảnh thành viên
 
-- Tất cả ảnh thành viên phải cùng kích cỡ. Chiều ngang không được quá 400px, chiều dọc không được quá 300px. (ví dụ tất cả ảnh thành viên sẽ có Kích cỡ 200 x 300)
+- Kích cỡ: 200 x 300 
+  * Thực ra tất cả ảnh thành viên chỉ cần phải cùng kích cỡ. Chiều ngang không được quá 400px, chiều dọc không được quá 300px.
 - Ảnh không được mờ nhòe, hay bị "răng cưa", phải rõ mặt
-- Đáp ứng [Tiêu chuẩn ảnh nói chung]() 
+- Đáp ứng [Tiêu chuẩn ảnh nói chung][Images]
 
 # Tiêu chuẩn ảnh Banner
 
-- Tất cả ảnh banner phải cùng Kích cỡ (ví dụ ngang 1920px x dọc 600px), còn muốn kích cỡ nào cũng được, miễn đừng bé quá.
+- Kích cỡ: 200 x 300 
+  * Thực ra tất cả ảnh banner chỉ cần phải cùng Kích cỡ, còn muốn kích cỡ nào cũng được, miễn đừng bé quá.
 - Ảnh không được mờ nhòe, hay bị "răng cưa"
-- Đáp ứng [Tiêu chuẩn ảnh nói chung]() 
+- Đáp ứng [Tiêu chuẩn ảnh nói chung][Images]
+
+
+[MemberImages]: #ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-th%C3%A0nh-vi%C3%AAn
+[BannerImages]: #ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
+[Images]: #ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
 
