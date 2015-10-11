@@ -17,7 +17,7 @@
 
 **Notes** 
 * [`live-server`] can listen for changes from the sources code, and refresh the website itself, so we can make the code changes and see the changes on browser side by side (see also [Watch](#6-watch)).
-* [`live-server`] is used for quick testing the "Website" application, and not for the "admin" application (cf. [Home](https://github.com/duongphuhiep/hcqh/wiki)).
+* [`live-server`] is used for quick testing the ["Website" application][Home], and not for the ["admin" application][Home].
 * If the [fake-backend](#7-disable-fake-backend) is enabled, some PHP request will be handled by [sinon.js], so that the Website can be testable without PHP backend and it will runs ok on [`live-server`]. 
 * Using [`live-server`] the address to test the website is often `http://localhost:8080`
 * Using [LAMP]/[UWAMP] the address to test the website is often `http://localhost` and you will have to F5 each time you change/re-build the code (see also [Watch](#6-watch)).
@@ -72,7 +72,7 @@ Example
 
 # 4) Run website with [LAMP]/[UWAMP]
 
-I don't want to move my project folder to the `www` folder of Uwamp. So I create a hard link on Windows:
+I don't want to move my project folder to the `www` folder of [UWAMP]. So I create a hard link on Windows:
 
     mklink /J D:\server\UwAmp\www\hcqh D:\dev-js\hcqh
     
@@ -81,9 +81,9 @@ I don't want to move my project folder to the `www` folder of Uwamp. So I create
 
 On linux, you have to create a symbolic link.
  
-**Important**: the website root must to be `/hcqh`. So inside your `www` folder, your hard/symbolic link must to be named as `hcqh` and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration in the code.
+**Important convention**: the website root must to be `/hcqh`. So inside your `www` folder, your hard/symbolic link must to be named as `hcqh` and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration in the code.
 
-# 5) Build the Admin application
+# 5) Build the [Admin application][Home]
 In short:
 
  * If you want to deploy on GoDaddy:
@@ -104,7 +104,7 @@ it will rename `_gen/admin/index.build.html` to `_prod/admin/index.html`
 
 **Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be on production
 
-## Solve Apache `localhost` cannot connect to GoogleApis
+## [LAMP]/[UWAMP] - Solve Apache `localhost` cannot connect to GoogleApis
 
 `locahost` cannot connect to `https`, so the command
 
@@ -129,7 +129,7 @@ Not good because we have to change the production code
 * `cacert.pem` is downloaded [from here](https://codeload.github.com/VersatilityWerks/5719158/zip/master)  (thanks [stackoverflow](http://stackoverflow.com/a/32006387/347051))
 * on my machine the `php.ini` is `D:\server\UwAmp\bin\php\php-5.x.x\php_uwamp.ini`
 
-## `scandir` returned deleted folder
+## [UWAMP] issue - `scandir` returned deleted folder
 
 The backend API implement a `rm` function which delete a file/folder then return a list of the sibling files/folder.
 
@@ -137,7 +137,7 @@ After deleting the folder `foo` with `rmdir("parent/foo")` the function `scandir
 
 [It might be a Windows problem](http://stackoverflow.com/questions/13078251/php-function-scandir-shows-deleted-directory-when-deleted-directory-was-open-i)
 
-## Handling file upload
+## [LAMP]/[UWAMP] - Handling file upload
 
 Config the `php.ini`
 * session.upload_progress.enabled = On
@@ -151,7 +151,7 @@ Dev
 
 # 6) Watch
 
-During the developement of the **Website**, lauch and keep it running 
+During the developement of the [**Website**][Home], lauch and keep it running 
 ```
     gulp watch    # you can test only the concatenate package
 ```
@@ -165,22 +165,22 @@ During the developement of the **Website**, lauch and keep it running
   * `localhost/hcqh` to test the website with the concatenate package `_dist/main.js`.
   * `localhost/hcqh/_prod` to test the website using the minify package `_prod/_dist/main.js`
 
-(You can alsoe use [`live-server`] to play with the **Website** app)
+(You can alsoe use [`live-server`] to play with the [**Website** app][Home])
 
-During the developement of the **Admin**, lauch and keep it running
+During the developement of the [**Admin**][Home], lauch and keep it running
 ```
     gulp watch:admin   #no need if you test the app directly from the source files
 ```
-it will listen to changes in your sources files and make build for the **Admin** application. Navigate to
+it will listen to changes in your sources files and make build for the [**Admin** application][Home]. Navigate to
                                                                                                
   * `http://localhost/hcqh/admin` to test the app directly from source files.
   * `http://localhost/hcqh/_prod/admin` to test the app using the minify packages.
 
-(You always must to use [LAMP]/[UWAMP] to play with the admin app)
+(You always must to use [LAMP]/[UWAMP] to play with the [Admin app][Home])
 
 # 7) Disable fake backend
 
-The **Website** application can work without a real PHP backend. The module backend_mock can capturing request to the PHP backend and fake the response. In order to disable the fake backend:
+The [**Website** application][Home] can work without a real PHP backend. The module backend_mock can capturing request to the PHP backend and fake the response. In order to disable the fake backend:
 
 * Comment [this line][FakeBackend]
 * Rebuild the Website: `gulp bundle`
@@ -197,3 +197,4 @@ Note: The [above line][FakeBackend] will be removed while compiling to the `_pro
 [UWAMP]: http://www.uwamp.com/en/
 [FakeBackend]: https://github.com/duongphuhiep/hcqh/blob/master/app/main.js#L8
 [sinon.js]: http://sinonjs.org/docs/#server
+[Home]: https://github.com/duongphuhiep/hcqh/wiki
