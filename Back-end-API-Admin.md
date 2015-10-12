@@ -207,6 +207,34 @@ or
 or 
 * text/plain, 401
 
+## 10) Switch between theme
+
+Some themes from [bootswatch.com](https://bootswatch.com/) are compatibles with the website and avaiables on CDN as well. Client wants to switch between these themes. 
+
+Most themes uses [the navbar-inverse`](http://getbootstrap.com/components/#navbar-inverted). But some themes (for example: the `slate` theme) requires the normal navbar. So we must to be able to switch beetween the normal navbar and [the navbar-inverse`](http://getbootstrap.com/components/#navbar-inverted)
+
+### Request
+* `admin.php`
+* `POST`
+* `{'action': 'settheme'
+    'themeUrl': '<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootswatch/3.3.5/slate/bootstrap.min.css">',  
+    'inverseNavBar': 'false',
+    'adminToken': '148654374898766572' }`
+
+### Expectation
+* Server check the `adminToken` validity
+* if the `adminToken` is ok
+  * inject theme Url to the header of [`index.html`](https://github.com/duongphuhiep/hcqh/blob/master/index.html#L8)
+  * inject the `navbar-inverse` value to [this line in `main.js`](https://github.com/duongphuhiep/hcqh/blob/master/app/navbar-search.tag#L6)
+* if the `adminToken` is not valid
+  * return `401 Unauthorize operation`
+
+### Response 
+* `application/json, 200`
+or 
+* text/plain, 401
+
+
 # Admin API Specs
 
 deduire from the above client needs
