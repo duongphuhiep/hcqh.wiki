@@ -1,6 +1,6 @@
 # Mục tiêu: Ra mắt trang web
 
-[Trang Web V3](hopcaquehuong.org/v3.1) sẽ chỉ được ra mắt sau khi hoàn thành xong những **yêu cầu tối thiểu** sau:
+[Trang Web V3](http://hopcaquehuong.org/v3.1) sẽ chỉ được ra mắt sau khi hoàn thành xong những **yêu cầu tối thiểu** sau:
  
 1. Có ít nhất 2 ảnh [**đúng tiêu chuẩn**][MemberImages] trên Banner trang chủ
 2. Có ít nhất 10 ảnh thành viên chủ chốt [**đúng tiêu chuẩn**][BannerImages], trong mục "Thành Viên"
