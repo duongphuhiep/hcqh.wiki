@@ -233,6 +233,13 @@ author: Hiệp
 # Sửa các đoạn text trên trang chủ
 TODO
 
+# Thay đổi giao diện trang Web
+
+Trong 1 số dịp lễ tết hoặc đặc biệt ta có thể thay đổi giao diện trang Web một chút.
+* Bấm vào mục `Themes` trong **Tiroir**
+* Khu vực **Bureau** sẽ hiển thị danh sách các giao diện. Bấm `Apply` vào Giao diện muốn thay đổi
+* Mở trang Web hợp ca, hoặc nếu đã mở rồi thì Refresh lại trang Web (bấm Ctrl+F5) sẽ nhìn thấy giao diện mới.
+
 # Theo dõi hoạt động trang Web
 TODO
 
