@@ -1,15 +1,15 @@
 # Tiêu chuẩn hình ảnh khi đưa lên trên trang Web
 
-- Ưu tiên ảnh gốc ít bị chỉnh sửa: Hạn chế đưa lên những hình ảnh bị chỉnh sửa nặng nề, bị thay đổi méo mó mặt mũi, thêm bớt chi tiết.
-- Chỉ được phép thu nhỏ ảnh trước khi đưa lên trang Web, không chấp nhận những ảnh được phóng to rồi đưa lên trang Web.
- * Ảnh đưa lên cần được thay đổi kích cỡ (Resampling) bằng chính xác kích thước sẽ hiển thị trên trang Web.
- * Sử dụng [Công cụ tối ưu hóa ảnh][ImageOptimizeTools] để nén ảnh: tức là thu nhỏ taille du fichier (trong khi giữ nguyên taille de l'image et la qualité d'images)
+- Ưu tiên ảnh gốc ít bị chỉnh sửa nhất có thể: Hạn chế đưa lên những hình ảnh bị chỉnh sửa nặng nề, bị thay đổi méo mó mặt mũi, thêm bớt chi tiết.
+- Sử dụng [Công cụ tối ưu hóa ảnh][ImageOptimizeTools] để nén ảnh
+ * Chỉ được phép thu nhỏ ảnh trước khi đưa lên trang Web, không chấp nhận những ảnh được phóng to rồi đưa lên trang Web.
+ * Ảnh đưa lên phải được thay đổi kích cỡ (Resampling) bằng chính xác kích thước sẽ hiển thị trên trang Web.
 - Ảnh không được mờ nhòe hay răng cưa, đặc biệt là ảnh trên banner và ảnh **thành viên**, (tolérable với ảnh trong các bài viết)
 
 # Tiêu chuẩn Ảnh thành viên
 
 - Kích cỡ: 200 x 300 
-  * Thực ra tất cả ảnh thành viên chỉ cần phải cùng kích cỡ. Chiều ngang không được quá 400px, chiều dọc không được quá 300px.
+  * Thực ra tất cả ảnh thành viên chỉ cần phải có cùng kích cỡ. Chiều ngang không được quá 400px, chiều dọc không được quá 300px.
 - Ảnh không được mờ nhòe, hay bị "răng cưa", phải rõ mặt
 - Đáp ứng [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web][Images]
 
