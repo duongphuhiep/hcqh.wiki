@@ -217,7 +217,7 @@ Most themes uses [the navbar-inverse`](http://getbootstrap.com/components/#navba
 * `admin.php`
 * `POST`
 * `{'action': 'settheme'
-    'themeUrl': '<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootswatch/3.3.5/slate/bootstrap.min.css">',  
+    'themeUrl': 'https://maxcdn.bootstrapcdn.com/bootswatch/3.3.5/slate/bootstrap.min.css',  
     'inverseNavBar': 'false',
     'adminToken': '148654374898766572' }`
 
