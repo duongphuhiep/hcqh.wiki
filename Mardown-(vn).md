@@ -38,6 +38,7 @@ Ta có thể chèn bất cứ hình ảnh nào ở bên ngoài trang Web vào b�
 Ảnh này lấy trên facebook 
 ![](https://scontent-cdg2-1.xx.fbcdn.net/hphotos-xfa1/t31.0-8/10974410_584848218284692_7547637332320388673_o.jpg)
 ```
+**Xem thêm**: [Yêu cầu chất lượng hình ảnh](https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn))
 
 # Chèn video youtube
 
