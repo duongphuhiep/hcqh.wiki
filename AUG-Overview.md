@@ -89,10 +89,42 @@ Ví dụ trên mô tả cấu hình của 6 **trang ảnh**, theo thứ tự t�
 - Trang 4 hiển thị tựa đề lớn và nút bấm, khi visitor bấm nút, họ sẽ được đưa tới trang youtube
 - Trang 5, và 6 chỉ hiển thị mỗi hình ảnh
 
+# Thành viên
 
+* Bấm vào **CR** tên là `members` trong **Tiroir**
+* Chú có thể dùng **BOR** để đưa thêm ảnh thành viên vào trong répertoire `members` này
+* Sửa fichier `config.txt`, liệt kê ra tất cả các ảnh thành viên mà Chú muốn hiển thị trên trang web
+  * Mỗi ảnh thành viên được ngăn cách bằng 1 dòng `--` 
 
+Ví dụ `config.txt`
+
+```
+image: ngan-ha.jpg
+--
+image: tich-ky.jpg
+--
+image: phu-hiep.jpg
+--
+image: quynh-nga.jpg
+```
+
+* Ví dụ trên liệt kê 4 ảnh thành viên trên trang Web
+* Chú cần bảo đảm tất cả những ảnh liệt kê trong này đều đúng tên với các thẻ trong trong **COR**
+
+# Bài viết
   
+## Cấu trúc bài viết
   
- 
- 
+ * Trong **Tiroir** Phần lớn các **CR** là đại diện cho các bài viết, ngoại trừ 1 số **CR** đặc biệt như `banner`, `members`...
+ * Như vậy mỗi bài viết là 1 répertoire.
+   * Tên của répertoire chính là Identifiant của bài viết (ví dụ "2015-05-30 Bai viet so 1") gồm 2 phần 
+     * Date de publié (Ngày đăng bài)
+     * Tên bài viết (optionel)
+   * Như vậy Chú có thể dùng nút Đổi tên trên thẻ **CR** để thay đổi ngày đăng bài và tên bài viết
+ * Mỗi répertoire bài viết sẽ chứa những fichiers sau:
+   * `vi.md` (bắt buộc)
+   * `en.md` (optionel)
+   * `fr.md` (optionel)
+   * các fichiers image sử dụng trong bài viết (optionel)
+ * Mỗi bài viết bắt buộc phải có chứa fichier `vi.md` chính là nội dung bài viết bằng Tiếng Việt, tất cả những fichier khác đều là optionel. 
 
