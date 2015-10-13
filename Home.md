@@ -4,6 +4,10 @@ The Hop ca Que-Huong website project comprehends 3 applications (2 front-end app
  * The "Admin" application is also a SPA, it helps to manage website content and configuration.
  * The "Backend" application service provides Restful APIs to access and manipulate the [database]
 
+**Notes**
+* All documentation in vietnamese is User Guide for our Administrators who do not understand english, and do not have programming knowledge. 
+* All english documentation is for Developer
+
 # Status
 
 Not finished
