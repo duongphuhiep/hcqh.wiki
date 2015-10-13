@@ -22,6 +22,6 @@
 
 [MemberImages]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
 [BannerImages]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
-[Images]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
+[Images]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
 [ImageOptimizeTools]: https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn)#th%E1%BA%BF-n%C3%A0o-l%C3%A0-t%E1%BB%91i-%C6%B0u-hay-n%C3%A9n-%E1%BA%A2nh
 
