@@ -234,7 +234,12 @@ author: Hiệp
 
 
 # Sửa các đoạn text trên trang chủ
-TODO
+
+* Bấm vào mục `locales` trong **Tiroir**
+* Sửa các fichier Từ điển (Dictionary) trong đó (nhớ bấm Save mỗi khi sửa xong)
+* Mở trang Web hợp ca, hoặc nếu đã mở rồi thì Refresh lại trang Web (bấm Ctrl+F5) sẽ nhìn thấy thay đổi.
+
+**Cảnh báo**: Không được Xóa hay đổi tên các fichier dictionaire trong này.
 
 # Thay đổi giao diện trang Web
 
