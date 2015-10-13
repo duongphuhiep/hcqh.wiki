@@ -134,7 +134,7 @@ image: quynh-nga.jpg
 
 **Xem thêm:** [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]
 
-[Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
-[Tiêu chuẩn ảnh Banner]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
+[Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
+[Tiêu chuẩn ảnh Banner]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
 [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
 [Công cụ tối ưu hóa ảnh]: https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn)#th%E1%BA%BF-n%C3%A0o-l%C3%A0-t%E1%BB%91i-%C6%B0u-hay-n%C3%A9n-%E1%BA%A2nh
