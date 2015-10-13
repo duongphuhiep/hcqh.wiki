@@ -1,11 +1,11 @@
-# Introduction
+# [Introduction](https://github.com/duongphuhiep/hcqh/wiki)
 
-# Local installation
+# [Local installation](https://github.com/duongphuhiep/hcqh/wiki/Local-installation)
 
 # Backend API service Specs
-* Database
-* Admin API
-* Website API
+* [Database](https://github.com/duongphuhiep/hcqh/wiki/Database)
+* [Website API](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API---Blog)
+* [Admin API](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API-Admin)
 
 # Giao diện Quản trị
 * Quản lý Banner
