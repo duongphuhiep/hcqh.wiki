@@ -1,4 +1,4 @@
-# Thế nào là tối ưu (hay nén) Ảnh
+# Thế nào là tối ưu (hay nén) Ảnh?
 
 Tối ưu ảnh là làm kích cỡ fichier ảnh bé lại, trong khi không làm thay đổi chất lượng và kích thước hình ảnh. 
 
