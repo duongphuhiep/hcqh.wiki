@@ -27,5 +27,10 @@ Với những ảnh kích thước bé như ví dụ này thì tolérable, nhưn
 
 # Công cụ tối ưu ảnh
 
-Trên Windows
-http://luci.criosweb.ro/riot/
+* Trên Windows
+  * http://luci.criosweb.ro/riot/
+  * http://www.imageoptimizer.net/Pages/Home.aspx
+
+* En ligne
+  * https://tinypng.com/
+  * http://www.imageoptimizer.net/Pages/Home.aspx
