@@ -12,10 +12,9 @@ Tất cả tài liệu ở đây đều được viết bằng Markdown. Chú ch
  
 **Link tới bài viết khác** 
 ```
-Các bạn có thể đọc bài viết khác [ở đây](2015-02-26 Hat voi Choisy)
+Các bạn có thể đọc bài viết khác [ở đây](#post/2015-02-26 Hat voi Choisy)
 ```
-Trong ví dụ trên chữ `ở đây` sẽ biến thành link tới bài viết `2015-02-26 Hat voi Choisy`  
-
+Trong ví dụ trên chữ `ở đây` sẽ biến thành link tới bài viết có [identifiant](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt) là `2015-02-26 Hat voi Choisy`  
 
 **Link tới 1 trang khác bên ngoài** 
 ```
