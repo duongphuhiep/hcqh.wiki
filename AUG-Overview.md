@@ -135,7 +135,7 @@ image: quynh-nga.jpg
 ## Cấu trúc bản dịch
 
 - 1 Bài viết có thể có 3 bản dịch khác nhau: `vi.md`, `fr.md`, `en.md` (bản dịch tiếng Việt `vi.md` là bắt buộc) 
-- Mỗi bản dịch là 1 fichier text viết bằng format Mardown
+- Mỗi bản dịch là 1 fichier text viết bằng format [Markdown]
 
 Ví dụ đây là bản dịch`vi.md`
 
@@ -230,6 +230,9 @@ author: Hiệp
 ![](sinh-nhat.jpg)
 ```
 
+**Xem thêm**: format [Markdown]
+
+
 # Sửa các đoạn text trên trang chủ
 TODO
 
@@ -249,3 +252,4 @@ TODO
 [Công cụ tối ưu hóa ảnh]: https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn)#th%E1%BA%BF-n%C3%A0o-l%C3%A0-t%E1%BB%91i-%C6%B0u-hay-n%C3%A9n-%E1%BA%A2nh
 [Tên bài viết]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt-kh%C3%A1c-t%E1%BB%B1a-%C4%91%E1%BB%81-b%C3%A0i-vi%E1%BA%BFt
 [Identifiant của bài viết]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt
+[Markdown]: TODO

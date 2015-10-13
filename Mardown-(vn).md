@@ -1,0 +1,114 @@
+Tất cả tài liệu ở đây đều được viết bằng Markdown. Chú chỉ cần nắm được 1 vài cú pháp Mardown sau đây
+
+# Tựa đề trong bài viết 
+
+```
+# Title
+## Sub title
+```
+
+# Chèn link tới 1 bài viết khác hoặc 1 trang khác
+ 
+**Link tới bài viết khác** 
+```
+Các bạn có thể đọc bài viết khác [ở đây](2015-02-26 Hat voi Choisy)
+```
+Trong ví dụ trên chữ `ở đây` sẽ biến thành link tới bài viết `2015-02-26 Hat voi Choisy`  
+
+
+**Link tới 1 trang khác bên ngoài** 
+```
+Các bạn có thể nghe nhiều nhạc hay trên [trang này](https://www.youtube.com/)
+```
+Trong ví dụ trên chữ `trang này` sẽ biến thành link mà khi visitor bấm vào sẽ được chuyển đến trang `youtube.com`
+
+
+# Chèn hình ảnh
+```
+![](abc.png)
+```
+Chú ý: hình ảnh phải tồn tại trong cùng répertoire với bài viết (Chú phải nhìn thấy được nó trong khu vực **COR** của bài viết)
+
+Ta có thể chèn bất cứ hình ảnh nào ở bên ngoài trang Web vào bài viết. Ví dụ
+```
+Ảnh này từ 1 trang web nào đó 
+![](http://www.steinway.com/images/piano-model/GP215EP.png)
+
+Ảnh này lấy trên facebook 
+![](https://scontent-cdg2-1.xx.fbcdn.net/hphotos-xfa1/t31.0-8/10974410_584848218284692_7547637332320388673_o.jpg)
+```
+
+# Chèn video youtube
+
+Vào đoạn video trên youtube, bấm `Share`, `Embed` rồi copy nội dung màu vàng vào bài viết 
+
+![image](https://cloud.githubusercontent.com/assets/1638594/10461767/53f8b416-71db-11e5-94cf-b2d8ef8c4785.png)
+
+Ví dụ:
+
+```
+<!--
+title: Tết Unesco
+author: Hiệp
+-->
+
+Đây là đoạn video Giai điệu tổ quốc với solist Đậu Tuấn 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uH-5wAqspDg" frameborder="0" allowfullscreen></iframe>
+```
+
+Ta có thể ajuster lại kích thước đoạn video trong bài viết bằng cách sửa lại giá trị `width="560" height="315"`
+ 
+# Chèn 1 địa điểm trên google map
+TODO
+
+Làm tương tự như với chèn video youtube
+
+# Hiển thị danh sách
+
+Dùng dầu `*` và các dấu cách
+
+Ví dụ:
+
+```
+danh sách đơn giản
+
+* Soprano
+* Alto
+* Ténor
+* Basse
+
+hoặc danh sách phức tạp hơn
+
+* Quê Hương
+  * Nhạc trưởng Ngân Hà
+  * Soprano
+    * Hằng
+    * Như
+    * Thúy
+  * Alto
+    * Xuân Oanh
+    * Catherine
+  * Ténor
+    * Đạt
+    * Tuấn
+  * Basse
+    * Tích Kỳ
+    * Pierre
+* Choisy
+  * Nhạc trưởng Laurent Boer
+  * Soprano
+  * Alto
+  * Ténor
+  * Basse 
+```
+
+# Xuống dòng (line break)
+```
+Kết thúc dòng với 2 dấu cách _ _  
+Thì nội dung sau sẽ được xuống dòng
+ 
+Nếu không thì nội dung sau 
+vẫn sẽ cùng dòng với nội dung trước 
+```
+
