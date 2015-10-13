@@ -32,14 +32,14 @@ Typiquement, giao diện Admin sẽ có những thành phần như sau
   
  ![Card](https://cloud.githubusercontent.com/assets/1638594/10444267/dc7f4cae-7164-11e5-8e2a-ad77b07f2dc8.png)
  
-Thông thường trên 1 thẻ (CF hoặc CR), ta có thể làm 3 opérations sau
+Thông thường trên 1 thẻ (CF hoặc CR), Chú có thể làm 3 opérations sau
  * Xóa - Xóa fichier hoặc répertoire mà thẻ này đại diện
  * Đổi tên - Đổi tên fichier hoặc répertoire mà thẻ này đại diện
  * Thăm - thăm bài viết trên trang Web, hoặc tải fichier về máy 
 
 Những thẻ **CF** đại diện cho fichier image, ngoài hiển thị tên fichier, còn hiển thị thumbnail của ảnh
 
-Có 1 số Fichier hay Répeertoire không cho phép bất kỳ opération nào, hoặc không cho phép Xóa hay Đổi tên, trong trường hợp đó các Nút bấm sẽ không hiện ra. Vậy sẽ có lúc chú nhìn thấy những thẻ chỉ có 1 nút bấm hoặc không có nút bấm nào.
+Có 1 số Fichier hay Répertoire không cho phép bất kỳ opérations nào, hoặc không cho phép Xóa hay Đổi tên, trong trường hợp đó các Nút bấm sẽ không hiện ra. Vậy sẽ có lúc Chú nhìn thấy những thẻ chỉ có 1 nút bấm hoặc không có nút bấm nào.
 
 **Yêu cầu:** Chú cần thuộc hết tên gọi các éléments ở trên và có thể chỉ được chúng trên giao diện quản trị
  
