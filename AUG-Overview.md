@@ -1,6 +1,6 @@
 # Khuyến cáo
 
-* Do nhu cầu chuyên biệt của người dùng. Tài liệu viết cho người Việt biết tiếng Pháp. Người dùng không cần hiểu biết nhiều về kỹ thuật. 
+* Do nhu cầu chuyên biệt của người dùng. Tài liệu này được viết cho người Việt biết tiếng Pháp. Người dùng không cần hiểu biết nhiều về kỹ thuật. 
 * Để ngắn gọn Tài liệu này sẽ dùng thuật ngữ "Chú" để đại diện cho "người dùng"
 
 # Đăng Nhập
