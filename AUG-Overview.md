@@ -1,3 +1,5 @@
+Tài liệu này hướng dẫn cách sử dụng giao diện Admin (quản trị)
+
 # Khuyến cáo
 
 * Do nhu cầu chuyên biệt của người dùng. Tài liệu này được viết cho người Việt biết tiếng Pháp. Người dùng không cần hiểu biết nhiều về kỹ thuật. 
