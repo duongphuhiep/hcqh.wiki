@@ -191,7 +191,7 @@ Nhớ là **Tên bài viết** khác với **Tựa đề bài viết**:
 ## Tạo bài viết mới
   
 - Nhấn nút "New Post" trên **Navbar**, nhập [Tên bài viết].
-- Nhập nội dung Tiếng Việt cho bài viết.
+- Nhập nội dung Tiếng Việt cho bài viết (dùng syntax [Markdown]).
 - Lưu lại bài viết Bấm `Save` trong khu vực **COF**
 - Có thể visiter ngay bài viết vừa tạo bằng nút visite trong **CR**
 - Để bài viết được hiển thị trên trang Web, nhớ chỉnh lại trạng thái bài viết thành `status: complete` trên **En-tête** rôi bấm `Save`
