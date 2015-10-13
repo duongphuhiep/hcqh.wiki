@@ -178,7 +178,7 @@ status: complete
 - `status` của bản dịch có thể là bất cứ gì: `complete`, `draft`, `hidden`, thậm chí là `cần Chú xem lại`, `chờ sửa lỗi chính tả` v.v..
 - Trang web sẽ chỉ hiển thị những bản dịch có `status: complete` hoặc không có `status` trong **En-tête**
 - Tuy nhiên visitor vẫn có thể xem được các bản dịch non-complete nếu biết link tới bản dịch đó. Trong trường hợp này, trang Web sẽ hiển thị 1 warning
-- Như vậy cách ẩn đi 1 bản dịch mà không cần phải xóa nó đi là thay đổi `status` của nó thành cái gì đó khác với `complete` (`status: hidden` chẳng hạn) 
+- Như vậy cách ẩn đi 1 bản dịch mà không cần phải xóa nó đi là thay đổi `status` của nó thành cái gì đó khác với `complete` (`status: hidden` chẳng hạn). Một cách khác nữa là đổi tên bản dịch thêm '_' vào thành `_fr.md` cũng đem lại hiệu quả tương tự.
  
 ## Tên bài viết khác Tựa đề bài viết
 
