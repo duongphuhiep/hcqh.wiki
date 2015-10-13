@@ -18,7 +18,7 @@
 - Ảnh không được mờ nhòe, hay bị "răng cưa"
 - Đáp ứng [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web][Images]
 
+[MemberImages]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
+[BannerImages]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
+[Images]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
 
-[MemberImages]: #ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-th%C3%A0nh-vi%C3%AAn
-[BannerImages]: #ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
-[Images]: #ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
