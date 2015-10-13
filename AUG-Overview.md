@@ -36,7 +36,11 @@ Thông thường trên 1 thẻ (CF hoặc CR), ta có thể làm 3 opérations s
  * Xóa - Xóa fichier hoặc répertoire mà thẻ này đại diện
  * Đổi tên - Đổi tên fichier hoặc répertoire mà thẻ này đại diện
  * Thăm - thăm bài viết trên trang Web, hoặc tải fichier về máy 
- 
+
+Những thẻ **CF** đại diện cho fichier image, ngoài hiển thị tên fichier, còn hiển thị thumbnail của ảnh
+
+Có 1 số Fichier hay Répeertoire không cho phép bất kỳ opération nào, hoặc không cho phép Xóa hay Đổi tên, trong trường hợp đó các Nút bấm sẽ không hiện ra. Vậy sẽ có lúc chú nhìn thấy những thẻ chỉ có 1 nút bấm hoặc không có nút bấm nào.
+
 **Yêu cầu:** Chú cần thuộc hết tên gọi các éléments ở trên và có thể chỉ được chúng trên giao diện quản trị
  
 # Banner
@@ -91,5 +95,4 @@ Ví dụ trên mô tả cấu hình của 6 **trang ảnh**, theo thứ tự t�
   
  
  
-
 
