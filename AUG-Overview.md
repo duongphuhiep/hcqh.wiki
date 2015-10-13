@@ -120,21 +120,125 @@ image: quynh-nga.jpg
 ## Cấu trúc bài viết
   
  * Trong **Tiroir** Phần lớn các **CR** là đại diện cho các bài viết, ngoại trừ 1 số **CR** đặc biệt như `banner`, `members`...
- * Như vậy mỗi bài viết là 1 répertoire.
-   * Tên của répertoire chính là Identifiant của bài viết (ví dụ `2015-05-30 Bai viet so 1`) gồm 2 phần 
-     * Date de publié (Ngày đăng bài)
-     * Tên bài viết (optionel)
-   * Như vậy Chú có thể dùng nút Đổi tên trên thẻ **CR** để thay đổi ngày đăng bài và tên bài viết
+ * Như vậy mỗi Bài viết là 1 répertoire.
+   * Tên của répertoire chính là **Identifiant của Bài viết** (ví dụ `2015-05-30 Bai viet so 1`) gồm 2 phần 
+     * Date de publication (Ngày đăng bài)
+     * [Tên bài viết]
+   * Như vậy Chú có thể dùng nút "Đổi tên" trên thẻ **CR** để thay đổi ngày đăng bài và [Tên bài viết]
  * Mỗi répertoire bài viết sẽ chứa những fichiers sau:
-   * `vi.md` (bắt buộc)
-   * `en.md` (optionel)
-   * `fr.md` (optionel)
-   * các fichiers image sử dụng trong bài viết (optionel)
- * Mỗi bài viết bắt buộc phải có chứa fichier `vi.md` chính là nội dung bài viết bằng Tiếng Việt, tất cả những fichiers khác đều là optionel. 
+     * `vi.md` (bắt buộc)
+     * `en.md` (optionel)
+     * `fr.md` (optionel)
+     * các fichiers images sử dụng trong bài viết (optionel)
+ * Mỗi bài viết bắt buộc phải có chứa fichier `vi.md`, đây chính là nội dung bài viết bằng Tiếng Việt, tất cả những fichiers khác đều là optionel. 
+ 
+## Cấu trúc bản dịch
 
-**Xem thêm:** [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]
+- 1 Bài viết có thể có 3 bản dịch khác nhau: `vi.md`, `fr.md`, `en.md` (bản dịch tiếng Việt `vi.md` là bắt buộc) 
+- Mỗi bản dịch là 1 fichier text viết bằng format Mardown
+
+Ví dụ đây là bản dịch`vi.md`
+
+```
+<!--
+title: Tập học viết Markdown
+author: Hiệp
+-->
+
+# Giới thiệu
+
+Định dạng Markdown được nhiều Nhà văn, Nhà báo sử dụng khi viết bài, 
+viết sách, và viết các báo cáo.. Thay vì sử dụng các công cụ truyền thống 
+như Microsoft Word. Chỉ với 1 hộp soạn thảo cơ bản không định dạng, 
+họ có thể viết bài bất cứ lúc nào
+```
+
+* Mỗi bản dịch có 1 **En-tête** bao bọc bởi `<!--` và `-->`, trong **En-tête** này bắt buộc phải có:
+    * Tiêu đề bài viết (`title`)
+    * Tác giả (`author`)
+     
+    Đây là 2 thông tin sẽ được hiển thị trên trang web. 
+
+* Phần còn lại sẽ là nội dung của bản dịch. **Xem thêm:** [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]
+
+## Tình trạng bản dịch  
+
+- Ngoài `title` và  `author`, trên **En-tête** có thể chứa thông tin về Tình trạng bài viết (`status`). Ví dụ
+
+```
+<!--
+title: Tập học viết Markdown
+author: Hiệp
+status: complete
+-->
+```
+
+- `status` của bản dịch có thể là bất cứ gì: `complete`, `draft`, `hidden`, thậm chí là `cần Chú xem lại`, `chờ sửa lỗi chính tả` v.v..
+- Trang web sẽ chỉ hiển thị những bản dịch có `status: complete` hoặc không có `status` trong **En-tête**
+- Tuy nhiên visitor vẫn có thể xem được các bản dịch non-complete nếu biết link tới bản dịch đó. Trong trường hợp này, trang Web sẽ hiển thị 1 warning
+- Như vậy cách ẩn đi 1 bản dịch mà không cần phải xóa nó đi là thay đổi `status` của nó thành cái gì đó khác với `complete` (`status: hidden` chẳng hạn) 
+ 
+## Tên bài viết khác Tựa đề bài viết
+
+Nhớ là **Tên bài viết** khác với **Tựa đề bài viết**:
+
+* **Tên bài viết** nhập ở đây phải ngắn gọn và hơi liên quan đến nội dung bài viết. 
+    * Mục đích chỉ để giúp ta xác định được bài viết dễ dàng hơn trong **Tiroir** giữa một rừng các bài viết khác. 
+    * Không được sử dụng các ký tự đặc biệt hay các ký tự tiếng Việt có dấu cho **Tên bài viết**. 
+    * **Tên bài viết** không bao giờ được hiển thị trên trang Web (thực ra vistor có thể thấy nó trong thanh địa chỉ của trình duyệt chứ không phải trên trang Web) 
+* **Tựa đề bài viết** thì được định nghĩa trong **En-tête** các bản dịch như ở trên, mỗi bản dịch sẽ định 1 tựa đề khác nhau cho bài viết, đây mới là cái được hiển thị trên trang Web.
+
+## Tạo bài viết mới
+  
+- Nhấn nút "New Post" trên **Navbar**, nhập [Tên bài viết].
+- Nhập nội dung Tiếng Việt cho bài viết.
+- Lưu lại bài viết Bấm `Save` trong khu vực **COF**
+- Có thể visiter ngay bài viết vừa tạo bằng nút visite trong **CR**
+- Để bài viết được hiển thị trên trang Web, nhớ chỉnh lại trạng thái bài viết thành `status: complete` trên **En-tête** rôi bấm `Save`
+
+## Thay đổi publication date hoặc [Tên bài viết]
+
+- Dùng nút "Đổi tên" của **CR** đại diện cho Bài viết trong **Tiroir**
+- Nhớ là publication date phải đúng format: Năm-Tháng-Ngày. Năm có 4 chữ số, Tháng và Ngày có 2 chữ số.
+- [Tên bài viết] có thể là bất cứ gì nhưng không được dùng ký tự đặc biệt.
+
+## Xóa hoặc ẩn bài viết
+
+- Dùng nút "Xóa" của **CR** đại diện cho Bài viết trong **Tiroir**
+- Sẽ có 1 dialog de confirmation nhảy ra, hỏi lại "Bạn có chắc chắn muốn xóa không?"
+- Nếu muốn ẩn bài viết, dùng nút "Đổi tên", thêm bất kỳ 1 ký tự nào đó (`_` chẳng hạn) vào trước [Identifiant của bài viết]
+Ví dụ đổi identifiant `2015-04-29 Hat choisy` thành `_2015-04-29 Hat choisy` là bài viết sẽ bị ẩn đi 
+
+## Chèn hình ảnh vào bản dịch
+
+Bước 1: upload hình ảnh vào **COR** của bài viết, nên đổi lại tên fichier thành cái gì đó dễ nhớ dễ viết.
+
+Bước 2: chèn ảnh vào bản dịch với cú pháp sau. Syntax:
+
+```
+![](anh-chup.jpg)
+```
+
+Ví dụ trong `vi.md`
+```
+<!--
+title: Sinh nhật Hợp Ca 6 tuổi
+author: Hiệp
+-->
+Ảnh sinh nhật hợp ca
+ 
+![](sinh-nhat.jpg)
+```
+
+# Sửa các đoạn text trên trang chủ
+TODO
+
+# Theo dõi hoạt động trang Web
+TODO
 
 [Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
 [Tiêu chuẩn ảnh Banner]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
 [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
 [Công cụ tối ưu hóa ảnh]: https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn)#th%E1%BA%BF-n%C3%A0o-l%C3%A0-t%E1%BB%91i-%C6%B0u-hay-n%C3%A9n-%E1%BA%A2nh
+[Tên bài viết]: TODO
+[Identifiant của bài viết]: TODO
