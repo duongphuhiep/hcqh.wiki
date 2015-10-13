@@ -1,3 +1,21 @@
+In short (if you have no times to read all this)
+
+Required [nodejs](https://nodejs.org/en/)
+
+After `git clone`. Run the following commands:
+
+    npm install -g bower         # install package manager globally
+    npm install -g gulp          # install build tools globally
+    npm install -g live-server   # install a server http globally
+    
+    cd hcqh                      # Go to the project folder
+    gulp bundle                  # build the website
+    live-server                  # run a http server, automatically open Chrome at localhost:8080
+
+You can play with the website now!
+
+However, Developers are recommended to read all the documentation so that they can conformtably dev the app. Here we go!
+
 # 1) Requirement
 
 * Developers must to install [nodejs](https://nodejs.org/). 
