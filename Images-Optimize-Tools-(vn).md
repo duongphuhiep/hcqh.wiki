@@ -10,7 +10,7 @@ Ví dụ:
 
 Đây là ảnh trước khi nén (la taille du fichier est 16.2 KB)
 
-![recruit2](https://cloud.githubusercontent.com/assets/1638594/10456475/d4a03f22-71c1-11e5-8d45-fc384c1699c6.png)
+![recruit](https://cloud.githubusercontent.com/assets/1638594/10456475/d4a03f22-71c1-11e5-8d45-fc384c1699c6.png)
 
 Đây là ảnh sau khi nén (la taille du fichier est 4.8 KB)
 
@@ -18,6 +18,12 @@ Ví dụ:
 
 * 2 ảnh trên nhìn không khác gì nhau, nhưng ảnh dưới nhẹ bằng 1/3 ảnh trên. 
 * Ta sẽ sử dụng ảnh dưới cho trang Web, như vậy sẽ đẩy nhanh được tốc độ của trang Web.
+
+Nếu vẫn tiếp tục nén, chất lượng hình ảnh sẽ bị dégradé: 
+
+![recruit](https://cloud.githubusercontent.com/assets/1638594/10466212/5008a894-71f3-11e5-9f56-80cccc78e364.png)
+
+Với những ảnh kích thước bé như ví dụ này thì tolérable, nhưng những ảnh kích cỡ lớn (như Banner) hoặc cỡ vừa như Ảnh thành viên thì không nên nén quá nhiều.
 
 # Công cụ tối ưu ảnh
 
