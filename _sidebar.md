@@ -10,8 +10,9 @@
 * [Website API](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API---Blog)
 * [Admin API](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API-Admin)
 
-# Giao diện Quản trị
-* Quản lý Banner
-* Quản lý Ảnh Thành Viên
+# [Giao diện Quản trị](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview)
+* [Vocabulaires](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#giao-di%E1%BB%87n-admin---terminology)
+* [Quản lý Banner](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#banner)
+* [Quản lý Ảnh Thành Viên](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#th%C3%A0nh-vi%C3%AAn)
 * Quản lý bài viết
 * Theo dõi Hoạt động trang Web
