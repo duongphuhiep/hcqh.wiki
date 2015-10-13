@@ -43,7 +43,7 @@ Có 1 số Fichier hay Répertoire không cho phép bất kỳ opérations nào,
 
 **Yêu cầu:** Chú cần thuộc hết tên gọi các éléments ở trên và có thể chỉ được chúng trên giao diện quản trị
  
-# Banner
+# Quản lý Banner
 
 Banner là tập hợp các Trang ảnh được hiển thị lần lượt trên Trang chủ.
 
@@ -89,7 +89,9 @@ Ví dụ trên mô tả cấu hình của 6 **trang ảnh**, theo thứ tự t�
 - Trang 4 hiển thị tựa đề lớn và nút bấm, khi visitor bấm nút, họ sẽ được đưa tới trang youtube
 - Trang 5, và 6 chỉ hiển thị mỗi hình ảnh
 
-# Thành viên
+**Xem thêm:** [Tiêu chuẩn ảnh Banner]
+
+# Quản lý ảnh Thành viên
 
 * Bấm vào **CR** tên là `members` trong **Tiroir**
 * Chú có thể dùng **BOR** để đưa thêm ảnh thành viên vào trong répertoire `members` này
@@ -109,9 +111,11 @@ image: quynh-nga.jpg
 ```
 
 * Ví dụ trên liệt kê 4 ảnh thành viên trên trang Web
-* Chú cần bảo đảm tất cả những ảnh liệt kê trong này đều đúng tên với các thẻ trong trong **COR**
+* Chú cần bảo đảm tất cả những fichier ảnh liệt kê trong này đều tồn tại (nhìn thấy carte **CF** của ảnh trong **COR**)
 
-# Bài viết
+**Xem thêm** [Tiêu chuẩn Ảnh thành viên]
+ 
+# Quản lý Bài viết
   
 ## Cấu trúc bài viết
   
@@ -126,4 +130,11 @@ image: quynh-nga.jpg
    * `en.md` (optionel)
    * `fr.md` (optionel)
    * các fichiers image sử dụng trong bài viết (optionel)
- * Mỗi bài viết bắt buộc phải có chứa fichier `vi.md` chính là nội dung bài viết bằng Tiếng Việt, tất cả những fichier khác đều là optionel. 
+ * Mỗi bài viết bắt buộc phải có chứa fichier `vi.md` chính là nội dung bài viết bằng Tiếng Việt, tất cả những fichiers khác đều là optionel. 
+
+**Xem thêm:** [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]
+
+[Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
+[Tiêu chuẩn ảnh Banner]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
+[Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
+[Công cụ tối ưu hóa ảnh]: https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn)#th%E1%BA%BF-n%C3%A0o-l%C3%A0-t%E1%BB%91i-%C6%B0u-hay-n%C3%A9n-%E1%BA%A2nh
