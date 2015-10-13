@@ -25,6 +25,6 @@
 * [Chèn video Youtube](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)#ch%C3%A8n-video-youtube)
 * [Chèn Google Map](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)#ch%C3%A8n-1-%C4%91%E1%BB%8Ba-%C4%91i%E1%BB%83m-tr%C3%AAn-google-map)
 
-# Bài viết khác
+# Hình ảnh
 * [Yêu cầu chất lượng ảnh](https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn))
 * [Công cụ tối ưu ảnh cho Web](https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn))
