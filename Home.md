@@ -6,6 +6,8 @@ The Hop ca Que-Huong website project comprehends 3 applications (2 front-end app
 
 # Status
 
+Not finished
+
 * A quick glance to the website: http://hopcaquehuong.org/v3.1  
   The most [critical backend API](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API---Blog) is not yet implemented, and I did not deploy the fake backend so the blog engine won't work 
 
