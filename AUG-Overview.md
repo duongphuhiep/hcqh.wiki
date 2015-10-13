@@ -117,7 +117,7 @@ image: quynh-nga.jpg
   
  * Trong **Tiroir** Phần lớn các **CR** là đại diện cho các bài viết, ngoại trừ 1 số **CR** đặc biệt như `banner`, `members`...
  * Như vậy mỗi bài viết là 1 répertoire.
-   * Tên của répertoire chính là Identifiant của bài viết (ví dụ "2015-05-30 Bai viet so 1") gồm 2 phần 
+   * Tên của répertoire chính là Identifiant của bài viết (ví dụ `2015-05-30 Bai viet so 1`) gồm 2 phần 
      * Date de publié (Ngày đăng bài)
      * Tên bài viết (optionel)
    * Như vậy Chú có thể dùng nút Đổi tên trên thẻ **CR** để thay đổi ngày đăng bài và tên bài viết
@@ -127,4 +127,3 @@ image: quynh-nga.jpg
    * `fr.md` (optionel)
    * các fichiers image sử dụng trong bài viết (optionel)
  * Mỗi bài viết bắt buộc phải có chứa fichier `vi.md` chính là nội dung bài viết bằng Tiếng Việt, tất cả những fichier khác đều là optionel. 
-
