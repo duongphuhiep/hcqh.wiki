@@ -1,6 +1,6 @@
 # Use case
 
-We need to render the collection of the blog post: ie: http://hopcaquehuong.org/v3/#blog
+We need to render the collection of the blog post.
 
 # Language fallback Rule
 
