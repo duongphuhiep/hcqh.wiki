@@ -14,7 +14,7 @@ I chose to implement as much complexity as possible on the Front-end (Website & 
  * Try to use [CDN](http://htmlcheats.com/cdn-2/6-reasons-use-cdn/) whenever possible, but to be consider latter 
     * It is debatable, I might choose some reliable CDN for the big scripts and switch other to local. It is easy to migrate anyway 
  * Use [browserify](http://browserify.org/) for modularization and bundling
- * [riotjs] for templating (ref. [`app/*.tag`](app))
+ * [riotjs] for templating (ref. [`app/*.tag`](app)) + [RiotControl](https://github.com/jimsparkman/RiotControl) for global events handling.
  * [i18next](http://i18next.com/) for internationalization
  * [commonmarkjs](https://github.com/jgm/commonmark.js) to render Markdown data
  * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
