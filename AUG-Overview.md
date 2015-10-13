@@ -25,8 +25,71 @@ Typiquement, giao diện Admin sẽ có những thành phần như sau
   * Chú có 1 hộp dụng cụ **BOR** dùng để "upload fichier" tức là mang fichier từ máy Chú nhét vào trong **COR** này
 * Khi chú bấm vào 1 **CF** nội dung của nó sẽ được hiển thị ở khu vực **COF**. 
   * Nếu khi bấm vào 1 **CF** mà không thấy gì hiển thị ở đây có nghĩa là fichier đó quá đặc biệt, máy không biết cách hiển thị
-  * Nếu **CF** mà Chú bấm vào là 1 bài viết, hay 1 fichier text thì Chú có thể sửa nội dung nó trong **COF** rồi nhấn nút "Save" (sauvegarder)
+  * Nếu **CF** mà Chú bấm vào là 1 bài viết, hay 1 fichier text thì Chú có thể sửa nội dung nó trong **COF** rồi nhấn nút "Save" (sauvegarder).
+  * Nếu **CF** mà Chú bấm vào là 1 ảnh, **COF** sẽ hiển thị ảnh đó với kích thước thật.
+   
+## Thẻ CF và CR
   
+ ![Card](https://cloud.githubusercontent.com/assets/1638594/10444267/dc7f4cae-7164-11e5-8e2a-ad77b07f2dc8.png)
+ 
+ Thông thường trên 1 thẻ (CF hoặc CR), ta có thể làm 3 opération sau
+  * Xóa - Xóa fichier hoặc répeertoire mà thẻ này đại diện
+  * Đổi tên - Đổi tên fichier hoặc répeertoire mà thẻ này đại diện
+  * Thăm - thăm bài viết trên trang Web, hoặc tải fichier về máy 
+ 
+ **Yêu cầu:** Chú cần thuộc hết tên gọi các éléments ở trên và có thể chỉ được chúng trên giao diện quản trị
+ 
+# Banner
+
+Banner là tập hợp các Trang ảnh được hiển thị lần lượt trên Trang chủ.
+
+* Bấm vào **CR** tên là `banner` trong **Tiroir**
+* Chú có thể dùng **BOR** để đưa thêm ảnh banner vào trong répertoire `banner` này
+* Sửa fichier `config.txt`, liệt kê ra tất cả các **trang ảnh**
+  * Mỗi **trang ảnh** được ngăn cách bằng 1 dòng `--`
+  * Mỗi **trang ảnh** được quyền chứa
+    * 1 ảnh (images) - Chú phải viết đúng tên ảnh nhìn thấy trong **COR**
+    * 1 tựa đề lớn (title)
+    * 1 đoạn text nhỏ (body)
+    * 1 nút bấm - link tới 1 bài viết hoặc 1 trang web khác.
+  * Tất cả đều là optionel, 1 **trang ảnh** có khi chỉ cần chứa mỗi ảnh, không chứa thêm nội dung gì khác.
+  
+Ví dụ `config.txt`
+
+```
+image: madeleine.png
+title: 23 Janvier 2016 à Eglise La Madeleine
+body: Eglise La Madeleine, Rencontres internationales Chant choral de Paris, organisé par l’Association Music & Friends
+post: 2009-08-04 Bai viet 04
+--
+image: japan.jpg
+body: Xem bài viết Tiếng Nhật
+post: 2009-08-03 Bai viet 03
+--
+image: piano.jpg
+title: Mái nhà thứ hai
+--
+image: vtv4.jpg
+title: Hợp Ca Quê Hương trên VTV4
+post: https://www.youtube.com/watch?v=kcankBqI0kQ&feature=youtu.be&t=1h38m13s
+--
+image: buoi_tap.jpg
+--
+image: partition_bien_thuy.png
+```
+
+Ví dụ trên mô tả cấu hình của 6 **trang ảnh**, theo thứ tự từ trên xuống
+- Trang 1 sẽ hiển thị đầy đủ các thành phần, khi visitor bấm nút, họ sẽ được đưa tới `Bài viết 04`
+- Trang 2 chỉ hiển thị tựa đề lớn và nút bấm, khi visitor bấm nút, họ sẽ được đưa tới `Bài viết 03`
+- Trang 3 chỉ hiển thị tựa đề lớn, không có nút bấm.
+- Trang 4 hiển thị tựa đề lớn và nút bấm, khi visitor bấm nút, họ sẽ được đưa tới trang youtube
+- Trang 5, và 6 chỉ hiển thị mỗi hình ảnh
+
+
+
+  
+  
+ 
  
 
 
