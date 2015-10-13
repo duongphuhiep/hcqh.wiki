@@ -253,6 +253,9 @@ Trong 1 số dịp lễ tết hoặc đặc biệt ta có thể thay đổi giao
 # Theo dõi hoạt động trang Web
 TODO
 
+Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động. Chú sẽ biết được một trong 1 tháng/ngày/giờ, có bao nhiều người thăm trang Web, từ thành phố nào, sử dụng thiết bị nào (Máy tính, Tablet, Smartphone..), và nhiều tham số khác.
+
+
 [Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
 [Tiêu chuẩn ảnh Banner]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
 [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
