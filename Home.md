@@ -4,6 +4,14 @@ The Hop ca Que-Huong website project comprehends 3 applications (2 front-end app
  * The "Admin" application is also a SPA, it helps to manage website content and configuration.
  * The "Backend" application service provides Restful APIs to access and manipulate the [database]
 
+# Status
+
+* A quick glance to the website: http://hopcaquehuong.org/v3.1  
+  The most [critical backend API](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API---Blog) is not yet implemented, and I did not deploy the fake backend so the blog engine won't work 
+
+* A quick glance to the Admin app: http://hopcaquehuong.org/v3.1/admin  
+  This application is fully functional. If you are not administrator, you can still connect to the interface and you will be in read-only mode.
+
 # Framework and library
   
 I chose to implement as much complexity as possible on the Front-end (Website & Admin) so that the "Backend" stays as stupid and minimal as possible. Normally, the 2 front-end applications should use the same stack framework / library. However I want to to experience different technique to develop SPA, so the "Website" and "Admin" are based on 2 different frameworks. 
