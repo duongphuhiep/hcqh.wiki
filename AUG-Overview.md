@@ -32,12 +32,12 @@ Typiquement, giao diện Admin sẽ có những thành phần như sau
   
  ![Card](https://cloud.githubusercontent.com/assets/1638594/10444267/dc7f4cae-7164-11e5-8e2a-ad77b07f2dc8.png)
  
- Thông thường trên 1 thẻ (CF hoặc CR), ta có thể làm 3 opération sau
-  * Xóa - Xóa fichier hoặc répeertoire mà thẻ này đại diện
-  * Đổi tên - Đổi tên fichier hoặc répeertoire mà thẻ này đại diện
-  * Thăm - thăm bài viết trên trang Web, hoặc tải fichier về máy 
+Thông thường trên 1 thẻ (CF hoặc CR), ta có thể làm 3 opérations sau
+ * Xóa - Xóa fichier hoặc répertoire mà thẻ này đại diện
+ * Đổi tên - Đổi tên fichier hoặc répertoire mà thẻ này đại diện
+ * Thăm - thăm bài viết trên trang Web, hoặc tải fichier về máy 
  
- **Yêu cầu:** Chú cần thuộc hết tên gọi các éléments ở trên và có thể chỉ được chúng trên giao diện quản trị
+**Yêu cầu:** Chú cần thuộc hết tên gọi các éléments ở trên và có thể chỉ được chúng trên giao diện quản trị
  
 # Banner
 
