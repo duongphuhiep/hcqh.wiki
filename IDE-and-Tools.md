@@ -14,4 +14,4 @@ This list is only a suggestion. Use whatever you want..
 
 //TODO Nga
 
-See also: [Image Web Optimization Tools (FR)](https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn)#c%C3%B4ng-c%E1%BB%A5-t%E1%BB%91i-%C6%B0u-%E1%BA%A3nh)
+See also: [Image Web Optimization Tools (FR)](https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn)#outils-doptimisation-dimages)
