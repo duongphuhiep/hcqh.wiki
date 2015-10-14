@@ -155,13 +155,13 @@ như Microsoft Word. Chỉ với 1 hộp soạn thảo cơ bản không định 
 họ có thể viết bài bất cứ lúc nào
 ```
 
-* Mỗi bản dịch có 1 **En-tête** bao bọc bởi `<!--` và `-->`, trong **En-tête** này bắt buộc phải có:
+* Mỗi bản dịch có 1 **En-tête** bao bọc bởi `<!--` và `-->`
+* Phần còn lại sẽ là nội dung của bản dịch [viết bằng Markdown][Markdown]
+* Trong **En-tête** bắt buộc phải có:
     * Tiêu đề bài viết (`title`)
     * Tác giả (`author`)
-     
-    Đây là 2 thông tin sẽ được hiển thị trên trang web. 
 
-* Phần còn lại sẽ là nội dung của bản dịch. **Xem thêm:** [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]
+    Đây là 2 thông tin sẽ được hiển thị trên trang web. 
 
 ## Tình trạng bản dịch  
 
@@ -253,7 +253,7 @@ Trong 1 số dịp lễ tết hoặc đặc biệt ta có thể thay đổi giao
 # Theo dõi hoạt động trang Web
 TODO
 
-Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động. Chú sẽ biết được một trong 1 tháng/ngày/giờ, có bao nhiều người thăm trang Web, từ thành phố nào, sử dụng thiết bị nào (Máy tính, Tablet, Smartphone..), và nhiều tham số khác.
+Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động. Chú sẽ biết được trong 1 tháng/ngày/giờ, có bao nhiều người thăm trang Web, từ thành phố nào, sử dụng thiết bị nào (Máy tính, Tablet, Smartphone..), và nhiều tham số khác.
 
 
 [Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
