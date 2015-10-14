@@ -7,7 +7,8 @@ Tài liệu này hướng dẫn cách sử dụng [giao diện Admin](hopcaquehu
 
 # Đăng Nhập
 
-* Bất kỳ người nào có hòm thư gmail đều có thể đăng nhập vào ứng dụng **Admin en Lecture seule**. Chỉ có 1 số người dùng nhất định (như Chú) mới đăng nhập được vào ứng dụng **Admin Complete**.
+* Tất cả mọi người đều có thể sử dụng login/mot de passe comptes gmail để đăng nhập vào giao diện Admin.
+* Nhưng người bình thường sẽ chỉ vào được ứng dụng **Admin en Lecture seule**. Chỉ có 1 số người dùng nhất định (như Chú) mới đăng nhập được vào ứng dụng **Admin Complete**.
 * Giao diện **Admin en Lecture seule** hoàn toàn giống với giao diện **Admin Complete**. Nhưng En lecture seule, mỗi khi người dùng thực thi những lệnh Xóa, Sửa, Tạo bài viết.. Serveur sẽ rejecter với lỗi 401 - Operation non authorisé. Chỉ có Administrator thực sự (như Chú) mới có quyền thực thi những lệnh này.
 
 # Giao diện Admin - Terminology
