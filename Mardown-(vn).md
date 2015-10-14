@@ -110,6 +110,6 @@ Kết thúc dòng với 2 dấu cách _ _
 Thì nội dung sau sẽ được xuống dòng
  
 Nếu không thì nội dung sau 
-vẫn sẽ cùng dòng với nội dung trước 
+sẽ luôn cùng dòng với nội dung trước 
 ```
 
