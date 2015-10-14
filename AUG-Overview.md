@@ -1,4 +1,4 @@
-Tài liệu này hướng dẫn cách sử dụng giao diện Admin (quản trị)
+Tài liệu này hướng dẫn cách sử dụng [giao diện Admin](hopcaquehuong.org/v3.1/admin) 
 
 # Khuyến cáo
 
