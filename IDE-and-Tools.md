@@ -1,3 +1,5 @@
+This list is only a suggestion. Use whatever you want..
+
 # IDE
 
 * [SublimeText](http://www.sublimetext.com/3)
