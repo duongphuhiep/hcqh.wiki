@@ -14,7 +14,7 @@ After `git clone`. Run the following commands:
 
 You can play with the website now!
 
-However, Developers are recommended to read all the documentation so that they can conformtably dev the app. Here we go!
+**Developers are recommended to read through all documentation** so that they could dev with ease. Here we go!
 
 # 1) Requirement
 
