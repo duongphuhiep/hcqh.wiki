@@ -25,7 +25,7 @@ Nếu vẫn tiếp tục nén, chất lượng hình ảnh sẽ bị dégradé:
 
 Với những ảnh kích thước bé như ví dụ này thì tolérable, nhưng những ảnh kích cỡ lớn (như Banner) hoặc cỡ vừa như Ảnh thành viên thì không nên nén quá nhiều.
 
-# Outils d'optimisation d'images pour le Web
+# Outils d'optimisation d'images
 
 * Sous Windows
   * http://luci.criosweb.ro/riot/
