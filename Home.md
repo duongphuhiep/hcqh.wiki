@@ -33,6 +33,7 @@ I chose to implement as much complexity as possible on the Front-end (Website & 
  * [commonmarkjs](https://github.com/jgm/commonmark.js) to render Markdown data
  * [sinonjs](http://sinonjs.org/docs/#server) to fake ajax request (in order to simulate the backend API)
  * [lodash.debounce](https://lodash.com/docs#debounce)
+ * [momentjs](http://momentjs.com/) - format date
 
 The website should be small and fast, [riotjs] is very slim but [bootstrap] and [jquery] are both heavy. However I'm not interested in design art-work, a traditional [bootstrap] website is enough. CDN will help to load heavy weight script/css.
 
