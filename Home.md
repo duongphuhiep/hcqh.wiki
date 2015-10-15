@@ -25,8 +25,9 @@ I chose to implement as much complexity as possible on the Front-end (Website & 
 ## Website application's library stack
  
  * Base on [jquery] / [bootstrap], try to keep the default bootstrap style as much as possible so that we switch between many available bootstrap themes
- * Try to use [CDN](http://htmlcheats.com/cdn-2/6-reasons-use-cdn/) whenever possible, but to be consider latter 
-    * It is debatable, I might choose some reliable CDN for the big scripts and switch other to local. It is easy to migrate anyway 
+ * Try to use [CDN](http://htmlcheats.com/cdn-2/6-reasons-use-cdn/) whenever possible, but to be consider later 
+    * It is debatable, I might choose some reliable CDN for the big scripts and switch other to local. It is easy to migrate anyway.
+    * For the moment, I use CDN to load the most heavy script and css: `bootstrap`, `jquery`, `commonmarkjs`, `momentjs`.
  * Use [browserify](http://browserify.org/) for modularization and bundling
  * [riotjs] for templating (ref. [`app/*.tag`](app)) + [RiotControl](https://github.com/jimsparkman/RiotControl) for global events handling.
  * [i18next](http://i18next.com/) for internationalization
