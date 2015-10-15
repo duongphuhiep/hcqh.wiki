@@ -252,9 +252,14 @@ Trong 1 số dịp lễ tết hoặc đặc biệt ta có thể thay đổi giao
 * Mở trang Web hợp ca, hoặc nếu đã mở rồi thì Refresh lại trang Web (bấm Ctrl+F5) sẽ nhìn thấy giao diện mới.
 
 # Theo dõi hoạt động trang Web
-TODO
 
 Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động. Chú sẽ biết được trong 1 tháng/ngày/giờ, có bao nhiều người thăm trang Web, từ thành phố nào, sử dụng thiết bị nào (Máy tính, Tablet, Smartphone..), và nhiều tham số khác.
+
+1. Chú đăng nhập vào [analytics.google.com](https://analytics.google.com). Ngay sau khi đăng nhập Chú sẽ thấy rất nhiều thông tin về trang Web.
+
+2. Hiệp đã chia sẻ cho Chú 1 trang dashboard chứa những thông tin quan trọng nhất về hoạt động trang web. Để xem được nó, bấm vào khu khoanh màu đó trong hình. Chú có thể chọn xem các periode khác nhau ở khu khoanh vòng xanh trong hình.
+
+![Google Analytics](https://cloud.githubusercontent.com/assets/1638594/10524065/dae11e02-737d-11e5-993b-f1e801432d8a.png)
 
 
 [Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
