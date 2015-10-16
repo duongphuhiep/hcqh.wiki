@@ -120,6 +120,8 @@ it will rename `_gen/admin/index.build.html` to `_prod/admin/index.html`
 * `gulp prod:admin` will call `gulp gen:admin` then move the `_gen/admin/index.build.js` to  `_prod/admin/index.build.js` at the same time replace the rootFolder to adapt to the configuration of the actual GoDadday
 * `gulp prod:admin:local` is similar to `gulp prod:admin` but it adap the rootFolder to the configuration of the actual local website
 
+**Bug** if you have to generate the prod package with `gulp prod:admin`, you will have to run `gulp prod:admin` 2 times. Or manually run `gulp gen:admin` before `gulp prod:admin`. [See Bug here](https://github.com/PolymerLabs/polybuild/issues/10)
+
 **Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be on production
 
 ## [LAMP]/[UWAMP] - Solve Apache `localhost` cannot connect to GoogleApis
