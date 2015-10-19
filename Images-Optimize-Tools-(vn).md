@@ -6,7 +6,7 @@ Thuật ngữ khác: Image omptimizing (Optimisation d'image), Image compression
 
 Ví dụ:
 
-2 ảnh này đều có cùng kích thước: Taille d'images = 100 x 100
+2 ảnh này đều có cùng kích thước: Taille d'images = 100px x 100px
 
 Đây là ảnh trước khi nén (la taille du fichier est 16.2 KB)
 
@@ -16,7 +16,7 @@ Ví dụ:
 
 ![recruit](https://cloud.githubusercontent.com/assets/1638594/10456327/1448872a-71c1-11e5-9dda-8f06d953c646.png)
 
-* 2 ảnh trên nhìn không khác gì nhau, nhưng ảnh dưới nhẹ bằng 1/3 ảnh trên. 
+* 2 ảnh trên nhìn không khác gì nhau, nhưng ảnh dưới "nhẹ" bằng 1/3 ảnh trên. 
 * Ta sẽ sử dụng ảnh dưới cho trang Web, như vậy sẽ đẩy nhanh được tốc độ của trang Web.
 
 Nếu vẫn tiếp tục nén, chất lượng hình ảnh sẽ bị dégradé: 
@@ -27,10 +27,10 @@ Với những ảnh kích thước bé như ví dụ này thì tolérable, nhưn
 
 # Outils d'optimisation d'images
 
-* Sous Windows
-  * http://luci.criosweb.ro/riot/
-  * http://www.imageoptimizer.net/Pages/Home.aspx
-
 * En ligne
   * https://tinypng.com/
+  * http://www.imageoptimizer.net/Pages/Home.aspx
+
+* Sous Windows
+  * http://luci.criosweb.ro/riot/
   * http://www.imageoptimizer.net/Pages/Home.aspx
