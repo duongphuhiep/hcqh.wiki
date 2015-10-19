@@ -33,4 +33,3 @@ Với những ảnh kích thước bé như ví dụ này thì tolérable, nhưn
 
 * Sous Windows
   * http://luci.criosweb.ro/riot/
-  * http://www.imageoptimizer.net/Pages/Home.aspx
