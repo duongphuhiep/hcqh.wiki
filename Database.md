@@ -46,3 +46,28 @@ The `vi.md` might not contain a vietnamese content, but a japanese content. In t
 
 ## `status` meta-data
 The post is sometimes not completed and writer doesn't want it to be visible on the website. In this case, the writer will add the meta-data `status` with value `draft`, `hidden`, `need to be reviewed`.. or anything except `completed`. So a post should only be visible if its `status` is `completed` or is not set.
+
+## Warning
+
+Header parser must to be robust enough to parse weird header (writen by Chú)
+
+Example
+```
+<!--[space][space][space]
+title    :      Tập học viết Markdown
+[space][space]
+author       :    Hiep
+lang  :    jp[space][space]
+
+foo  :   barrrr[space][space]
+-->[space][space][space]
+```
+
+The header Parser must return a healthy dictionary, triming all the space before and after the key and value,
+handle the line break...
+```
+"title" => "Tập học viết Markdown"
+"author" => "Hiep"
+"lang" => "jp"
+"foo" => "barrrr"
+```
