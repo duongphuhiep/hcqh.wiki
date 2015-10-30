@@ -36,7 +36,9 @@ returns the extraction of the first 10 blog posts in the chronological order (fr
       "publish": "2015-08-18", 
       "name": "Lorem ipsum dolor sit ",
       "title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
-      "author": "Tich Ky"
+      "author": "Tich Ky",
+      "status": "complete",
+      "other": "other meta-data which is not in the description",
       "lang":"vi",   /* fallback to "vi" because "fr.md" not found */
       ...            /* other metadata found in the header of "vi.md" */
       "excerpt": "Lorem ipsum dolor sit amet, consectetuer"
