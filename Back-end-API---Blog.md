@@ -13,7 +13,7 @@ On both frontend and backend, if the language request is not found, it must to f
 A request to 
   `backend/blog.php?page=1&lang=fr`
 
-returns the extraction of the first 10 blog posts in the chronological order
+returns the extraction of the first 10 blog posts in the chronological order (from the newer to older posts)
 
 ```
 {
