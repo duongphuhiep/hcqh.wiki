@@ -62,10 +62,10 @@ The service will
 * For each `*.md` (either `fr.md` or `vi.md`) file 
   * Parse the [header][meta-data]: 
     * check the [`status` meta-data]
-      * If it is not present in the header, so the post is valid. 
+      * If it is not present in the header, so the post is **valid**. 
       * If it is present but the value is NOT `completed` so this post is **invalid**.    
     * compute the actual language of the post. If the [`lang` meta-data] is not present, so the actual language is the file name (without the `md` extension)
-    * parse other `key: value` [meta-data] all of meta-data should present in the result
+    * parse other `key: value` [meta-data] **all meta-data must present** in the result
   * Compute the "excerpt" text by reading the first 200 characters and stripping the markdown format (convert markdown format to text plain) 
 * construct and return the json
 
