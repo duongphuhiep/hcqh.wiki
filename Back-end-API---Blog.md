@@ -57,7 +57,7 @@ A request to
 
 The service will
 * `ls /content/blog` (cf. [Database]) all the folders whose name is a [**valid** `postId`][postId], and ignore other **invalid** folders.
-* Parse the `fr.md` in the first 10 folders or fallback to `vi.md` (if the `fr.md` is not found in the post folder)
+* Parse the `fr.md` in the first 10 folders* or fallback to `vi.md` (if the `fr.md` is not found in the post folder)
   * post folders which do not contains `vi.md` are considered **invalid**
 * For each `*.md` (either `fr.md` or `vi.md`) file 
   * Parse the [header][meta-data]: 
@@ -69,7 +69,7 @@ The service will
   * Compute the "excerpt" text by reading the first 200 characters and stripping the markdown format (convert markdown format to text plain) 
 * construct and return the json
 
-Note: This pseudo-algorithm only help to understand the requirement. The service must to "find out" and return 10 **valid** posts.
+Note: * This pseudo-algorithm only help to understand the requirement. In the first 10 folder, we might have only 1 **valid** post. The service must to "find out" and return 10 **valid** posts. 
 
 ## Recent post (No need for now)
 
