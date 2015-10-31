@@ -1,18 +1,18 @@
 # Thế nào là tối ưu (hay nén) Ảnh?
 
-Tối ưu ảnh là làm kích cỡ fichier ảnh bé lại, trong khi không làm thay đổi chất lượng và kích thước hình ảnh. 
+Tối ưu ảnh là làm kích cỡ (taille) fichier ảnh bé lại, trong khi không làm thay đổi chất lượng và kích thước (dimension) hình ảnh. 
 
 Thuật ngữ khác: Image omptimizing (Optimisation d'image), Image compression
 
 Ví dụ:
 
-2 ảnh này đều có cùng kích thước: Taille d'images = 100px x 100px
+2 ảnh này đều có cùng kích thước: Dimension = 100px x 100px
 
-Đây là ảnh trước khi nén (la taille du fichier est 16.2 KB)
+Đây là ảnh trước khi nén (la taille est 16.2 KB)
 
 ![recruit](https://cloud.githubusercontent.com/assets/1638594/10456475/d4a03f22-71c1-11e5-8d45-fc384c1699c6.png)
 
-Đây là ảnh sau khi nén (la taille du fichier est 4.8 KB)
+Đây là ảnh sau khi nén (la taille est 4.8 KB)
 
 ![recruit](https://cloud.githubusercontent.com/assets/1638594/10456327/1448872a-71c1-11e5-9dda-8f06d953c646.png)
 
