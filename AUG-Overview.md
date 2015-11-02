@@ -172,14 +172,14 @@ họ có thể viết bài bất cứ lúc nào
 <!--
 title: Tập học viết Markdown
 author: Hiệp
-status: complete
+status: completed
 -->
 ```
 
-- `status` của bản dịch có thể là bất cứ gì: `complete`, `draft`, `hidden`, thậm chí là `cần Chú xem lại`, `chờ sửa lỗi chính tả` v.v..
-- Trang web sẽ chỉ hiển thị những bản dịch có `status: complete` hoặc không có `status` trong **En-tête**
-- Tuy nhiên visitor vẫn có thể xem được các bản dịch non-complete nếu biết link tới bản dịch đó. Trong trường hợp này, trang Web sẽ hiển thị 1 warning
-- Như vậy cách ẩn đi 1 bản dịch mà không cần phải xóa nó đi là thay đổi `status` của nó thành cái gì đó khác với `complete` (`status: hidden` chẳng hạn). Một cách khác nữa là đổi tên bản dịch thêm '_' vào thành `_fr.md` cũng đem lại hiệu quả tương tự.
+- `status` của bản dịch có thể là bất cứ gì: `completed`, `draft`, `hidden`, thậm chí là `cần Chú xem lại`, `chờ sửa lỗi chính tả` v.v..
+- Trang web sẽ chỉ hiển thị những bản dịch có `status: completed` hoặc không có `status` trong **En-tête**
+- Tuy nhiên visitor vẫn có thể xem được các bản dịch non-completed nếu biết link tới bản dịch đó. Trong trường hợp này, trang Web sẽ hiển thị 1 warning
+- Như vậy cách ẩn đi 1 bản dịch mà không cần phải xóa nó đi là thay đổi `status` của nó thành cái gì đó khác với `completed` (`status: hidden` chẳng hạn). Một cách khác nữa là đổi tên bản dịch thêm '_' vào thành `_fr.md` cũng đem lại hiệu quả tương tự.
  
 ## Tên bài viết khác Tựa đề bài viết
 
@@ -197,7 +197,7 @@ Nhớ là **Tên bài viết** khác với **Tựa đề bài viết**:
 - Nhập nội dung Tiếng Việt cho bài viết (dùng syntax [Markdown]).
 - Lưu lại bài viết Bấm `Save` trong khu vực **COF**
 - Có thể visiter ngay bài viết vừa tạo bằng nút visite trong **CR**
-- Để bài viết được hiển thị trên trang Web, nhớ chỉnh lại trạng thái bài viết thành `status: complete` trên **En-tête** rôi bấm `Save`
+- Để bài viết được hiển thị trên trang Web, nhớ chỉnh lại trạng thái bài viết thành `status: completed` trên **En-tête** rôi bấm `Save`
 
 ## Thay đổi publication date hoặc [Tên bài viết]
 
