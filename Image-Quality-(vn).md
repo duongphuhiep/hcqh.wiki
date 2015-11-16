@@ -3,7 +3,7 @@
 - Ưu tiên ảnh gốc ít bị chỉnh sửa nhất có thể: Hạn chế đưa lên những hình ảnh bị chỉnh sửa nặng nề, bị thay đổi méo mó mặt mũi, thêm bớt chi tiết.
 - Chỉ được phép thu nhỏ ảnh trước khi đưa lên trang Web, không chấp nhận những ảnh được phóng to rồi đưa lên trang Web.
 - Ảnh đưa lên phải được thay đổi kích cỡ (Resampling) bằng chính xác kích thước sẽ hiển thị trên trang Web. Xem thêm [Hướng dẫn thay đổi kích cỡ (redimensionner) và cắt hình (recadre)](https://github.com/duongphuhiep/hcqh/wiki/Image-manipulation )
-- Ảnh không được mờ nhòe hay răng cưa, đặc biệt là ảnh trên banner và ảnh **thành viên**, (tolérable với ảnh trong các bài viết)
+- Ảnh không được mờ nhòe hay răng cưa, đặc biệt là ảnh trên **banner** và ảnh **thành viên** (tolérable với ảnh trong các bài viết)
 - [Optionel] sử dụng [Công cụ tối ưu hóa ảnh] để nén ảnh, nếu Chú có thể làm được.
 
 # Tiêu chuẩn Ảnh thành viên
