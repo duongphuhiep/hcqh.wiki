@@ -13,6 +13,7 @@
 - Ta không cần phải đưa tất cả hình ảnh mọi người trên mục thành viên, chỉ cần 1 vài thành viên chính ở từng giai đoạn sinh hoạt hợp ca.
  * Một số cựu thành viên như Trung Mỹ, Phượng.. nếu họ muốn ta vẫn sẽ trân trọng để ảnh của họ ở đây, dù không đi tập nữa nhưng mãi mãi vẫn là thành viên Hợp Ca.
 - **Đưa ảnh ai lên mục thành viên phải được sự cho phép của người đó.**
+ * Ta có thể sử dụng trước những ảnh đẹp mà họ "chưng" công cộng lên trang cá nhân (facebook) của họ, dùng ảnh đó trong mục thành viên rồi mới xin phép họ sau. Probablement họ sẽ đồng ý vì ta chỉ dùng lại những hình ảnh mà họ đã tự quần chúng trên trang cá nhân của họ.
 - **Ưu tiên hình ảnh người đó đã chọn lựa** để được xuất hiện trên mục thành viên: Tức là nếu người đó đã chọn 1 ảnh gửi cho ta thì ta không nên dùng ảnh khác (kể cả ta nghĩ ảnh đó đẹp hơn).
 - Trừ khi họ gửi cho ta ảnh không phù hợp như hở hang, thiếu nghiêm túc.. thì ta chỉ đơn giản không để ảnh nào của họ cho tới khi họ chọn ảnh khác phù hợp hơn.
 - Đáp ứng [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]
