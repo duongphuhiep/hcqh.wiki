@@ -29,3 +29,4 @@
 # Hình ảnh
 * [Yêu cầu chất lượng ảnh](https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn))
 * [Công cụ tối ưu ảnh cho Web](https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn))
+* [Encadrage et redimensionage d'images](https://github.com/duongphuhiep/hcqh/wiki/Image-manipulation)
