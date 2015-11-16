@@ -1,6 +1,6 @@
-Redimensionner et Recadrage d'image avec [Inscape](https://inkscape.org/fr/)
+Redimensionner et Recadrage d'image avec [Inkscape](https://inkscape.org/fr/)
 
-Dans ce tutorial, on va créer une image Banner 1920 x 600 à partir d'une grande image de haut qualité:
+Dans ce tutorial, on va créer une image Banner 1920 x 600 à partir d'une grande image de haut qualité.
 
 # 1) Ouvrir une image
 
