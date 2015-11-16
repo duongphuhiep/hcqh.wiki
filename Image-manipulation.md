@@ -34,7 +34,7 @@ Selectionner un couleur (par example rouge) avec transparent, alors on peut voir
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11187949/df6ddd92-8c88-11e5-8706-4e26aa197a67.png)
 
-## 4.2) déplacer le rectangle sur la zone d'image désirer
+## 4.2) déplacer le rectangle sur la zone d'image souhaité
 
 Le rectangle doit bien aligner avec l'image:
 * Comparer la position X, Y de l'image et la postion X, Y de du rectangle
