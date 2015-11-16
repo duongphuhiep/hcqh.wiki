@@ -10,7 +10,10 @@
 
 - Kích cỡ: 200 x 300 
   * Thực ra tất cả ảnh thành viên chỉ cần phải có cùng kích cỡ. Chiều ngang không được quá 400px, chiều dọc không được quá 300px.
-- Ảnh không được mờ nhòe, hay bị "răng cưa", phải rõ mặt
+- Ta không cần phải đưa tất cả hình ảnh mọi người trên mục thành viên, chỉ cần 1 vài thành viên chính ở từng giai đoạn sinh hoạt hợp ca.
+- **Đưa ảnh ai lên mục thành viên phải được sự cho phép của người đó.**
+- **Ưu tiên hình ảnh người đó đã chọn lựa** để được xuất hiện trên mục thành viên: Tức là nếu người đó đã chọn 1 ảnh gửi cho ta thì ta không nên dùng ảnh khác (kể cả ta nghĩ ảnh đó đẹp hơn).
+- Trừ khi họ gửi cho ta ảnh không phù hợp như hở hang, thiếu nghiêm túc.. thì ta chỉ đơn giản không để ảnh nào của họ cho tới khi họ chọn ảnh khác phù hợp hơn.
 - Đáp ứng [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]
 
 # Tiêu chuẩn ảnh Banner
@@ -24,4 +27,3 @@
 [Tiêu chuẩn ảnh Banner]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
 [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-h%C3%ACnh-%E1%BA%A3nh-khi-%C4%91%C6%B0a-l%C3%AAn-tr%C3%AAn-trang-web
 [Công cụ tối ưu hóa ảnh]: https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn)#th%E1%BA%BF-n%C3%A0o-l%C3%A0-t%E1%BB%91i-%C6%B0u-hay-n%C3%A9n-%E1%BA%A2nh
-
