@@ -24,7 +24,7 @@
   * Thực ra tất cả ảnh banner chỉ cần phải cùng Kích cỡ, còn muốn kích cỡ nào cũng được, miễn đừng bé quá.
 - Ảnh không được mờ nhòe, hay bị "răng cưa"
 - Đáp ứng [Tiêu chuẩn hình ảnh khi đưa lên trên trang Web]
-- Gợi ý: Ảnh Banner không nhất thiết phải là hình ảnh Hợp Ca, có thể là hình ảnh đẹp về đàn Piano, Partition, biển đảo kèm theo những đoạn Text có ý nghĩa. Sắp tới Hợp Ca biểu diễn ở nhà thờ Madeleine, ta có thể đưa hình ảnh đẹp của nhà thờ Madelein lên banner kèm theo đoạn text quảng cáo cho sự kiện này và link tới bài viết liên quan.
+- Gợi ý: Ảnh Banner không nhất thiết phải là hình ảnh Hợp Ca, có thể là hình ảnh đẹp về đàn Piano, hình Partition, hình biển đảo kèm theo những đoạn Text có ý nghĩa. Sắp tới Hợp Ca biểu diễn ở nhà thờ Madeleine, ta có thể đưa hình ảnh đẹp của nhà thờ Madelein lên banner kèm theo đoạn text quảng cáo cho sự kiện này và link tới bài viết liên quan.
 
 [Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
 [Tiêu chuẩn ảnh Banner]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality---vn#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
