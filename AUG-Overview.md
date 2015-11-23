@@ -125,7 +125,7 @@ image: quynh-nga.jpg
  * Trong **Tiroir** Phần lớn các **CR** là đại diện cho các bài viết, ngoại trừ 1 số **CR** đặc biệt như `banner`, `members`...
  * Như vậy mỗi Bài viết là 1 répertoire.
    * Tên của répertoire (ví dụ `2015-05-30 Bai viet so 1`) chính là **Identifiant của Bài viết**  gồm 2 phần 
-     * Date de publication (Ngày đăng bài)
+     * [Date de publication] (Ngày đăng bài)
      * [Tên bài viết]
    * Như vậy Chú có thể dùng nút "Đổi tên" trên thẻ **CR** để thay đổi ngày đăng bài và [Tên bài viết]
  * Mỗi répertoire bài viết sẽ chứa những fichiers sau:
@@ -269,3 +269,4 @@ Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động.
 [Tên bài viết]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt-kh%C3%A1c-t%E1%BB%B1a-%C4%91%E1%BB%81-b%C3%A0i-vi%E1%BA%BFt
 [Identifiant của bài viết]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt
 [Markdown]: https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)
+[Date de publication]:https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt
