@@ -124,7 +124,7 @@ image: quynh-nga.jpg
   
  * Trong **Tiroir** Phần lớn các **CR** là đại diện cho các bài viết, ngoại trừ 1 số **CR** đặc biệt như `banner`, `members`...
  * Như vậy mỗi Bài viết là 1 répertoire.
-   * Tên của répertoire chính là **Identifiant của Bài viết** (ví dụ `2015-05-30 Bai viet so 1`) gồm 2 phần 
+   * Tên của répertoire (ví dụ `2015-05-30 Bai viet so 1`) chính là **Identifiant của Bài viết**  gồm 2 phần 
      * Date de publication (Ngày đăng bài)
      * [Tên bài viết]
    * Như vậy Chú có thể dùng nút "Đổi tên" trên thẻ **CR** để thay đổi ngày đăng bài và [Tên bài viết]
