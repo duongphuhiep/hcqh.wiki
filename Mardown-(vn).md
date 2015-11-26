@@ -8,21 +8,20 @@ Tất cả tài liệu ở đây đều được viết bằng Markdown. Chú ch
 ### Sub sub title
 ```
 
-# Chèn link tới 1 bài viết khác hoặc 1 trang khác
+# Xuống dòng (line break)
+```
+Kết thúc dòng với 2 dấu cách _ _  
+Thì nội dung sau sẽ được xuống dòng
  
-**Link tới bài viết khác** 
+Nếu không thì nội dung sau 
+sẽ luôn cùng dòng với nội dung trước 
 ```
-Các bạn có thể đọc bài viết khác [ở đây](#post/2015-02-26 Hat voi Choisy)
-```
-Trong ví dụ trên chữ `ở đây` sẽ biến thành link tới bài viết có [identifiant](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt) là `2015-02-26 Hat voi Choisy`  
 
-**Link tới 1 trang khác bên ngoài** 
+# Chữ nghiêng, chữ đậm
 ```
-Các bạn có thể nghe nhiều nhạc hay trên [trang này](https://www.youtube.com/)
+**Chữ đậm được bao bọc bởi 2 dấu sao**
+*Chữ nghiêng được bao bọc bởi 1 dấu sao*
 ```
-Trong ví dụ trên chữ `trang này` sẽ biến thành link mà khi visitor bấm vào sẽ được chuyển đến trang `youtube.com`
-
-
 # Chèn hình ảnh
 ```
 ![](abc.png)
@@ -38,6 +37,20 @@ Ta có thể chèn bất cứ hình ảnh nào ở bên ngoài trang Web vào b�
 ![](https://scontent-cdg2-1.xx.fbcdn.net/hphotos-xfa1/t31.0-8/10974410_584848218284692_7547637332320388673_o.jpg)
 ```
 **Xem thêm**: [Yêu cầu chất lượng hình ảnh](https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn))
+
+# Chèn link tới 1 bài viết khác hoặc 1 trang khác
+ 
+**Link tới bài viết khác** 
+```
+Các bạn có thể đọc bài viết khác [ở đây](#post/2015-02-26 Hat voi Choisy)
+```
+Trong ví dụ trên chữ `ở đây` sẽ biến thành link tới bài viết có [identifiant](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt) là `2015-02-26 Hat voi Choisy`  
+
+**Link tới 1 trang khác bên ngoài** 
+```
+Các bạn có thể nghe nhiều nhạc hay trên [trang này](https://www.youtube.com/)
+```
+Trong ví dụ trên chữ `trang này` sẽ biến thành link mà khi visitor bấm vào sẽ được chuyển đến trang `youtube.com`
 
 # Chèn video youtube
 
@@ -103,13 +116,3 @@ hoặc danh sách phức tạp hơn
   * Ténor
   * Basse 
 ```
-
-# Xuống dòng (line break)
-```
-Kết thúc dòng với 2 dấu cách _ _  
-Thì nội dung sau sẽ được xuống dòng
- 
-Nếu không thì nội dung sau 
-sẽ luôn cùng dòng với nội dung trước 
-```
-
