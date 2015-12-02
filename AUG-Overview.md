@@ -35,8 +35,7 @@ Typiquement, giao diện Admin sẽ có những thành phần như sau
    
 ## Thẻ CF và CR
   
-![image](https://cloud.githubusercontent.com/assets/1638594/11528032/8ed2fa94-98e4-11e5-9e6c-af0243e9a499.png)
-![Card](https://cloud.githubusercontent.com/assets/1638594/10444267/dc7f4cae-7164-11e5-8e2a-ad77b07f2dc8.png)
+![Card](https://cloud.githubusercontent.com/assets/1638594/11528032/8ed2fa94-98e4-11e5-9e6c-af0243e9a499.png)
  
 Thông thường trên 1 thẻ (CF hoặc CR), Chú có thể làm 3 opérations sau
  * Xóa - Xóa fichier hoặc répertoire mà thẻ này đại diện
