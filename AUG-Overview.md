@@ -53,6 +53,12 @@ hoặc không có nút bấm nào:
 
 ![Card without button](https://cloud.githubusercontent.com/assets/1638594/11535489/6be2edde-9914-11e5-866a-9969c415bed9.png)
  
+# Refresh lại trang Web
+
+Mỗi khi thay đổi nội dung trang Web (Thêm/Sửa/Xóa bài viết, ảnh thành viên), để thấy được sự thay đổi trên trang Web chính, phải refresh lại trang Web 
+* hoặc tắt trang Web đi rồi mở ra lại.
+* hoặc nhấn **Ctrl+F5** để refresh lại trang Web.
+
 # Quản lý Banner
 
 Banner là tập hợp các Trang ảnh được hiển thị lần lượt trên Trang chủ.
@@ -268,6 +274,15 @@ Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động.
 
 ![Google Analytics](https://cloud.githubusercontent.com/assets/1638594/10524065/dae11e02-737d-11e5-993b-f1e801432d8a.png)
 
+# Một số "bệnh" của ứng dụng Admin
+
+Sau đây là 1 số "bệnh" của giao diện admin và cách khắc phục
+ - Đôi khi nhấn vào CF nhưng không thấy nội dung của nó (COF) hiện ra phía dưới.  
+   Khắc phục: **Ctrl+F5**
+ - Sau khi đổi [tên Thư mục Bài viết (hay identifiant bài viết)](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt), không được viết bài ngay lập tức, vì sẽ không thể lưu lại được nội dung bài viết.  
+   Khắc phục: **Ctrl+F5** (hoặc chuyển qua bài viết khác, rồi quay trở lại). Xem thêm [Đổi tên và ngày tháng của bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt),
+
+
 
 [Tiêu chuẩn Ảnh thành viên]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A2nh-th%C3%A0nh-vi%C3%AAn
 [Tiêu chuẩn ảnh Banner]: https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn)#ti%C3%AAu-chu%E1%BA%A9n-%E1%BA%A3nh-banner
@@ -277,5 +292,3 @@ Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động.
 [Identifiant của bài viết]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt
 [Markdown]: https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)
 [Date de publication]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt
-
-https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt
