@@ -97,7 +97,6 @@ image: buoi_tap.jpg
 --
 image: partition_bien_thuy.png
 ```
-
 Ví dụ trên mô tả cấu hình của 6 **trang ảnh**, theo thứ tự từ trên xuống
 - Trang 1 sẽ hiển thị đầy đủ các thành phần, khi visitor bấm nút, họ sẽ được đưa tới `Bài viết 04`
 - Trang 2 chỉ hiển thị tựa đề lớn và nút bấm, khi visitor bấm nút, họ sẽ được đưa tới `Bài viết 03`
@@ -105,7 +104,7 @@ Ví dụ trên mô tả cấu hình của 6 **trang ảnh**, theo thứ tự t�
 - Trang 4 hiển thị tựa đề lớn và nút bấm, khi visitor bấm nút, họ sẽ được đưa tới trang youtube
 - Trang 5, và 6 chỉ hiển thị mỗi hình ảnh
 
-**Xem thêm:** [Tiêu chuẩn ảnh Banner]
+**Xem thêm:** [Tiêu chuẩn ảnh Banner], [Refresh lại trang Web]
 
 # Quản lý ảnh Thành viên
 
@@ -129,7 +128,7 @@ image: quynh-nga.jpg
 * Ví dụ trên liệt kê 4 ảnh thành viên trên trang Web
 * Chú cần bảo đảm tất cả những fichier ảnh liệt kê trong này đều tồn tại (nhìn thấy carte **CF** của ảnh trong **COR**)
 
-**Xem thêm** [Tiêu chuẩn Ảnh thành viên]
+**Xem thêm** [Tiêu chuẩn Ảnh thành viên], [Refresh lại trang Web]
  
 # Quản lý Bài viết
   
@@ -246,7 +245,7 @@ author: Hiệp
 ![](sinh-nhat.jpg)
 ```
 
-**Xem thêm**: format [Markdown]
+**Xem thêm**: format [Markdown], [Refresh lại trang Web]
 
 
 # Sửa các đoạn text trên trang chủ
@@ -292,3 +291,4 @@ Sau đây là 1 số "bệnh" của giao diện admin và cách khắc phục
 [Identifiant của bài viết]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt
 [Markdown]: https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)
 [Date de publication]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt
+[Refresh lại trang Web](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#refresh-l%E1%BA%A1i-trang-web)
