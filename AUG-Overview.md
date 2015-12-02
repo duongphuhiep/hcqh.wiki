@@ -291,4 +291,4 @@ Sau đây là 1 số "bệnh" của giao diện admin và cách khắc phục
 [Identifiant của bài viết]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt
 [Markdown]: https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)
 [Date de publication]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt
-[Refresh lại trang Web](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#refresh-l%E1%BA%A1i-trang-web)
+[Refresh lại trang Web]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#refresh-l%E1%BA%A1i-trang-web
