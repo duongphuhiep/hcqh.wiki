@@ -36,6 +36,7 @@ Typiquement, giao diện Admin sẽ có những thành phần như sau
 ## Thẻ CF và CR
   
 ![Card](https://cloud.githubusercontent.com/assets/1638594/11528032/8ed2fa94-98e4-11e5-9e6c-af0243e9a499.png)
+![Card Image](https://cloud.githubusercontent.com/assets/1638594/11535400/069e04f4-9914-11e5-9864-3a903d577845.png)
  
 Thông thường trên 1 thẻ (CF hoặc CR), Chú có thể làm 3 opérations sau
  * Xóa - Xóa fichier hoặc répertoire mà thẻ này đại diện
@@ -44,9 +45,13 @@ Thông thường trên 1 thẻ (CF hoặc CR), Chú có thể làm 3 opérations
 
 Những thẻ **CF** đại diện cho fichier image, ngoài hiển thị tên fichier, còn hiển thị thumbnail của ảnh
 
-Có 1 số Fichier hay Répertoire không cho phép bất kỳ opérations nào, hoặc không cho phép Xóa hay Đổi tên, trong trường hợp đó các Nút bấm sẽ không hiện ra. Vậy sẽ có lúc Chú nhìn thấy những thẻ chỉ có 1 nút bấm hoặc không có nút bấm nào.
+Có 1 số Fichier hay Répertoire không cho phép bất kỳ opérations nào, hoặc không cho phép Xóa hay Đổi tên, trong trường hợp đó các Nút bấm sẽ không hiện ra. Vậy sẽ có lúc Chú nhìn thấy những thẻ chỉ có 1 nút bấm: Ví dụ
+ 
+![Card one button](https://cloud.githubusercontent.com/assets/1638594/11535445/393a640c-9914-11e5-8927-f4c409b1ebf8.png)
 
-**Yêu cầu:** Chú cần thuộc hết tên gọi các éléments ở trên và có thể chỉ được chúng trên giao diện quản trị
+hoặc không có nút bấm nào:
+
+![Card without button](https://cloud.githubusercontent.com/assets/1638594/11535489/6be2edde-9914-11e5-866a-9969c415bed9.png)
  
 # Quản lý Banner
 
