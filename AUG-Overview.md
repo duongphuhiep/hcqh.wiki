@@ -13,6 +13,8 @@ Tài liệu này hướng dẫn cách sử dụng [giao diện Admin](hopcaquehu
 
 # Giao diện Admin - Terminology
 
+![Real admin UI](https://cloud.githubusercontent.com/assets/1638594/11527972/4503f1f2-98e4-11e5-9c60-fb89ffc4a7f1.png)
+
 Typiquement, giao diện Admin sẽ có những thành phần như sau
 
 ![admin overview](https://cloud.githubusercontent.com/assets/1638594/10443438/91d21a0a-715b-11e5-894e-0448ab07994b.png)
@@ -33,7 +35,8 @@ Typiquement, giao diện Admin sẽ có những thành phần như sau
    
 ## Thẻ CF và CR
   
- ![Card](https://cloud.githubusercontent.com/assets/1638594/10444267/dc7f4cae-7164-11e5-8e2a-ad77b07f2dc8.png)
+![image](https://cloud.githubusercontent.com/assets/1638594/11528032/8ed2fa94-98e4-11e5-9e6c-af0243e9a499.png)
+![Card](https://cloud.githubusercontent.com/assets/1638594/10444267/dc7f4cae-7164-11e5-8e2a-ad77b07f2dc8.png)
  
 Thông thường trên 1 thẻ (CF hoặc CR), Chú có thể làm 3 opérations sau
  * Xóa - Xóa fichier hoặc répertoire mà thẻ này đại diện
