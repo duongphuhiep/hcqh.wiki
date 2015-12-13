@@ -151,3 +151,5 @@ Chúng ta sẽ sửa lại status của nó thành "completed" để bài viết
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769880/efa5fbc6-a1f1-11e5-812e-6aa430fd23b1.png)
 
 Xem thêm: [Status của bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#t%C3%ACnh-tr%E1%BA%A1ng-b%E1%BA%A3n-d%E1%BB%8Bch)
+
+**Tips** Để tiết kiệm thời gian có thể làm Bước 6 trước Bước 5. Nhưng về nguyên tắc chỉ khi bài viết đã "hoàn hảo" thì ta mới đổi status của nó thành "completed" (Tức là chưng ra publique cho mọi người xem). Nếu làm bước 6 trước bước 5 tức là ta để bài viết ra publique trước khi sửa *Date de publication* về ngày đúng của nó.. Nhưng không sao vì hiện nay trang Web mới vẫn chưa có visitor.
