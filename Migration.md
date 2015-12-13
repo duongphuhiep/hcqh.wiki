@@ -39,7 +39,7 @@ Nội dung mặc định này sẽ được sửa lại theo bài viết gốc (
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769147/ade3210c-a1e0-11e5-960c-1fb76a5f52be.png)
 
-## Bước 4) Copy/coller nội dung bài viết trên trang cũ sang bài viết mới
+## Bước 4) Chuyển nội dung bài viết trên trang cũ sang bài viết mới
 
 ### 4.1) Lưu lại tất cả hình ảnh của bài viết cũ về máy
 
