@@ -223,6 +223,8 @@ Nhớ là **Tên bài viết** khác với **Tựa đề bài viết**:
  * phải bấm Ctrl+F5 để refresh lại trang Admin. 
  * hoặc đi tới một bài viết khác rồi quay trở lại.
 
+Xem thêm: [Tutoriel đổi Publication Date của bài viết](https://github.com/duongphuhiep/hcqh/wiki/Migration#b%C6%B0%E1%BB%9Bc-5-s%E1%BB%ADa-date-de-publication)
+
 (Hiệp sẽ sửa lại ứng dụng Admin để trong tương lai không cần phải làm vậy)
 ## Xóa hoặc ẩn bài viết
 
