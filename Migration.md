@@ -85,7 +85,7 @@ Lúc này bài viết chỉ chứa text, những vị trí đáng lẽ ra phải
 * thành những dòng rỗng (xuống dòng)
 * hoặc những chuỗi text vô nghĩa (trích từ những cái tên fichier vô nghĩa trước kia ra)
 
-Chúng ta cần chèn lại các ảnh `1.jpg`, `2.jpg` vào bài viết sử dụng [syntax markdown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)#ch%C3%A8n-h%C3%ACnh-%E1%BA%A3nh) như sau:
+Chúng ta cần chèn lại các ảnh `1.jpg`, `2.jpg`.. vào bài viết sử dụng [syntax markdown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)#ch%C3%A8n-h%C3%ACnh-%E1%BA%A3nh) như sau:
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769580/1a499920-a1eb-11e5-8030-d0eda025dc30.png)
 
