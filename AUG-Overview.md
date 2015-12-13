@@ -217,6 +217,11 @@ Nhớ là **Tên bài viết** khác với **Tựa đề bài viết**:
 - Nhớ là publication date phải đúng format: Năm-Tháng-Ngày. Năm có 4 chữ số, Tháng và Ngày có 2 chữ số.
 - [Tên bài viết] có thể là bất cứ gì nhưng không được dùng ký tự đặc biệt.
 
+**Rất QUAN TRỌNG** Nhớ kỹ: Sau mỗi lần đổi tên thư mục bài viết (tức [identifiant của bài viết]((https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt))): 
+ * phải bấm Ctrl+F5 để refresh lại trang Admin. 
+ * hoặc đi tới một bài viết khác rồi quay trở lại.
+
+(Hiệp sẽ sửa lại ứng dụng Admin để trong tương lai không cần phải làm vậy)
 ## Xóa hoặc ẩn bài viết
 
 - Dùng nút "Xóa" của **CR** đại diện cho Bài viết trong **Tiroir**
