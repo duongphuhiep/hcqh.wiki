@@ -73,7 +73,7 @@ Bài viết trên chứa 8 bức hình đã được lưu về máy Hiệp theo 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769417/fe97ecc6-a1e6-11e5-9f54-f0f5f0f43a43.png)
 
  * Đừng quên sửa lại `title` và `author` trong bài viết mới
- * Nên bấm "Save" thường xuyên
+ * Bấm "Save" (nhớ bấm thường xuyên mỗi khi có thay đổi)
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769462/e950d1f6-a1e7-11e5-96d0-7f5be8479662.png)
 
@@ -82,14 +82,14 @@ Bài viết trên chứa 8 bức hình đã được lưu về máy Hiệp theo 
 Nếu bài viết không chứa hình ảnh có thể bỏ qua bước này. 
 
 Lúc này bài viết chỉ chứa text, những vị trí đáng lẽ ra phải chứa hình ảnh thì bị thay thế
-* thành những dòng rỗng (xuống dòng)
-* hoặc những chuỗi text vô nghĩa (trích từ những cái tên fichier vô nghĩa trước kia ra)
+* hoặc thành những dòng rỗng (empty line)
+* hoặc thành những chuỗi text vô nghĩa (trích từ những cái tên fichier vô nghĩa trước kia ra)
 
 Chúng ta cần chèn lại các ảnh `1.jpg`, `2.jpg`.. vào bài viết sử dụng [syntax markdown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)#ch%C3%A8n-h%C3%ACnh-%E1%BA%A3nh) như sau:
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769580/1a499920-a1eb-11e5-8030-d0eda025dc30.png)
 
-Trong [syntax mardown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)) Mọi thứ đều nằm cùng một dòng, trừ khi dòng trước đó kết thúc bằng 2 dấu cách. Hoặc có 1 dòng trống (empty line) ngăn cách giữa 2 paragraphs
+**Tips:** Trong [syntax mardown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)) Mọi thứ đều nằm cùng một dòng, trừ khi dòng trước đó kết thúc bằng 2 dấu cách. Hoặc có 1 dòng trống (empty line) ngăn cách giữa 2 paragraphs
 
 Nhớ bấm "Save" thường xuyên
 
