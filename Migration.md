@@ -1,6 +1,6 @@
 # Hướng dẫn chuyển bài viết từ trang Web V2 sang trang Web V3
 
-Bắt buộc phải sử dụng [Firefox](https://www.mozilla.org/en-US/firefox/new/?product=firefox-3.6.8&os=osx%E2%8C%A9=en-US) hoặc [Google Chrome](https://www.google.com/chrome/browser/desktop/). Trang Web có chạy trên Internet Explorer, nhưng phần admin sẽ không chạy. 
+Bắt buộc phải sử dụng [Firefox](https://www.mozilla.org/en-US/firefox/new/?product=firefox-3.6.8&os=osx%E2%8C%A9=en-US) hoặc [Google Chrome](https://www.google.com/chrome/browser/desktop/). Trang Web mới có chạy trên Internet Explorer, nhưng phần Admin của trang Web mới sẽ không chạy trên Internet Explorer. 
 
 Ghi nhớ hoặc lưu vào Favorite của Chrome/Firefox một số đường link sau đây:
 
