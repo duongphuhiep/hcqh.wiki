@@ -1,20 +1,22 @@
 # Hướng dẫn chuyển bài viết từ trang Web V2 sang trang Web V3
 
-Bắt buộc phải sử dụng [Firefox](https://www.mozilla.org/en-US/firefox/new/?product=firefox-3.6.8&os=osx%E2%8C%A9=en-US) hoặc [Google Chrome](https://www.google.com/chrome/browser/desktop/) 
+Bắt buộc phải sử dụng [Firefox](https://www.mozilla.org/en-US/firefox/new/?product=firefox-3.6.8&os=osx%E2%8C%A9=en-US) hoặc [Google Chrome](https://www.google.com/chrome/browser/desktop/). Trang Web có chạy trên Internet Explorer, nhưng phần admin sẽ không chạy. 
 
-Ghi nhớ hoặc lưu vào Favorite
+Ghi nhớ hoặc lưu vào Favorite của Chrome/Firefox một số đường link sau đây:
 
- - Địa chỉ trang Web hiện tại (V2): [hopcaquehuong.org](http://hopcaquehuong.org/)
+ - Địa chỉ trang Web cũ (V2): [hopcaquehuong.org](http://hopcaquehuong.org/)
  - Địa chỉ trang Web mới (V3): [hopcaquehuong.org/v3.1](http://hopcaquehuong.org/v3.1/)
  - Địa chỉ Admin trang Web (V3): [hopcaquehuong.org/v3.1/admin](http://hopcaquehuong.org/v3.1/admin)
+ - Link tới tài liệu mà bạn đang đọc
 
 ## Bước 1) Mở bài viết cần import ở trang Web cũ ra 
 Xem sơ qua nội dung. Chỉ cần để ý đến
  - Tiêu đề
- - Ngày viết bài - published date. (ở Ví dụ dưới ngày viết là mùng 6 tháng 12, tức là `2012-12-06`)
+ - Ngày viết bài (trong Ví dụ dưới ngày viết là mùng 6 tháng 12 năm 2012, tức `2012-12-06`)
  - Tác giả (ở Ví dụ dưới tác giả là `Tích kỳ`)
  
 Ví dụ: 
+Tutorial này sẽ chuyển [bài viết sau dây](http://hopcaquehuong.org/2012/12/h%E1%BB%A3p-tac-v%E1%BB%9Bi-asso-van-canh-les-invalides-10nov2010/) sang trang Web mới
 ![Bai viet sample](https://cloud.githubusercontent.com/assets/1638594/11768978/2ed73efa-a1dd-11e5-830c-def761de319f.png)
 
 ## Bước 2) Vào [Admin trang Web V3](http://hopcaquehuong.org/v3.1/admin) 
@@ -42,15 +44,97 @@ Nội dung mặc định này sẽ được sửa lại theo bài viết gốc (
 
 ### 4.1) Lưu lại tất cả hình ảnh của bài viết cũ về máy
 
+Nếu bài viết không chứa hình ảnh có thể bỏ qua bước này.
+
+- Phải chuột, "Enregistre image sous.."
+- Đặt lại tên fichier image
+
+**Lời khuyên:** Khi lưu hình về máy, nên đặt lại tên fichier image thành những tên đơn giản như `1.jpg`, `2.jpg`..
+nếu có thể nghĩ ra những tên file ngắn gọn và có ý nghĩa liên quan tới nội dung tấm hình thì càng tốt. Không nên đặt những tên fichier dài và vô nghĩa, sẽ gây khó khăn trong những bước tiếp theo
+
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769218/72a3c72a-a1e2-11e5-832e-f863f5f0bfcf.png)
 
-*Lời khuyên* Khi lưu hình về máy, nên chủ động đặt tên fichier image thành những tên đơn giản như `1.jpg`, `2.jpg`..
-nếu có thể nghĩ ra những tên file ngắn gọn và có ý nghĩa (liên quan tới nội dung tấm hình thì càng tốt)..
+**Tips:** Nên tạo ra 1 thư mục rỗng trên máy rồi lưu ảnh vào đó và lần lượt từ trên xuống dưới từ trái sang phải theo thứ tự và đánh số `1.jpg`, `2.jpg`.. để bước tiếp theo đưa hình lên trang Web mới và chèn hình vào bài viết được dễ dàng hơn, không bị nhầm lẫn hình nọ hình kia.
 
+### 4.2) Upload tất cả hình ảnh lên trang Web mới
 
+Nếu bài viết không chứa hình ảnh có thể bỏ qua bước này. 
 
+Bài viết trên chứa 8 bức hình đã được lưu về máy Hiệp theo thứ tự từ trên xuống dưới, trái sang phải.
 
+Để đưa chúng lên trang Web mới:
+- Hoặc bấm "Choose Files" chọn cùng lúc 8 tấm hình
+- Hoặc kéo thả chúng vào dải màu trắng "No file chosen"
 
+![image](https://cloud.githubusercontent.com/assets/1638594/11769301/6fdba574-a1e4-11e5-902f-47e67ec154fd.png) 
 
+### 4.3) Copie coller nội dung text từ bài viết cũ sang bài viết mới
+
+![image](https://cloud.githubusercontent.com/assets/1638594/11769417/fe97ecc6-a1e6-11e5-9f54-f0f5f0f43a43.png)
+
+ * Đừng quên sửa lại `title` và `author` trong bài viết mới
+ * Nên bấm "Save" thường xuyên
+
+![image](https://cloud.githubusercontent.com/assets/1638594/11769462/e950d1f6-a1e7-11e5-96d0-7f5be8479662.png)
+
+### 4.4) Chèn hình ảnh vào bài viết mới
+
+Nếu bài viết không chứa hình ảnh có thể bỏ qua bước này. 
+
+Lúc này bài viết chỉ chứa text, những vị trí đáng lẽ ra phải chứa hình ảnh thì bị thay thế
+* thành những dòng rỗng (xuống dòng)
+* hoặc những chuỗi text vô nghĩa (trích từ những cái tên fichier vô nghĩa trước kia ra)
+
+Chúng ta cần chèn lại các ảnh `1.jpg`, `2.jpg` vào bài viết sử dụng [syntax markdown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)#ch%C3%A8n-h%C3%ACnh-%E1%BA%A3nh) như sau:
+
+![image](https://cloud.githubusercontent.com/assets/1638594/11769580/1a499920-a1eb-11e5-8030-d0eda025dc30.png)
+
+Trong [syntax mardown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)) Mọi thứ đều nằm cùng một dòng, trừ khi dòng trước đó kết thúc bằng 2 dấu cách. Hoặc có 1 dòng trống (empty line) ngăn cách giữa 2 paragraphs
+
+Nhớ bấm "Save" thường xuyên
+
+### 4.5) Chỉnh chữ đậm, chữ nghiêng 
+
+ * Trong bài viết cũ có một số chỗ in đậm, in nghiêng.
+ * Nếu thực sự những chỗ in đậm in nghiêng đó có nội dung nhấn mạnh thì ta sẽ áp lên bài viết mới dùng [syntax markdown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)#xu%E1%BB%91ng-d%C3%B2ng-line-break)
+
+```
+**Chữ đậm được bao bọc bởi 2 dấu sao**
+*Chữ nghiêng được bao bọc bởi 1 dấu sao*
+```
+
+Các bạn tùy ý dùng [syntax markdown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)) format lại bài viết cho hợp lý, không cần máy móc theo nguyên bản cũ...
+
+## Xem thử kết quả
+
+Bất cứ lúc nào bạn cũng có thể xem (preview) được Bài viết trên trang Web chính 
+ * Đừng quên "Save" trước đó
+ * Bấm nút "visit" sẽ mở ra một tab mới chính là bài viết của bạn
+
+![image](https://cloud.githubusercontent.com/assets/1638594/11769717/ec87defe-a1ed-11e5-990e-26c12727993f.png)
+
+Trong trường hợp bài viết đã được mở sẵn ra, có thể bấm Ctrl+F5 để refresh lại, trừ khi bạn đổi tên thư mục bài viết.
+
+Xem thêm: Thư mục bài viết hay [identifiant bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt)
+
+## Bước 5) Sửa date de publication
+
+Bài viết cũ được viết vào mùng 6 tháng 12 năm 2012, tức `2012-12-06`, nhưng khi tạo bài viết trên trang Web mới, nó sẽ để date de publication par défaut là ngày hôm nay.
+
+Chúng ta sẽ dùng nút "Rename" (để đổi lại) ngày này:
+
+![image](https://cloud.githubusercontent.com/assets/1638594/11769786/a769f4c2-a1ef-11e5-832d-12ee1f7facbd.png)
+
+![image](https://cloud.githubusercontent.com/assets/1638594/11769801/10cb0e2e-a1f0-11e5-9f2b-2cc2a0d6b5ef.png)
+
+Bạn muốn đổi lại tên bài viết nếu muốn:
+
+**Rất QUAN TRỌNG** Nhớ kỹ: Sau mỗi lần đổi tên thư mục bài viết: 
+ * phải bấm Ctrl+F5 để refresh lại trang Admin. 
+ * hoặc đi tới một bài viết khác rồi quay trở lại
+
+(Hiệp sẽ sửa lại ứng dụng Admin để trong tương lai không cần phải làm vậy)
+
+Xem thêm:
 
 
