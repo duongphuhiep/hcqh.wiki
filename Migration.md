@@ -119,7 +119,7 @@ Xem thêm: Thư mục bài viết hay [identifiant bài viết](https://github.c
 
 ## Bước 5) Sửa date de publication
 
-Bài viết cũ được viết vào mùng 6 tháng 12 năm 2012, tức `2012-12-06`, nhưng khi tạo bài viết trên trang Web mới, nó sẽ để date de publication par défaut là ngày hôm nay.
+Bài viết cũ được viết vào mùng 6 tháng 12 năm 2012, tức `2012-12-06`, nhưng khi tạo bài viết trên trang Web mới, nó sẽ lấy *date de publication par défaut* là ngày hôm nay.
 
 Chúng ta sẽ dùng nút "Rename" (để đổi lại) ngày này:
 
@@ -135,6 +135,15 @@ Bạn muốn đổi lại tên bài viết nếu muốn:
 
 (Hiệp sẽ sửa lại ứng dụng Admin để trong tương lai không cần phải làm vậy)
 
-Xem thêm:
+Xem thêm: 
+ * [Tên thư mục bài viết tức là identifiant bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt)
+ * [Cách đổi identifiant bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt)
 
+## Bước 6) Sửa status cuả bài viết
+
+Lúc này bài viết đã hình thành, nhưng ở dạng nháp nên bị ẩn đi, bạn là người duy nhất biết được link tới bài viết.
+
+Chúng ta sẽ sửa lại status của nó thành "completed" để bài viết visible trong danh sách bài viết của trang Web
+
+![image](https://cloud.githubusercontent.com/assets/1638594/11769880/efa5fbc6-a1f1-11e5-812e-6aa430fd23b1.png)
 
