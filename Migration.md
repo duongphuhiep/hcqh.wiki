@@ -27,7 +27,7 @@ Tutorial này sẽ chuyển [bài viết này](http://hopcaquehuong.org/2012/12/
  * Ở góc trên bên phải, bấm ![Create post](https://cloud.githubusercontent.com/assets/1638594/11768998/e3121098-a1dd-11e5-87fd-ca3b3a01b37d.png) 
  * Đặt tên cho bài viết: 
   * chọn 1 cái tên ngắn gọn hơi liên quan đến bài viết 
-  * không viết tiếng Việt có dấu và dùng các ký tự đặc biệt
+  * không viết tiếng Việt có dấu hoặc dùng các ký tự đặc biệt
 
 Xem thêm: [Tên bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt-kh%C3%A1c-t%E1%BB%B1a-%C4%91%E1%BB%81-b%C3%A0i-vi%E1%BA%BFt)
 
