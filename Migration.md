@@ -29,8 +29,7 @@ Tutorial này sẽ chuyển [bài viết này](http://hopcaquehuong.org/2012/12/
   * chọn 1 cái tên ngắn gọn hơi liên quan đến bài viết 
   * không viết tiếng Việt có dấu và dùng các ký tự đặc biệt
 
-Xem thêm: [Tên bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt-kh%C3%A1c-
-t%E1%BB%B1a-%C4%91%E1%BB%81-b%C3%A0i-vi%E1%BA%BFt)
+Xem thêm: [Tên bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt-kh%C3%A1c-t%E1%BB%B1a-%C4%91%E1%BB%81-b%C3%A0i-vi%E1%BA%BFt)
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769056/22f1c860-a1df-11e5-90d3-7ddd8b469930.png)
 
