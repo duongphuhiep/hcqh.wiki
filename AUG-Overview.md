@@ -131,6 +131,8 @@ image: quynh-nga.jpg
 **Xem thêm** [Tiêu chuẩn Ảnh thành viên], [Refresh lại trang Web]
  
 # Quản lý Bài viết
+
+Xem thêm: [Tutoriel chuyển bài viết từ trang Web Cũ sang trang Web mới](https://github.com/duongphuhiep/hcqh/wiki/Migration) bằng cách tạo bài viết mới
   
 ## Cấu trúc bài viết
   
