@@ -132,9 +132,9 @@ Sau khi đổi tên xong
  * Hoặc nhấn Ctrl+F5. 
  * Hoặc đi tới thư mục khác rồi quay trở lại.
 
-**Rất QUAN TRỌNG** Nhớ kỹ: Sau mỗi lần đổi tên thư mục bài viết: 
- * phải bấm Ctrl+F5 để refresh lại trang Admin. 
- * hoặc đi tới một bài viết khác rồi quay trở lại
+**Rất QUAN TRỌNG** Nhớ kỹ: Sau mỗi lần đổi tên thư mục bài viết cần phải: 
+ * đi tới một bài viết khác rồi quay trở lại
+ * hoặc phải bấm Ctrl+F5 để refresh lại trang Admin, rồi select lại bài viết trong tiroir 
 
 (Hiệp sẽ sửa lại ứng dụng Admin để trong tương lai không cần phải làm vậy)
 
