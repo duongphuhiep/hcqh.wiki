@@ -127,8 +127,6 @@ Chúng ta sẽ dùng nút "Rename" (để đổi lại) ngày này:
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769801/10cb0e2e-a1f0-11e5-9f2b-2cc2a0d6b5ef.png)
 
-Bạn muốn đổi lại tên bài viết nếu muốn:
-
 **Rất QUAN TRỌNG** Nhớ kỹ: Sau mỗi lần đổi tên thư mục bài viết: 
  * phải bấm Ctrl+F5 để refresh lại trang Admin. 
  * hoặc đi tới một bài viết khác rồi quay trở lại
@@ -147,3 +145,4 @@ Chúng ta sẽ sửa lại status của nó thành "completed" để bài viết
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769880/efa5fbc6-a1f1-11e5-812e-6aa430fd23b1.png)
 
+Xem thêm: [Status của bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#t%C3%ACnh-tr%E1%BA%A1ng-b%E1%BA%A3n-d%E1%BB%8Bch)
