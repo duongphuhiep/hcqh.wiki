@@ -125,7 +125,13 @@ Chúng ta sẽ dùng nút "Rename" (để đổi lại) ngày này:
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769786/a769f4c2-a1ef-11e5-832d-12ee1f7facbd.png)
 
+Chú ý: Date publication phải có độ dài đúng 10 caractères, respecter le format `AAAA-MM-JJ`
+
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769801/10cb0e2e-a1f0-11e5-9f2b-2cc2a0d6b5ef.png)
+
+Sau khi đổi tên xong
+ * Hoặc nhấn Ctrl+F5. 
+ * Hoặc đi tới thư mục khác rồi quay trở lại.
 
 **Rất QUAN TRỌNG** Nhớ kỹ: Sau mỗi lần đổi tên thư mục bài viết: 
  * phải bấm Ctrl+F5 để refresh lại trang Admin. 
