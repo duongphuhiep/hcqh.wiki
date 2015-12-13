@@ -16,7 +16,7 @@ Xem sơ qua nội dung. Chỉ cần để ý đến
  - Tác giả (ở Ví dụ dưới tác giả là `Tích kỳ`)
  
 Ví dụ: 
-Tutorial này sẽ chuyển [bài viết sau dây](http://hopcaquehuong.org/2012/12/h%E1%BB%A3p-tac-v%E1%BB%9Bi-asso-van-canh-les-invalides-10nov2010/) sang [trang Web mới](http://hopcaquehuong.org/v3.1/#post/2012-12-06 Bao tang quan doi Phap)
+Tutorial này sẽ chuyển [bài viết này](http://hopcaquehuong.org/2012/12/h%E1%BB%A3p-tac-v%E1%BB%9Bi-asso-van-canh-les-invalides-10nov2010/) sang [trang Web mới](http://hopcaquehuong.org/v3.1/#post/2012-12-06 Bao tang quan doi Phap)
 ![Bai viet sample](https://cloud.githubusercontent.com/assets/1638594/11768978/2ed73efa-a1dd-11e5-830c-def761de319f.png)
 
 ## Bước 2) Vào [Admin trang Web V3](http://hopcaquehuong.org/v3.1/admin) 
