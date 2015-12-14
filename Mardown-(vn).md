@@ -27,15 +27,20 @@ sẽ luôn cùng dòng với nội dung trước
 ```
 ![](abc.png)
 ```
+hoặc
+```
+[Caption mô tả về hình ảnh](abc.jpg)
+```
+
 Chú ý: hình ảnh phải tồn tại trong cùng répertoire với bài viết (Chú phải nhìn thấy được nó trong khu vực **COR** của bài viết)
 
 Ta có thể chèn bất cứ hình ảnh nào ở bên ngoài trang Web vào bài viết. Ví dụ
 ```
 Ảnh này từ 1 trang web nào đó 
-![](http://www.steinway.com/images/piano-model/GP215EP.png)
+![Mẫu đàn Piano](http://www.steinway.com/images/piano-model/GP215EP.png)
 
 Ảnh này lấy trên facebook 
-![](https://scontent-cdg2-1.xx.fbcdn.net/hphotos-xfa1/t31.0-8/10974410_584848218284692_7547637332320388673_o.jpg)
+![Tết Baltar](https://scontent-cdg2-1.xx.fbcdn.net/hphotos-xfa1/t31.0-8/10974410_584848218284692_7547637332320388673_o.jpg)
 ```
 **Xem thêm**: [Yêu cầu chất lượng hình ảnh](https://github.com/duongphuhiep/hcqh/wiki/Image-Quality-(vn))
 
