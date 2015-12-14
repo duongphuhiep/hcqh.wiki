@@ -151,7 +151,7 @@ Lúc này bài viết đã hình thành, nhưng ở dạng nháp nên bị ẩn 
 
 Chúng ta sẽ sửa lại status của nó thành "completed" để bài viết visible trong danh sách bài viết của trang Web
 
-![image](https://cloud.githubusercontent.com/assets/1638594/11769880/efa5fbc6-a1f1-11e5-812e-6aa430fd23b1.png)
+![image](https://cloud.githubusercontent.com/assets/1638594/11770580/820b1c34-a202-11e5-92be-b94c0a5653d3.png)
 
 Xem thêm: [Status của bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#t%C3%ACnh-tr%E1%BA%A1ng-b%E1%BA%A3n-d%E1%BB%8Bch)
 
