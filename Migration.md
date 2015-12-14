@@ -121,6 +121,8 @@ Xem thêm: Thư mục bài viết hay [identifiant bài viết](https://github.c
 
 ## Bước 5) Sửa date de publication
 
+**Quan trọng:** Nhớ "Save" trước khi bắt đầu bước này (không được để dòng chữ "Don't forget to Save" hiện ra)
+
 Bài viết cũ được viết vào mùng 6 tháng 12 năm 2012, tức `2012-12-06`, nhưng khi tạo bài viết trên trang Web mới, nó sẽ lấy *date de publication par défaut* là ngày hôm nay.
 
 Chúng ta sẽ dùng nút "Rename" (để đổi lại) ngày này:
