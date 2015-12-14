@@ -67,7 +67,9 @@ Các bạn có thể nghe nhiều nhạc hay trên [trang này](https://www.yout
 ```
 Trong ví dụ trên chữ `trang này` sẽ biến thành link mà khi visitor bấm vào sẽ được chuyển đến trang `youtube.com`
 
-# Chèn video youtube
+# Nhúng video youtube
+
+Ta có thể nhúng 1 đoạn video youtube vào bài viết:
 
 Vào đoạn video trên youtube, bấm `Share`, `Embed` rồi copy nội dung màu vàng vào bài viết 
 
@@ -88,7 +90,9 @@ author: Hiệp
 
 Ta có thể ajuster lại kích thước đoạn video trong bài viết bằng cách sửa lại giá trị `width="560" height="315"`
  
-# Chèn 1 địa điểm trên google map
+# Nhúng 1 địa điểm trên google map
+
+Ta có thể nhúng 1 địa điểm trên Google map vào bài viết
 TODO
 
 Làm tương tự như với chèn video youtube
