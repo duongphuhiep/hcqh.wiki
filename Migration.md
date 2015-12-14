@@ -69,9 +69,12 @@ Bài viết trên chứa 8 bức hình đã được lưu về máy Hiệp theo 
 
 ### 4.3) Copie coller nội dung text từ bài viết cũ sang bài viết mới
 
+ * Select toàn bộ nội dung bài viết cũ kể cả images (chỉ select body, không select title).
+ * Copier / Coller vào bài viết vừa tạo
+
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769417/fe97ecc6-a1e6-11e5-9f54-f0f5f0f43a43.png)
 
- * Đừng quên sửa lại `title` và `author` trong bài viết mới
+ * Sửa lại `title` và `author` trong bài viết mới (cũng copie / coller từ trang Web Cũ)
  * Bấm "Save" (nhớ bấm thường xuyên mỗi khi có thay đổi)
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/11769462/e950d1f6-a1e7-11e5-96d0-7f5be8479662.png)
