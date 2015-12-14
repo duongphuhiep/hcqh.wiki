@@ -29,7 +29,7 @@ sẽ luôn cùng dòng với nội dung trước
 ```
 hoặc
 ```
-[Caption mô tả về hình ảnh](abc.jpg)
+![Caption mô tả về hình ảnh](abc.jpg)
 ```
 
 Chú ý: hình ảnh phải tồn tại trong cùng répertoire với bài viết (Chú phải nhìn thấy được nó trong khu vực **COR** của bài viết)
@@ -46,6 +46,15 @@ Ta có thể chèn bất cứ hình ảnh nào ở bên ngoài trang Web vào b�
 
 # Chèn link tới 1 bài viết khác hoặc 1 trang khác
  
+Cú pháp chèn link, rất giống cú pháp chèn hình ảnh ở trên, chỉ không có dấu chấm than "!"
+
+Ví dụ:
+```
+[Bài viết về Choisy](#post/2015-02-26 Hat voi Choisy)
+
+[Trang youtube](http://www.youtube.com)
+```
+
 **Link tới bài viết khác** 
 ```
 Các bạn có thể đọc bài viết khác [ở đây](#post/2015-02-26 Hat voi Choisy)
