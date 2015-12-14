@@ -288,6 +288,7 @@ Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động.
 # Một số "bệnh" của ứng dụng Admin
 
 Sau đây là 1 số "bệnh" của giao diện admin và cách khắc phục
+ - Ứng dụng Admin không chạy trên Internet Explorer (chỉ chạy trên Firefox và Google Chrome).
  - Sau khi đổi [tên Thư mục Bài viết (hay identifiant bài viết)](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt), không được viết bài ngay lập tức, vì sẽ không thể lưu lại được nội dung bài viết.  
    Khắc phục: **Ctrl+F5** (hoặc chuyển qua bài viết khác, rồi quay trở lại). Xem thêm [Đổi tên và ngày tháng của bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt),
 
