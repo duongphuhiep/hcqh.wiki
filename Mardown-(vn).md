@@ -7,6 +7,7 @@ Tất cả tài liệu ở đây đều được viết bằng Markdown. Chú ch
 ## Sub title
 ### Sub sub title
 ```
+Nhớ là sau dấu `#` (sharp) phải có 1 dấu cách (space)
 
 # Xuống dòng (line break)
 ```
