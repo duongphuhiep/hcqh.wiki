@@ -6,7 +6,7 @@ Tài liệu markdown (\*.md) rất "nghèo nàn", không thể "giàu" font ch�
 
 FYI, tất cả tài liệu trong Wiki này đều được viết bằng Markdown (xem cột mục lục bên phải). Chúng chỉ "vừa đủ đẹp", chủ yếu là dễ đọc. 
 
-Tài liệu này trình bày 1 vài cú pháp Markdown cơ bản, vừa đủ cho việc viết bài cho trang Web.
+**Tài liệu này trình bày 1 vài cú pháp Markdown cơ bản, vừa đủ cho việc viết bài cho trang Web.**
 
 # Các tiêu đề lớn trong bài viết
 
