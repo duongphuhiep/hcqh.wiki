@@ -1,10 +1,12 @@
-Markdown là kiểu format tài liệu giản lược, hướng người viết chú trọng vào nội dung text của bài viết, Chỉ hỗ trợ 1 vài phương tiện sơ đẳng để viết chữ nghiêng chữ đậm, chèn hình ảnh.. bằng cú pháp (syntax) gọn nhẹ.
+Markdown là kiểu format tài liệu giản lược, hướng người viết chú trọng vào nội dung text của bài viết. Chỉ hỗ trợ 1 vài phương tiện sơ đẳng để viết chữ nghiêng chữ đậm, chèn hình ảnh.. bằng cú pháp (syntax) gọn nhẹ.
  
-Các nhà văn, nhà báo, sử dụng cú pháp Markdown ngày càng nhiều khi viết blog, forum, tài liệu, sách, báo... họ bỏ dần Nếu Microsoft Word và chuyển sang dùng Markdown vì tính đơn giản gọn nhẹ của nó... các file Markdown (*.md) thực chất là các file text, có thể đọc được với bất cứ 1 text editor nào..
+Các nhà văn, nhà báo, sử dụng cú pháp Markdown ngày càng nhiều khi viết blog, forum, tài liệu, sách, articles báo... họ bỏ dần Microsoft Word và chuyển sang dùng Markdown vì tính đơn giản gọn nhẹ của nó... các file Markdown (*.md) thực chất là các file text, có thể đọc được với bất cứ 1 text editor nào..
 
-Tài liệu markdown (*.md) rất "nghèo nàn", không thể "giàu" font chữ / màu sắc / căn lề trái phải.. như các tài liệu viết bằng Microsoft Word (*.doc). Vì markdown hướng người dùng tập trung viết nội dung, chứ không hướng người dùng làm những việc căn chỉnh font chữ lề lối..
+Tài liệu markdown (*.md) rất "nghèo nàn", không thể "giàu" font chữ / màu sắc / căn lề trái phải.. như các tài liệu viết bằng Microsoft Word (*.doc). Vì markdown hướng người dùng tập trung viết nội dung, chứ không hướng người dùng làm những việc căn chỉnh font chữ, màu mè, lề lối.. Tất nhiên để có 1 tài liệu đẹp để in ra và trình bày cho khách hàng, không gì có thể thay thế được Microsoft Word. 
 
-Tất cả các tài liệu trong Wiki này đều được viết bằng Markdown (xem cột mục lục bên phải). Tài liệu này trình bày 1 vài cú pháp Markdown cơ bản, vừa đủ cho việc viết bài cho trang Web...
+FYI, tất cả tài liệu trong Wiki này đều được viết bằng Markdown (xem cột mục lục bên phải). Chúng chỉ "vừa đủ đẹp", chủ yếu là dễ đọc. 
+
+Tài liệu này trình bày 1 vài cú pháp Markdown cơ bản, vừa đủ cho việc viết bài cho trang Web.
 
 # Các tiêu đề lớn trong bài viết
 
