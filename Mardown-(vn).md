@@ -1,10 +1,10 @@
 Markdown là kiểu format tài liệu giản lược, hướng người viết chú trọng vào nội dung text của bài viết. Chỉ hỗ trợ 1 vài phương tiện sơ đẳng để viết chữ nghiêng chữ đậm, chèn hình ảnh.. bằng cú pháp (syntax) gọn nhẹ.
  
-Các nhà văn, nhà báo, sử dụng cú pháp Markdown ngày càng nhiều khi viết blog, forum, tài liệu, sách, articles báo... họ bỏ dần Microsoft Word và chuyển sang dùng Markdown vì tính đơn giản gọn nhẹ của nó... các file Markdown (\*.md) thực chất là các file text, có thể đọc được với bất cứ 1 text editor nào..
+Các nhà văn, nhà báo, sử dụng cú pháp Markdown ngày càng nhiều khi viết blog, forum, sách, báo, tài liệu (đặc biệt là tài liệu kỹ thuật)... họ bỏ dần Microsoft Word và chuyển sang dùng Markdown vì tính đơn giản gọn nhẹ của nó... các file Markdown (\*.md) thực chất là các file text, có thể đọc được với bất cứ 1 text editor nào.. Các tài liệu Markdown rất thích hợp để cho các hệ thống tin học áp định dạng (màu sắc, cỡ chữ) một cách tự động và đồng nhất giữa các văn bản..
 
-Tài liệu markdown (\*.md) rất "nghèo nàn", không thể "giàu" font chữ / màu sắc / căn lề trái phải.. như các tài liệu viết bằng Microsoft Word (\*.doc). Vì markdown hướng người dùng tập trung viết nội dung, chứ không hướng người dùng làm những việc căn chỉnh font chữ, màu mè, lề lối.. Tất nhiên để có 1 tài liệu đẹp để in ra và trình bày cho khách hàng, không gì có thể thay thế được Microsoft Word. 
+Tài liệu markdown (\*.md) rất "nghèo nàn" về định dạng (format), không thể "giàu" font chữ / màu sắc / căn lề trái phải.. như các tài liệu viết bằng Microsoft Word (\*.doc). Vì markdown hướng người dùng tập trung viết nội dung, chứ không hướng người dùng làm những việc căn chỉnh font chữ, màu mè, lề lối.. Tất nhiên để có 1 tài liệu đẹp để in ra và trình bày cho khách hàng, it có công cụ nào có thể thay thế được Microsoft Word. 
 
-FYI, tất cả tài liệu trong Wiki này đều được viết bằng Markdown (xem cột mục lục bên phải). Chúng chỉ "vừa đủ đẹp", chủ yếu là dễ đọc. 
+FYI, tất cả tài liệu trong Wiki này đều được viết bằng Markdown (xem cột mục lục bên phải). Hình thức chỉ "vừa đủ đẹp", nhưng dễ đọc, đặt trọng tâm vào nội dung.
 
 **Tài liệu này trình bày 1 vài cú pháp Markdown cơ bản, vừa đủ cho việc viết bài cho trang Web.**
 
