@@ -4,6 +4,7 @@
 
 # [Local installation](https://github.com/duongphuhiep/hcqh/wiki/Local-installation)
 * [IDE and tools](https://github.com/duongphuhiep/hcqh/wiki/IDE-and-Tools)
+* [Customize Sublime Text](https://github.com/duongphuhiep/hcqh/wiki/Sublime-Text-Theme)
 
 # Backend Specs
 * [Database](https://github.com/duongphuhiep/hcqh/wiki/Database)
