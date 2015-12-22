@@ -17,10 +17,6 @@
 	],
 	"font_size": 9,
 	"highlight_line": true,
-	"ignored_packages":
-	[
-		"Vintage"
-	],
 	"indent_guide_options":
 	[
 		"draw_normal",
