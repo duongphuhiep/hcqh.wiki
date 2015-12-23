@@ -1,8 +1,8 @@
 # Apply Material theme to Sublime Text 3
 
- 1. Install [package `Material Theme`](https://github.com/equinusocio/material-theme)
- 2. Install [`Roboto Mono` fonts](http://www.1001freefonts.com/roboto_mono.font)
- 3. Add to User Setting Preferences
+1. Install [package `Material Theme`](https://github.com/equinusocio/material-theme)
+2. Install [`Roboto Mono` fonts](http://www.1001freefonts.com/roboto_mono.font)
+3. Add to User Setting Preferences
 
 ```json
 {
@@ -29,9 +29,11 @@
 	"theme": "Material-Theme.sublime-theme"
 }
 ```
- 4. Increase font-size in the side bar
 
-Add file `SublimeText\Data\Packages\User\Material-Theme.sublime-theme`
+4. Increase font-size in the side bar
+
+ * Command "Browse Package" to open the folder `SublimeText\Data\Packages\User\`
+ * Add file `Material-Theme.sublime-theme`
 
 ```json
 [
