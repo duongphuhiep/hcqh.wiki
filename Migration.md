@@ -14,7 +14,7 @@
 |Đợi người xung phong|[Mục "Góc Hiểu Biết" Trang 4](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|
 
 * Dead line: 2015-01-15
-* Các bạn import bài nào nhớ kiểm tra trước xem có bị trùng không
+* Có thể rải rác 1 vài bài đã được import rồi. Vậy các bạn import bài nào nhớ kiểm tra trước xem có bị trùng không.
 
 **Xin cảm ơn mọi người rất nhiều**
 
