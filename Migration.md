@@ -18,7 +18,7 @@
 
 **Xin cảm ơn mọi người rất nhiều**
 
-**Note:** Hiệp thiết kế hệ thống mở hoàn toàn, kể cả mã nguồn. Thậm chí tất cả mọi người đều có thể truy cập vào [Trang Admin](http://hopcaquehuong.org/v3.1/admin) thông qua login / password của hòm thư gmail của họ. Nhưng chỉ những tài khoản gmail trên đây mới có "Write Permission" (được quyền Upload, Save, Rename...). những người khác khi login vào sẽ chỉ "read-only".
+**Tips:** Hiệp thiết kế hệ thống mở hoàn toàn, kể cả mã nguồn. Thậm chí tất cả mọi người đều có thể truy cập vào [Trang Admin](http://hopcaquehuong.org/v3.1/admin) thông qua login / password của hòm thư gmail của họ. Nhưng chỉ những tài khoản gmail trên đây mới có "Write Permission" (được quyền Upload, Save, Rename...). những người khác khi login vào sẽ chỉ "read-only".
 
 # Hướng dẫn chuyển bài viết từ trang Web V2 sang trang Web V3
 
