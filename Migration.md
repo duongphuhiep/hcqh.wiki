@@ -1,7 +1,7 @@
 # Migration plan
 
-| Tên |Toàn bộ bài trong|
-|-----|------------------|
+|Người chuyển|Toàn bộ bài trong|
+|------------|------------------|
 |Linh (trinhtuanlinh91@gmail.com)|[Mục "Hồi Ký" Trang 2](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/2/)|
 |a Việt (quocvietle@gmail.com) |[Mục "Hồi Ký" Trang 4](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/4/)|
 |Quân* (hopcaquehuong@gmail.com)|[Mục "Hồi Ký" Trang 5](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/5/)|
