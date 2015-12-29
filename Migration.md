@@ -1,3 +1,22 @@
+# Migration plan
+
+| Tên |Toàn bộ bài trong|
+|-----|------------------|
+|Linh (trinhtuanlinh91@gmail.com)|[Mục "Hồi Ký" Trang 2](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/2/)|
+|a Việt (quocvietle@gmail.com) |[Mục "Hồi Ký" Trang 4](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/4/)|
+|Quân* (hopcaquehuong@gmail.com)|[Mục "Hồi Ký" Trang 5](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/5/)|
+|Tuấn (tuancdp@gmail.com)|[Mục "Hồi Ký" Trang 6](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/6/)|
+|Dũng (ducdung.cu@gmail.com)|[Mục "Hồi Ký" Trang 7](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/7/)|
+|Nga (quynhnga.k59spt@gmail.com) |[Mục "Hồi Ký" Trang 8](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/8/)|
+|Hồng Hà (micky08031982@gmail.com)|[Mục "Góc Hiểu Biết" Trang 1](http://hopcaquehuong.org/category/goc-hieu-biet/)|
+|Hồng Hà (micky08031982@gmail.com)|[Mục "Góc Hiểu Biết" Trang 2](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|
+|Đợi người xung phong|[Mục "Góc Hiểu Biết" Trang 3](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|
+|Đợi người xung phong|[Mục "Góc Hiểu Biết" Trang 4](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|
+
+* Dead line: 2015-01-15
+* Các bạn import bài nào nhớ kiểm tra trước xem có bị trùng không
+* Hiệp thiết kế hệ thống mở hoàn toàn, kể cả mã nguồn. Thậm chí tất cả mọi người đều có thể truy cập vào [Trang Admin](http://hopcaquehuong.org/v3.1/admin) thông qua login / password của hòm thư gmail của họ. Nhưng chỉ những tài khoản gmail trên đây mới có "Write Permission" (được quyền Upload, Save, Rename...). những người khác khi login vào sẽ chỉ "read-only".
+
 # Hướng dẫn chuyển bài viết từ trang Web V2 sang trang Web V3
 
 Bắt buộc phải sử dụng [Firefox](https://www.mozilla.org/en-US/firefox/new/?product=firefox-3.6.8&os=osx%E2%8C%A9=en-US) hoặc [Google Chrome](https://www.google.com/chrome/browser/desktop/). Trang Web mới có chạy trên Internet Explorer, nhưng phần Admin của trang Web mới sẽ không chạy trên Internet Explorer. 
