@@ -121,6 +121,8 @@ Nhớ bấm "Save" thường xuyên
 
  * Trong bài viết cũ có một số chỗ in đậm, in nghiêng.
  * Nếu thực sự những chỗ in đậm in nghiêng đó có nội dung nhấn mạnh thì ta sẽ áp lên bài viết mới dùng [syntax markdown](https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)#xu%E1%BB%91ng-d%C3%B2ng-line-break)
+ * Ở bước này, các bạn tùy cơ ứng biến. Các bạn không cần thiết phải format cho giống y hệt bài viết gốc. Miễn sao nhìn tổng thể Bài viết "đẹp bình thường là đủ". 
+* Hiệp không hướng dẫn các bạn cách căn lề giữa, cứ để mặc lề bên phải hết..
 
 ```
 **Chữ đậm được bao bọc bởi 2 dấu sao**
