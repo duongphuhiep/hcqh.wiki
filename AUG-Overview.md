@@ -206,13 +206,15 @@ Ví dụ:
 <!--
 title: ...
 author: ...
-textAlign: center
+textAlign: left
 centerImages: true
 -->
 ```
-* Trong ví dụ trên, `textAlign: center` tức là **toàn bộ** text trong bài viết sẽ được căn giữa. `centerImages: true` tức là tất cả hình ảnh sẽ được căn lề giữa..
+* Trong ví dụ trên, `textAlign: left` tức là **toàn bộ** text trong bài viết sẽ được căn lề trái. `centerImages: true` tức là tất cả hình ảnh sẽ được căn lề giữa.
 
-* Khi `centerImages: true`, mỗi hình ảnh sẽ được hiển thị trên 1 paragraph riêng và được căn giữa (Nói cách khác, hệ thống sẽ không bao giờ hiển thị 2 hình cạnh nhau trên cùng 1 dòng, mà sẽ hiển thị mỗi hình sẽ trên 1 dòng riêng)
+* Khi `centerImages: true`, mỗi hình ảnh sẽ được hiển thị trên 1 paragraph riêng và được căn giữa (Nói cách khác, hệ thống sẽ không bao giờ hiển thị 2 hình cạnh nhau trên cùng 1 dòng, mà sẽ hiển thị mỗi hình sẽ trên 1 dòng riêng).
+
+* Khi `textAlign: center`: toàn bộ bài viết (cả text và hình ảnh) đều sẽ được căn giữa. Không cần thiết phải chỉ định `centerImages: true`.
  
 ## Tên bài viết khác Tựa đề bài viết
 
