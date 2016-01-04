@@ -194,6 +194,25 @@ status: completed
 - Trang web sẽ chỉ hiển thị những bản dịch có `status: completed` hoặc không có `status` trong **En-tête**
 - Tuy nhiên visitor vẫn có thể xem được các bản dịch non-completed nếu biết link tới bản dịch đó. Trong trường hợp này, trang Web sẽ hiển thị 1 warning
 - Như vậy cách ẩn đi 1 bản dịch mà không cần phải xóa nó đi là thay đổi `status` của nó thành cái gì đó khác với `completed` (`status: hidden` chẳng hạn). Một cách khác nữa là đổi tên bản dịch thêm '_' vào thành `_fr.md` cũng đem lại hiệu quả tương tự.
+
+## Lựa chọn hiển thị `textAlign` và `centerImages`
+
+**En-tête** có thể có 2 options giúp ta định dạng (format) bài viết
+ * `textAlign`: có thể nhận các giá trị `left`, `right`, `center` ou `justify`. La valeur par défaut est `justify`
+ * `centerImages` có thể nhận các giá trị `true`,`false`, `yes`, `no`. La valeur par défaut est `false`
+
+Ví dụ:
+```
+<!--
+title: ...
+author: ...
+textAlign: center
+centerImages: true
+-->
+```
+* Trong ví dụ trên, `textAlign: center` tức là **toàn bộ** text trong bài viết sẽ được căn giữa. `centerImages: true` tức là tất cả hình ảnh sẽ được căn lề giữa..
+
+* Khi `centerImages: true`, mỗi hình ảnh sẽ được căn giữa trên 1 paragraph riêng. Không thể có 2 hình ảnh nằm trong cùng 1 paragraph.
  
 ## Tên bài viết khác Tựa đề bài viết
 
