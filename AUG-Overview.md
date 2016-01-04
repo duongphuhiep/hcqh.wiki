@@ -104,7 +104,10 @@ Ví dụ trên mô tả cấu hình của 6 **trang ảnh**, theo thứ tự t�
 - Trang 4 hiển thị tựa đề lớn và nút bấm, khi visitor bấm nút, họ sẽ được đưa tới trang youtube
 - Trang 5, và 6 chỉ hiển thị mỗi hình ảnh
 
-**Xem thêm:** [Tiêu chuẩn ảnh Banner], [Refresh lại trang Web]
+**Xem thêm:** 
+ * [Tiêu chuẩn ảnh Banner]
+ * [Refresh lại trang Web]
+ * [Commentaires cho `config.txt`]
 
 # Quản lý ảnh Thành viên
 
@@ -128,8 +131,50 @@ image: quynh-nga.jpg
 * Ví dụ trên liệt kê 4 ảnh thành viên trên trang Web
 * Chú cần bảo đảm tất cả những fichier ảnh liệt kê trong này đều tồn tại (nhìn thấy carte **CF** của ảnh trong **COR**)
 
-**Xem thêm** [Tiêu chuẩn Ảnh thành viên], [Refresh lại trang Web]
- 
+**Xem thêm** 
+ * [Tiêu chuẩn Ảnh thành viên]
+ * [Refresh lại trang Web]
+ * [Commentaires cho `config.txt`]
+
+# Commentaires cho `config.txt`
+
+`config.txt` trong Banner và ảnh Thành viên có thể chứa các đoạn commentaire nằm trong dấu ngoặc kép (accolades)
+
+Ví dụ 1:
+```
+{Đây là configuration mục Ảnh Thành viên}
+image: ngan-ha.jpg
+--
+{
+image: tich-ky.jpg
+--
+image: phu-hiep.jpg
+--
+}
+image: quynh-nga.jpg
+```
+Toàn bộ nội dung nằm trong accolades sẽ bị ignoré khi hệ thống xử lý. Như vậy, trong ví dụ trên, trang Web sẽ chỉ hiển thị 2 ảnh thành viên: `ngan-ha.jpg`, và `quynh-nga.jpg`
+
+Ví dụ 2:
+```
+--
+{Đây là configuration cho Banner}
+image: japan.jpg
+{body: Xem bài viết Tiếng Nhật
+post: 2009-08-03 Bai viet 03}
+{--
+image: piano.jpg
+title: Mái nhà thứ hai
+--
+image: vtv4.jpg
+title: Hợp Ca Quê Hương trên VTV4
+post: https://www.youtube.com/watch?v=kcankBqI0kQ&feature=youtu.be&t=1h38m13s
+--
+image: buoi_tap.jpg
+}
+```
+trong Ví dụ trên, trang Web sẽ chỉ hiển thị 1 banner duy nhất với ảnh `japan.jpg`, không text, không button, vì toàn bộ nội dung còn lại đều nằm trong accolades và sẽ bị ignorés khi xử lý.
+
 # Quản lý Bài viết
 
 Xem thêm: [Tutoriel chuyển bài viết từ trang Web Cũ sang trang Web mới](https://github.com/duongphuhiep/hcqh/wiki/Migration) bằng cách tạo bài viết mới
@@ -324,3 +369,4 @@ Sau đây là 1 số "bệnh" của giao diện admin và cách khắc phục
 [Markdown]: https://github.com/duongphuhiep/hcqh/wiki/Mardown-(vn)
 [Date de publication]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-publication-date-ho%E1%BA%B7c-t%C3%AAn-b%C3%A0i-vi%E1%BA%BFt
 [Refresh lại trang Web]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#refresh-l%E1%BA%A1i-trang-web
+[Commentaires cho `config.txt`]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#refresh-l%E1%BA%A1i-trang-web
