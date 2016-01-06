@@ -1,7 +1,7 @@
-The Hop ca Que-Huong website project comprehends 3 applications (2 front-end applications and 1 backend service):
+The "Hop ca Que-Huong" website project comprehends 3 applications (2 front-end applications and 1 backend service):
  
- * The "Website" (or Main application) is a Single Web page Application (SPA). 
- * The "Admin" application is also a SPA, it helps to manage website content and configuration.
+ * The "Website" is a [bootstrap] / [riotjs]-based application. 
+ * The "Admin" is a [Polymer]-based application. It helps to manage website content and configuration.
  * The "Backend" application service provides Restful APIs to access and manipulate the [database]
 
 **Notes**
@@ -10,12 +10,10 @@ The Hop ca Que-Huong website project comprehends 3 applications (2 front-end app
 
 # Status
 
-Not finished
-
-* A quick glance to the website: http://hopcaquehuong.org/v3.1  
-
-* A quick glance to the Admin app: http://hopcaquehuong.org/v3.1/admin  
-  This application is fully functional. If you are not administrator, you can still connect to the interface and you will be in read-only mode.
+QA in progress. 
+* Visit the "website" at http://hopcaquehuong.org/v3.1  
+* Visit the "Admin" app at http://hopcaquehuong.org/v3.1/admin  
+  If you are not in the administrators list, you can still connect to the interface, but you will be in **read-only** mode.
 
 # Framework and library
   
