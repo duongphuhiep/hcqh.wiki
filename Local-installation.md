@@ -6,6 +6,7 @@ After `git clone`. Run the following commands:
 
     npm install -g bower         # install package manager globally
     npm install -g gulp          # install build tools globally
+    npm install -g polybuild     # tools to build and bundle admin app
     npm install -g live-server   # install a server http globally
     
     cd hcqh                      # Go to the project folder
@@ -102,6 +103,11 @@ On linux, you have to create a symbolic link.
 **Important convention**: the website root must to be `/hcqh`. So inside your `www` folder, your hard/symbolic link must to be named as `hcqh` and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration in the code.
 
 # 5) Build the [Admin application][Home]
+Prequisite:
+```
+    npm install -g polybuild     # tools to build and bundle admin app
+```
+
 In short:
 
  * If you want to deploy on GoDaddy:
