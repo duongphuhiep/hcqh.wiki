@@ -1,3 +1,23 @@
+# Useful tweak for the default Sublime Text 
+
+Edit the **User Preferences**
+`~/.config/sublime-text-3/Packages/User/Preferences.sublime-settings`
+
+```json
+{
+	"bold_folder_labels": true,
+	"fade_fold_buttons": false,
+	"highlight_line": true,
+	"line_padding_bottom": 3,
+	"line_padding_top": 3,
+	"scroll_speed": 0
+}
+```
+
+[Source](http://wesbos.com/sublime-text-5-visual-tweaks/)
+
+If you want more fancy look...
+
 # Apply Material theme to Sublime Text 3
 
 1. Install [package `Material Theme`](https://github.com/equinusocio/material-theme)
