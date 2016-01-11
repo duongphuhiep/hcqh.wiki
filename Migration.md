@@ -1,17 +1,17 @@
 # Migration plan
 
-|Người chuyển|Toàn bộ bài trong|
-|------------|------------------|
-|Linh (trinhtuanlinh91@gmail.com)|[Mục "Hồi Ký" Trang 2](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/2/)|
+|Người chuyển|Toàn bộ bài trong|Tình trạng|
+|------------|------------------|----------|
+|Linh (trinhtuanlinh91@gmail.com)|[Mục "Hồi Ký" Trang 2](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/2/)|xong|
 |a Việt (quocvietle@gmail.com) |[Mục "Hồi Ký" Trang 4](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/4/)|
-|Quân* (hopcaquehuong@gmail.com)|[Mục "Hồi Ký" Trang 5](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/5/)|
-|Tuấn (tuancdp@gmail.com)|[Mục "Hồi Ký" Trang 6](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/6/)|
-|Dũng (ducdung.cu@gmail.com)|[Mục "Hồi Ký" Trang 7](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/7/)|
-|Nga (quynhnga.k59spt@gmail.com) |[Mục "Hồi Ký" Trang 8](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/8/)|
-|Hồng Hà (micky08031982@gmail.com)|[Mục "Góc Hiểu Biết" Trang 1](http://hopcaquehuong.org/category/goc-hieu-biet/)|
-|Hồng Hà (micky08031982@gmail.com)|[Mục "Góc Hiểu Biết" Trang 2](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|
-|Đợi người xung phong|[Mục "Góc Hiểu Biết" Trang 3](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|
-|Đợi người xung phong|[Mục "Góc Hiểu Biết" Trang 4](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|
+|Quân* (hopcaquehuong@gmail.com)|[Mục "Hồi Ký" Trang 5](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/5/)|xong|
+|Tuấn (tuancdp@gmail.com)|[Mục "Hồi Ký" Trang 6](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/6/)|xong|
+|Dũng (ducdung.cu@gmail.com)|[Mục "Hồi Ký" Trang 7](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/7/)|xong|
+|Nga (quynhnga.k59spt@gmail.com) |[Mục "Hồi Ký" Trang 8](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/8/)|xong|
+|Hồng Hà (micky08031982@gmail.com)|[Mục "Góc Hiểu Biết" Trang 1](http://hopcaquehuong.org/category/goc-hieu-biet/)|xong|
+|Hồng Hà (micky08031982@gmail.com)|[Mục "Góc Hiểu Biết" Trang 2](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|xong|
+|Đợi người xung phong|[Mục "Góc Hiểu Biết" Trang 3](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|xong|
+|Đợi người xung phong|[Mục "Góc Hiểu Biết" Trang 4](http://hopcaquehuong.org/category/goc-hieu-biet/page/2/)|xong|
 
 * Dead line: 2015-01-15
 * Có thể rải rác 1 vài bài đã được import rồi. Vậy các bạn import bài nào nhớ kiểm tra trước xem có bị trùng không.
