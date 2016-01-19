@@ -27,9 +27,21 @@ Với những ảnh kích thước bé như ví dụ này thì tolérable, nhưn
 
 # Outils d'optimisation d'images
 
+* Cách đơn giản và hiệu quả nhất để nén ảnh là convertir ảnh sang format JPG. Outils en ligne:
+
+http://image.online-convert.com/convert-to-jpg
+
+* Nếu ảnh đã ở sẵn format JPG thì không cần làm gì thêm.
+
+# Phụ lục: nén ảnh PNG
+
+Nếu có nhu cầu dùng ảnh format PNG thì có thể nén với những outils sau đây
+
 * En ligne
   * https://tinypng.com/
   * http://www.imageoptimizer.net/Pages/Home.aspx
 
 * Sous Windows
   * http://luci.criosweb.ro/riot/
+
+Ngoại trừ 1 số ảnh đặc biệt mới dùng format PNG, tất cả các ảnh khác cho trang Web (banner, thành viên, bài viết), ta chỉ nên dùng format JPG.
