@@ -66,3 +66,9 @@ Le rectangle doit bien aligner avec l'image:
 ![image](https://cloud.githubusercontent.com/assets/1638594/11188733/a7478fb8-8c8c-11e5-996d-4c953e9854a4.png)
 
 Choisir le nom et l'emplacement, puis clique sur Export
+
+# Lưu ý
+
+Ảnh exporté từ inkscape có format PNG không nén. **Ta nên convertir ra format JPG trước khi đưa lên trang Web.**
+
+Xem thêm: [Công cụ tối ưu ảnh cho Web](https://github.com/duongphuhiep/hcqh/wiki/Images-Optimize-Tools-(vn))
