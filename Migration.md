@@ -3,7 +3,7 @@
 |Người chuyển|Toàn bộ bài trong|Tình trạng|
 |------------|------------------|----------|
 |Linh (trinhtuanlinh91@gmail.com)|[Mục "Hồi Ký" Trang 2](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/2/)|xong|
-|a Việt (quocvietle@gmail.com) |[Mục "Hồi Ký" Trang 4](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/4/)|
+|a Việt (quocvietle@gmail.com) |[Mục "Hồi Ký" Trang 4](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/4/)|xong|
 |Quân* (hopcaquehuong@gmail.com)|[Mục "Hồi Ký" Trang 5](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/5/)|xong|
 |Tuấn (tuancdp@gmail.com)|[Mục "Hồi Ký" Trang 6](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/6/)|xong|
 |Dũng (ducdung.cu@gmail.com)|[Mục "Hồi Ký" Trang 7](http://hopcaquehuong.org/category/h%E1%BB%93i-ky/page/7/)|xong|
