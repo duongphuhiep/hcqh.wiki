@@ -343,11 +343,11 @@ Trong 1 số dịp lễ tết hoặc đặc biệt ta có thể thay đổi giao
 
 # Theo dõi hoạt động trang Web
 
-Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động. Chú sẽ biết được trong 1 tháng/ngày/giờ, có bao nhiều người thăm trang Web, từ thành phố nào, sử dụng thiết bị nào (Máy tính, Tablet, Smartphone..), và nhiều tham số khác.
+Trang Web dùng Google Analytics để ghi lại thông tin các hoạt động. Chú sẽ biết được trong một ngày (hay một tháng), có bao nhiều người thăm trang Web, từ thành phố nào, sử dụng thiết bị nào (Máy tính, Tablet, Smartphone..), và nhiều tham số khác.
 
-1. Chú đăng nhập vào [analytics.google.com](https://analytics.google.com). Ngay sau khi đăng nhập Chú sẽ thấy rất nhiều thông tin về trang Web.
+1. Chú đăng nhập vào [analytics.google.com](https://analytics.google.com). Ngay sau khi đăng nhập Chú sẽ thấy rất nhiều thông tin về trang Web. (Login và mot de passe chính là hòm thư gmail của Chú)
 
-2. Hiệp đã chia sẻ cho Chú 1 trang dashboard chứa những thông tin quan trọng nhất về hoạt động trang web. Để xem được nó, bấm vào khu khoanh màu đó trong hình. Chú có thể chọn xem các periode khác nhau ở khu khoanh vòng xanh trong hình.
+2. Hiệp đã chia sẻ cho Chú 1 trang "dashboard" chứa những thông tin quan trọng nhất về hoạt động trang web. Để xem được nó, bấm vào khu khoanh màu đó trong hình. Chú có thể chọn xem các periode khác nhau ở khu khoanh vòng xanh trong hình.
 
 ![Google Analytics](https://cloud.githubusercontent.com/assets/1638594/10524065/dae11e02-737d-11e5-993b-f1e801432d8a.png)
 
