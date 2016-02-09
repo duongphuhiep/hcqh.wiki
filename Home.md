@@ -10,9 +10,9 @@ The "Hop ca Que-Huong" website project comprehends 3 applications (2 front-end a
 
 # Status
 
-QA in progress. 
-* Visit the "website" at http://hopcaquehuong.org/v3.1  
-* Visit the "Admin" app at http://hopcaquehuong.org/v3.1/admin  
+On production.
+* Visit the "website" at http://hopcaquehuong.org
+* Visit the "Admin" app at http://hopcaquehuong.org/admin  
   If you are not in the administrators list, you can still connect to the interface, but you will be in **read-only** mode.
 
 # Framework and library
