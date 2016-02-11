@@ -17,6 +17,7 @@
 * [Quản lý Banner](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#qu%E1%BA%A3n-l%C3%BD-banner)
 * [Quản lý Ảnh Thành Viên](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#qu%E1%BA%A3n-l%C3%BD-%E1%BA%A3nh-th%C3%A0nh-vi%C3%AAn)
 * [Quản lý bài viết](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#qu%E1%BA%A3n-l%C3%BD-b%C3%A0i-vi%E1%BA%BFt)
+  * [Căn giữa (`textAlign` và `centerimages`)](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#l%E1%BB%B1a-ch%E1%BB%8Dn-hi%E1%BB%83n-th%E1%BB%8B-textalign-v%C3%A0-centerimages)
 * [Thay đổi Giao diện trang Web](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#thay-%C4%91%E1%BB%95i-giao-di%E1%BB%87n-trang-web)
 * [Sửa các đoạn text trên trang chủ](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#s%E1%BB%ADa-c%C3%A1c-%C4%91o%E1%BA%A1n-text-tr%C3%AAn-trang-ch%E1%BB%A7)
 * [Theo dõi hoạt động trang Web](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#theo-d%C3%B5i-ho%E1%BA%A1t-%C4%91%E1%BB%99ng-trang-web)
