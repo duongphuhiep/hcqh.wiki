@@ -1,134 +1,45 @@
-In short (if you have no times to read all this)
 
-Required [nodejs](https://nodejs.org/en/)
+After `git clone`
 
-After `git clone`. Run the following commands:
+# Prerequisites
 
     npm install -g bower         # install package manager globally
     npm install -g gulp          # install build tools globally
     npm install -g polybuild     # tools to build and bundle admin app
-    npm install -g live-server   # install a server http globally
-    
-    cd hcqh                      # Go to the project folder
-    gulp bundle                  # build the website
-    live-server                  # run a http server, automatically open Chrome at localhost:8080
+    npm install -g webpack       # tools to build and bundle website app
 
-You can play with the website now!
+# Build the Website    
+    cd hcqh                      # Go to the project folder
+    gulp                         # build the website
+
+It will generate `_dist` and `_prod` folders:
+
+ * `_prod` will be deployed on Godaddy. Nothing out-side of the `_prod` folder should be on production
+ * `_dist` is used for local test
+
+# Run the Website on localhost
+
+## Run on a static http server:
+
+    cd hcqh                      # Go to the project folder
+    npm install -g live-server   # install a static http server globally
+    live-server                  # run a static http server, automatically open Chrome at localhost:8080
+
+Static http server cannot execute PHP scripts so
+- Admin app won't work
+- Blog section won't work
+
+## Run on [LAMP]/[UWAMP] - recommended
+
+ * Deploy the project folder (`hcqh`) to the `www` or `htdocs` folder of your [LAMP]/[UWAMP] instance.
+ * Navigate to `http://localhost/hcqh` and `http://localhost/hcqh/admin` to test the applications.
+
+Both the Admin and Website app should work.
+
+ * You should not change the folder name `hcqh`
+ * In [LAMP]/[UWAMP] `hcqh` must to be direct-child of your `www` or `htdocs` folder
 
 **Developers are recommended to read through all documentation** so that they could dev with ease. Here we go!
-
-# 1) Requirement
-
-* Developers must to install [nodejs](https://nodejs.org/). 
-* Install [`bower`] - the browser packages manager
-```
-    npm install -g bower
-```
-* Install [`gulp`] to execute build and other tasks later.
-```
-    npm install -g gulp
-```   
-* Install [`live-server`], it can quickly create a http server to test the website 
-```
-    npm install -g live-server
-```
-* Though [`live-server`] cannot run PHP script, you will have to install [LAMP] \(Linux\) or [UWAMP] \(Windows\) in order to test the website with the PHP backend.
-
-**Notes** 
-* [`live-server`] can listen for changes from the sources code, and refresh the website itself, so we can make the code changes and see the changes on browser side by side (see also [Watch](#6-watch)).
-* [`live-server`] is used for quick testing the ["Website" application][Home], and not for the ["admin" application][Home].
-* If the [fake-backend](#7-disable-fake-backend) is enabled, some PHP request will be handled by [sinon.js], so that the Website can be testable without PHP backend and it will runs ok on [`live-server`]. 
-* Using [`live-server`] the address to test the website is often `http://localhost:8080`
-* Using [LAMP]/[UWAMP] the address to test the website is often `http://localhost` and you will have to F5 each time you change/re-build the code (see also [Watch](#6-watch)).
-
-# 2) Local package installation 
-
-* Goto the project folder
-```
-    cd hcqh
-```
-* Install all the depedencies packages
-```
-    npm install	    # it will generate the node_modules folder
-    bower install   # it will generate the bower_components folder
-```
-**Important**: After each `git pull` 
-* if you see changes in [`package.json`](https://github.com/duongphuhiep/hcqh/blob/master/package.json) you should run `npm install` again.
-* if you see changes in [`bower.json`](https://github.com/duongphuhiep/hcqh/blob/master/package.json) you should run `bower install` again.
-
-# 3) Build the Website
-
-In short:
-```
-    cd hcqh        # go to the project folder
-    gulp bundle    # build the website
-    live-server    # create a http server, automatically open Chrome at localhost:8080
-```
-
-## Explanation
-
-Build a website means to
-
-* concatenate asset (`*.js`, `*.html`, `*.css`) together to reduce network round-trip 
-* optimize (minfify) asset size  
-
-[gulpfile.js](https://github.com/duongphuhiep/hcqh/blob/master/gulpfile.js) is programmed with many tasks
-
-* `gulp gen` will compile all riot tag `app/*.tag` to the `_gen` folder, it also move all the applicatif javascript to this folder
-* `gulp bundle` uses [`browserify`](http://browserify.org/) to concatenate every javascript together to `_dist/main.js`. After having this file, you can play with the website at `localhost:8080` if you are using [`live-server`] as the above example.
-* `gulp prod` will minify `_dist/main.js` to `_prod/_dist/main.js`. You need to run only one command `gulp prod`, it will do the `gulp gen` and `gulp bundle` for you.
-* `gulp prod_content` will do a `gulp prod` in plus copy the sample `content` folder to the `_prod` folder so that you can test the website after minifying on the `_prod` folder.
-
-Example
-```
-    gulp prod_content
-    live-server         # create a http server, automatically open Chrome at localhost:8080
-```    
-`localhost:8080` is the website with the concatenate package `_dist/main.js`. You will have to navigate to `localhost:8080/_prod` in order to test the website using the minify packages.
-
- 
-**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be on production
-
-# 4) Run website with [LAMP]/[UWAMP]
-
-I don't want to move my project folder to the `www` folder of [UWAMP]. So I created a hard link on Windows:
-
-    mklink /J D:\server\UwAmp\www\hcqh D:\dev-js\hcqh
-    
-* `/J` for folder
-* `/H` for folder
-
-On linux, you have to create a symbolic link.
- 
-**Important convention**: the website root must to be `/hcqh`. So inside your `www` folder, your hard/symbolic link must to be named as `hcqh` and you will test the website at `http://localhost/hcqh`, otherwise you will have to change other configuration in the code.
-
-# 5) Build the [Admin application][Home]
-Prequisite:
-```
-    npm install -g polybuild     # tools to build and bundle admin app
-```
-
-In short:
-
- * If you want to deploy on GoDaddy:
-```
-    gulp prod:admin    
-```
-    then upload the `_prod/admin` folder on GoDaddy
-
- * if you want to test on local with [LAMP]/[UWAMP]. No need to build anything, just navigate to `localhost/hcqh/admin/`
-
-
-## Explanation
-
-* `gulp gen:admin` will concatenate and minify everything to the `_gen/admin` folder, it will create 2 files: `_gen/admin/index.build.html` and `_gen/admin/index.build.js`, then
-it will rename `_gen/admin/index.build.html` to `_prod/admin/index.html`
-* `gulp prod:admin` will call `gulp gen:admin` then move the `_gen/admin/index.build.js` to  `_prod/admin/index.build.js` at the same time replace the rootFolder to adapt to the configuration of the actual GoDadday
-* `gulp prod:admin:local` is similar to `gulp prod:admin` but it adap the rootFolder to the configuration of the actual local website
-
-**Bug** if you have to generate the prod package with `gulp prod:admin`, you will have to run `gulp prod:admin` 2 times. Or manually run `gulp gen:admin` before `gulp prod:admin`. [See Bug here](https://github.com/PolymerLabs/polybuild/issues/10)
-
-**Important**: The `_prod` foder contains all the needed assets we have to deploy on GoDaddy. Nothing out-side of the `_prod` folder should be on production
 
 ## [LAMP]/[UWAMP] - Solve Apache `localhost` cannot connect to GoogleApis
 
@@ -174,46 +85,6 @@ Config the `php.ini`
 Dev
 * [Client uses XHR2](http://www.html5rocks.com/en/tutorials/file/xhr2/)
 * Server uses $_POST and $_FILES
-
-# 6) Watch
-
-During the developement of the [**Website**][Home], lauch and keep it running 
-```
-    gulp watch    # you can test only the concatenate package
-```
- or
-```
-    gulp watch_prod    # if you want to test also the minify package
-```
-
-  It will listen to changes in your sources files and make build for you. Navigate to
- 
-  * `localhost/hcqh` to test the website with the concatenate package `_dist/main.js`.
-  * `localhost/hcqh/_prod` to test the website using the minify package `_prod/_dist/main.js`
-
-(You can alsoe use [`live-server`] to play with the [**Website** app][Home])
-
-During the developement of the [**Admin**][Home], lauch and keep it running
-```
-    gulp watch:admin   #no need if you test the app directly from the source files
-```
-it will listen to changes in your sources files and make build for the [**Admin** application][Home]. Navigate to
-                                                                                               
-  * `http://localhost/hcqh/admin` to test the app directly from source files.
-  * `http://localhost/hcqh/_prod/admin` to test the app using the minify packages.
-
-(You always must to use [LAMP]/[UWAMP] to play with the [Admin app][Home])
-
-# 7) Disable fake backend
-
-The [**Website** application][Home] can work without a real PHP backend. The module backend_mock can capturing request to the PHP backend and fake the response. In order to disable the fake backend:
-
-* Comment [this line][FakeBackend]
-* Rebuild the Website: `gulp bundle`
-* Test it with [LAMP]/[UWAMP]: `http://localhost/hcqh` it will call the real PHP backend this time
-
-Note: The [above line][FakeBackend] will be removed while compiling to the `_prod` package, `gulp` will do it for you.
-
 
 
 [`live-server`]: https://www.npmjs.com/package/live-server
