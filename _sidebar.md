@@ -10,8 +10,8 @@
 # Backend Specs
 * [Database](https://github.com/duongphuhiep/hcqh/wiki/Database)
 * Website API  
-  *[Blog](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API---Blog)  
-  *[Post](https://github.com/duongphuhiep/hcqh/wiki/Backend-API-Post)  
+  * [Blog](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API---Blog)  
+  * [Post](https://github.com/duongphuhiep/hcqh/wiki/Backend-API-Post)  
 * [Admin API](https://github.com/duongphuhiep/hcqh/wiki/Back-end-API-Admin)  
 
 # [Quản trị - Admin](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview)
