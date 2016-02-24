@@ -24,6 +24,7 @@ returns the extraction of the first 10 blog posts in the chronological order (fr
   "posts": 
   [
     {
+      "index": "1",  
       "publish": "2015-08-19", 
       "name": "Tap hoc Markdown",
       "title": "Tập học viết Markdown",
@@ -33,6 +34,7 @@ returns the extraction of the first 10 blog posts in the chronological order (fr
       "excerpt": "First 200 characters of the blog post stripped markdown format"
     },
     {
+      "index": "2",  
       "publish": "2015-08-18", 
       "name": "Lorem ipsum dolor sit ",
       "title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
@@ -88,6 +90,7 @@ returns the title (and publish date) of the 20 last recent posts in the chronolo
   "posts": 
   [
     {
+      "index": "1",  
       "publish": "2015-08-19", 
       "name": "Tap hoc Markdown",
       "title": "Tập học viết Markdown",
@@ -97,6 +100,7 @@ returns the title (and publish date) of the 20 last recent posts in the chronolo
       "excerpt": "First 200 characters of the blog post"
     },
     {
+      "index": "2",  
       "publish": "2015-08-18", 
       "name": "Lorem ipsum dolor sit ",
       "title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
