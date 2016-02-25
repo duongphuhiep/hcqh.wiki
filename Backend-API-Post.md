@@ -13,7 +13,7 @@ On both frontend and backend, if the language request is not found, it must to f
 A request to 
   `backend/post.php?start=2&count=5&lang=fr`
 
-returns the extraction of 5 posts from the 2nd post in the chronological order (from the newer to older posts)
+returns the extraction of **5 posts starting from the 2nd post** in the chronological order (from the newer to older posts)
 
 ```
 {
