@@ -30,7 +30,6 @@ returns the extraction of **5 posts starting from the 2nd post** in the chronolo
       "title": "Tập học viết Markdown",
       "author": "Hiệp"
       "lang":"fr",   /* actual language of the post*/
-      "excerpt": "First 200 characters of the blog post stripped markdown format"
     },
     {
       "publish": "2015-08-18", 
@@ -39,7 +38,6 @@ returns the extraction of **5 posts starting from the 2nd post** in the chronolo
       "title": "Lorem ipsum dolor sit amet, consectetuer adipiscing",
       "author": "Tich Ky",
       "lang":"vi",   /* fallback to "vi" because "fr.md" not found */
-      "excerpt": "Lorem ipsum dolor sit amet, consectetuer"
     },
     ...
   ]
