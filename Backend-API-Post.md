@@ -52,5 +52,15 @@ A request to
   `backend/post.php?start=2&count=5&lang=fr`
 
 The service will
-* 
-* construct and return the json
+* `ls /content/blog` (cf. [Database]) all the folders whose name is a [**valid** `postId`][postId], and ignore other **invalid** folders.
+* Parse the `fr.md` in **5 folders starting from 2nd folder** or fallback to `vi.md` (if the `fr.md` is not found in the post folder)
+  * post folders which do not contains `vi.md` are considered **invalid**
+* For each `*.md` (either `fr.md` or `vi.md`) file 
+  * Parse the [header][meta-data]: 
+    * check the [`status` meta-data]
+      * If it is not present in the header, so the post is **valid**. 
+      * If it is present but the value is NOT `completed` so this post is **invalid**.    
+    * compute the actual language of the post. If the [`lang` meta-data] is not present, so the actual language is the file name (without the `md` extension)
+    * parse other `key: value` [meta-data] **all meta-data must present** in the result
+  * Compute the "excerpt" text by reading the first 200 characters and stripping the markdown format (convert markdown format to text plain) 
+* construct and return the json  
