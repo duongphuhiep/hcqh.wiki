@@ -62,5 +62,4 @@ The service will
       * If it is present but the value is NOT `completed` so this post is **invalid**.    
     * Compute the actual language of the post. If the [`lang` meta-data] is not present, so the actual language is the file name (without the `md` extension)
     * Parse other `key: value` [meta-data] **all meta-data must present** in the result
-  * Compute the "excerpt" text by reading the first 200 characters and stripping the markdown format (convert markdown format to text plain) 
 * Construct and return the json  
