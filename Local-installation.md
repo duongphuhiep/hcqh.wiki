@@ -3,6 +3,8 @@ After `git clone`
 
 # Prerequisites
 
+Install [nodejs](https://nodejs.org/en/). Then
+
     npm install -g bower         # install package manager globally
     npm install -g gulp          # install build tools globally
     npm install -g polybuild     # tools to build and bundle admin app
@@ -39,7 +41,7 @@ Both the Admin and Website app should work.
  * You should not change the folder name `hcqh`
  * In [LAMP]/[UWAMP] `hcqh` must to be direct-child of your `www` or `htdocs` folder
 
-**Developers are recommended to read through all documentation** so that they could dev with ease. Here we go!
+----
 
 ## [LAMP]/[UWAMP] - Solve Apache `localhost` cannot connect to GoogleApis
 
