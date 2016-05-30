@@ -54,18 +54,36 @@ Cú pháp chèn link, rất giống cú pháp chèn hình ảnh ở trên, chỉ
 
 Ví dụ:
 ```
-[Bài viết về Choisy](#post/2015-02-26 Hat voi Choisy)
+[Bài viết về Choisy](#post/2015-02-26%20Hat%20voi%20Choisy)
 
 [Trang youtube](http://www.youtube.com)
 ```
 
-**Link tới bài viết khác** 
-```
-Các bạn có thể đọc bài viết khác [ở đây](#post/2015-02-26 Hat voi Choisy)
-```
-Trong ví dụ trên chữ `ở đây` sẽ biến thành link tới bài viết có [identifiant](https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt) là `2015-02-26 Hat voi Choisy`  
+## Chèn Link tới bài viết khác
 
-**Link tới 1 trang khác bên ngoài** 
+Ta lần lượt gõ như sau vào bài viết để chèn link: 
+
+ 1) Mở "ngoặc vuông", gõ "nhãn" (label) của link, đóng ngoặc vuông
+```
+[Bài viết về Choisy]
+```
+ 2) tiếp theo mở "ngoặc đơn", gõ chữ "`#post/`" kèm theo [identifiant] của bài viết cần link tới, đóng ngoặc đơn
+```
+[Bài viết về Choisy](#post/2015-02-26 Hat voi Choisy)
+```
+ 3) Thay thế tất cả các "dấu cách" trong [identifiant] của bài viết thành chữ `%20`
+```
+[Bài viết về Choisy](#post/2015-02-26%20Hat%20voi%20Choisy)
+```
+Như vậy là Chú đã chèn được link tới bài viết `2015-02-26 Hat voi Choisy` vào bài viết hiện tại
+
+Ví dụ khác:
+```
+Các bạn có thể đọc bài viết khác [ở đây](#post/2015-11-26%20Bieu%20dien%o%Rouen)
+```
+Trong ví dụ trên chữ `ở đây` sẽ biến thành link tới bài viết có [identifiant] là `2015-11-26 Bieu dien o Rouen`  
+
+## Chèn Link tới 1 trang khác bên ngoài
 ```
 Các bạn có thể nghe nhiều nhạc hay trên [trang này](https://www.youtube.com/)
 ```
@@ -139,3 +157,5 @@ hoặc danh sách phức tạp hơn
   * Ténor
   * Basse 
 ```
+
+[identifiant]: https://github.com/duongphuhiep/hcqh/wiki/AUG-Overview#c%E1%BA%A5u-tr%C3%BAc-b%C3%A0i-vi%E1%BA%BFt
