@@ -71,7 +71,7 @@ Ta lần lượt gõ như sau vào bài viết để chèn link:
 ```
 [Bài viết về Choisy](#post/2015-02-26 Hat voi Choisy)
 ```
- 3) Thay thế tất cả các "dấu cách" trong [identifiant] của bài viết thành chữ `%20`
+ 3) Thay thế tất cả các "dấu cách" trong [identifiant] của bài viết thành "chữ" `%20`
 ```
 [Bài viết về Choisy](#post/2015-02-26%20Hat%20voi%20Choisy)
 ```
