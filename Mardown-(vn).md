@@ -59,36 +59,26 @@ Ví dụ:
 [Trang youtube](http://www.youtube.com)
 ```
 
-## Chèn Link tới bài viết khác
-
-Ta lần lượt gõ như sau vào bài viết để chèn link: 
-
- 1) Mở "ngoặc vuông", gõ "nhãn" (label) của link, đóng ngoặc vuông
-```
-[Bài viết về Choisy]
-```
- 2) tiếp theo mở "ngoặc đơn", gõ chữ "`#post/`" kèm theo [identifiant] của bài viết cần link tới, đóng ngoặc đơn
-```
-[Bài viết về Choisy](#post/2015-02-26 Hat voi Choisy)
-```
- 3) Thay thế tất cả các "dấu cách" trong [identifiant] của bài viết thành "chữ" `%20`
-```
-[Bài viết về Choisy](#post/2015-02-26%20Hat%20voi%20Choisy)
-```
-Như vậy là Chú đã chèn được link tới bài viết `2015-02-26 Hat voi Choisy` vào bài viết hiện tại
-
-Ví dụ khác:
-```
-Các bạn có thể đọc bài viết khác [ở đây](#post/2015-11-26%20Bieu%20dien%o%Rouen)
-```
-Trong ví dụ trên chữ `ở đây` sẽ biến thành link tới bài viết có [identifiant] là `2015-11-26 Bieu dien o Rouen`  
-
 ## Chèn Link tới 1 trang khác bên ngoài
 ```
 Các bạn có thể nghe nhiều nhạc hay trên [trang này](https://www.youtube.com/)
 ```
 Trong ví dụ trên chữ `trang này` sẽ biến thành link mà khi visitor bấm vào sẽ được chuyển đến trang `youtube.com`
 
+## Chèn Link tới bài viết khác
+
+Ta cần chèn vào *Bài viết A* đường link tới *Bài viết B*
+
+ 1) Copy link đến *Bài viết B*
+
+![image](https://cloud.githubusercontent.com/assets/1638594/15809439/845d2d60-2b91-11e6-9601-370961d48ac7.png)
+
+![image](https://cloud.githubusercontent.com/assets/1638594/15809452/e9c7a69e-2b91-11e6-82ae-c1095b0ff075.png)
+
+ 2) Dán vào *Bài viết A* (Ctrl+P)
+
+![image](https://cloud.githubusercontent.com/assets/1638594/15809523/51507e0c-2b93-11e6-9c8b-ab38d4f3b124.png)
+ 
 # Nhúng video youtube
 
 Ta có thể nhúng 1 đoạn video youtube vào bài viết:
