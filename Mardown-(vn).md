@@ -67,15 +67,15 @@ Trong ví dụ trên chữ `trang này` sẽ biến thành link mà khi visitor 
 
 ## Chèn Link tới bài viết khác
 
-Ta cần chèn vào *Bài viết A* đường link tới *Bài viết B*. Cách làm gồm 2 bước sau:
+Ta cần chèn vào *"Bài viết A"* đường link tới *"Bài viết B"*. Cách làm gồm 2 bước sau:
 
- 1) Copy link đến *Bài viết B*
+ 1) Copy địa chỉ *"Bài viết B"*
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/15809439/845d2d60-2b91-11e6-9601-370961d48ac7.png)
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/15809452/e9c7a69e-2b91-11e6-82ae-c1095b0ff075.png)
 
- 2) Dán vào *Bài viết A* (Ctrl+P)
+ 2) Dán vào *"Bài viết A"* (Ctrl+V)
 
 ![image](https://cloud.githubusercontent.com/assets/1638594/15809523/51507e0c-2b93-11e6-9c8b-ab38d4f3b124.png)
  
