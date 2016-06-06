@@ -67,7 +67,7 @@ Trong ví dụ trên chữ `trang này` sẽ biến thành link mà khi visitor 
 
 ## Chèn Link tới bài viết khác
 
-Ta cần chèn vào *Bài viết A* đường link tới *Bài viết B*
+Ta cần chèn vào *Bài viết A* đường link tới *Bài viết B*. Cách làm gồm 2 bước sau:
 
  1) Copy link đến *Bài viết B*
 
