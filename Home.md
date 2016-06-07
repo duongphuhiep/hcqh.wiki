@@ -2,7 +2,7 @@ The "Hop ca Que-Huong" website project comprehends 3 applications (2 front-end a
  
  * The "Website" is a [bootstrap] / [riotjs]-based application. 
  * The "Admin" is a [Polymer]-based application. It helps to manage website content and configuration.
- * The "Backend" application service provides Restful APIs to access and manipulate the [database]
+ * The "Backend" application service provides Json-based APIs to access and manipulate the [database]
 
 **Notes**
 * All documentation in vietnamese is User Guide for our Administrators who do not understand english, and do not have programming knowledge. 
