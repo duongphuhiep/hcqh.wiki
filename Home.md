@@ -8,9 +8,9 @@ The "Hop ca Que-Huong" website project comprehends 3 applications (2 front-end a
 * All documentation in vietnamese is User Guide for our Administrators who do not understand english, and do not have programming knowledge. 
 * All english documentation is for Developer
 
-# Status
+# Status: Sunsetted :city_sunset:
 
-On production.
+~~On production~~ (UPDATE: retired :older_man: on Feb 2024 after 10 years of service).
 * Visit the "website" at http://hopcaquehuong.org
 * Visit the "Admin" app at http://hopcaquehuong.org/admin  
   If you are not in the administrators list, you can still connect to the interface, but you will be in **read-only** mode.
